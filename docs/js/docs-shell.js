@@ -10,37 +10,37 @@ class HtcPage extends HTMLElement {
                                     {
                                                 "name": "Layout & Fluidity",
                                                 "id": "layout-intro",
-                                                "href": "/docs/layouts/intro/index.html",
+                                                 "href": "docs/layouts/intro/index.html",
                                                 "is_layout": true
                                     },
                                     {
                                                 "name": "Container",
                                                 "id": "layout-container",
-                                                "href": "/docs/layouts/container/index.html",
+                                                 "href": "docs/layouts/container/index.html",
                                                 "is_layout": true
                                     },
                                     {
                                                 "name": "Grid System",
                                                 "id": "layout-grid-system",
-                                                "href": "/docs/layouts/grid-system/index.html",
+                                                 "href": "docs/layouts/grid-system/index.html",
                                                 "is_layout": true
                                     },
                                     {
                                                 "name": "Flexbox",
                                                 "id": "layout-flexbox",
-                                                "href": "/docs/layouts/flexbox/index.html",
+                                                 "href": "docs/layouts/flexbox/index.html",
                                                 "is_layout": true
                                     },
                                     {
                                                 "name": "Stacks",
                                                 "id": "layout-stacks",
-                                                "href": "/docs/layouts/stacks/index.html",
+                                                 "href": "docs/layouts/stacks/index.html",
                                                 "is_layout": true
                                     },
                                     {
                                                 "name": "Responsive Visiblity",
                                                 "id": "layout-responsive-visiblity",
-                                                "href": "/docs/layouts/responsive-visiblity/index.html",
+                                                 "href": "docs/layouts/responsive-visiblity/index.html",
                                                 "is_layout": true
                                     }
                         ]
@@ -51,367 +51,367 @@ class HtcPage extends HTMLElement {
                                     {
                                                 "name": "Accordion",
                                                 "id": "accordion",
-                                                "href": "/docs/components/accordion/index.html",
+                                                 "href": "docs/components/accordion/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Alert",
                                                 "id": "alert",
-                                                "href": "/docs/components/alert/index.html",
+                                                 "href": "docs/components/alert/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Alert Dialog",
                                                 "id": "alert-dialog",
-                                                "href": "/docs/components/alert-dialog/index.html",
+                                                 "href": "docs/components/alert-dialog/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Aspect Ratio",
                                                 "id": "aspect-ratio",
-                                                "href": "/docs/components/aspect-ratio/index.html",
+                                                 "href": "docs/components/aspect-ratio/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Avatar",
                                                 "id": "avatar",
-                                                "href": "/docs/components/avatar/index.html",
+                                                 "href": "docs/components/avatar/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Badge",
                                                 "id": "badge",
-                                                "href": "/docs/components/badge/index.html",
+                                                 "href": "docs/components/badge/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Breadcrumb",
                                                 "id": "breadcrumb",
-                                                "href": "/docs/components/breadcrumb/index.html",
+                                                 "href": "docs/components/breadcrumb/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Button",
                                                 "id": "button",
-                                                "href": "/docs/components/button/index.html",
+                                                 "href": "docs/components/button/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Button Group",
                                                 "id": "button-group",
-                                                "href": "/docs/components/button-group/index.html",
+                                                 "href": "docs/components/button-group/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Calendar",
                                                 "id": "calendar",
-                                                "href": "/docs/components/calendar/index.html",
+                                                 "href": "docs/components/calendar/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Card",
                                                 "id": "card",
-                                                "href": "/docs/components/card/index.html",
+                                                 "href": "docs/components/card/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Carousel",
                                                 "id": "carousel",
-                                                "href": "/docs/components/carousel/index.html",
+                                                 "href": "docs/components/carousel/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Chart",
                                                 "id": "chart",
-                                                "href": "/docs/components/chart/index.html",
+                                                 "href": "docs/components/chart/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Checkbox",
                                                 "id": "checkbox",
-                                                "href": "/docs/components/checkbox/index.html",
+                                                 "href": "docs/components/checkbox/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Collapsible",
                                                 "id": "collapsible",
-                                                "href": "/docs/components/collapsible/index.html",
+                                                 "href": "docs/components/collapsible/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Combobox",
                                                 "id": "combobox",
-                                                "href": "/docs/components/combobox/index.html",
+                                                 "href": "docs/components/combobox/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Command",
                                                 "id": "command",
-                                                "href": "/docs/components/command/index.html",
+                                                 "href": "docs/components/command/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Context Menu",
                                                 "id": "context-menu",
-                                                "href": "/docs/components/context-menu/index.html",
+                                                 "href": "docs/components/context-menu/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Data Table",
                                                 "id": "data-table",
-                                                "href": "/docs/components/data-table/index.html",
+                                                 "href": "docs/components/data-table/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Date Picker",
                                                 "id": "date-picker",
-                                                "href": "/docs/components/date-picker/index.html",
+                                                 "href": "docs/components/date-picker/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Dialog",
                                                 "id": "dialog",
-                                                "href": "/docs/components/dialog/index.html",
+                                                 "href": "docs/components/dialog/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Direction",
                                                 "id": "direction",
-                                                "href": "/docs/components/direction/index.html",
+                                                 "href": "docs/components/direction/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Drawer",
                                                 "id": "drawer",
-                                                "href": "/docs/components/drawer/index.html",
+                                                 "href": "docs/components/drawer/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Dropdown Menu",
                                                 "id": "dropdown-menu",
-                                                 "href": "/docs/components/dropdown-menu/index.html",
+                                                  "href": "docs/components/dropdown-menu/index.html",
                                                  "is_layout": false
                                      },
                                      {
                                                  "name": "Footer",
                                                  "id": "footer",
-                                                 "href": "/docs/components/footer/index.html",
+                                                  "href": "docs/components/footer/index.html",
                                                  "is_layout": false
                                      },
                                      {
                                                  "name": "Header",
                                                  "id": "header",
-                                                 "href": "/docs/components/header/index.html",
+                                                  "href": "docs/components/header/index.html",
                                                  "is_layout": false
                                      },
                                      {
                                                 "name": "Empty",
                                                 "id": "empty",
-                                                "href": "/docs/components/empty/index.html",
+                                                 "href": "docs/components/empty/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Field",
                                                 "id": "field",
-                                                "href": "/docs/components/field/index.html",
+                                                 "href": "docs/components/field/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Hover Card",
                                                 "id": "hover-card",
-                                                "href": "/docs/components/hover-card/index.html",
+                                                 "href": "docs/components/hover-card/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Input",
                                                 "id": "input",
-                                                "href": "/docs/components/input/index.html",
+                                                 "href": "docs/components/input/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Input Group",
                                                 "id": "input-group",
-                                                "href": "/docs/components/input-group/index.html",
+                                                 "href": "docs/components/input-group/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Input OTP",
                                                 "id": "input-otp",
-                                                "href": "/docs/components/input-otp/index.html",
+                                                 "href": "docs/components/input-otp/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Item",
                                                 "id": "item",
-                                                "href": "/docs/components/item/index.html",
+                                                 "href": "docs/components/item/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Kbd",
                                                 "id": "kbd",
-                                                "href": "/docs/components/kbd/index.html",
+                                                 "href": "docs/components/kbd/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Label",
                                                 "id": "label",
-                                                "href": "/docs/components/label/index.html",
+                                                 "href": "docs/components/label/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Menubar",
                                                 "id": "menubar",
-                                                "href": "/docs/components/menubar/index.html",
+                                                 "href": "docs/components/menubar/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Native Select",
                                                 "id": "native-select",
-                                                "href": "/docs/components/native-select/index.html",
+                                                 "href": "docs/components/native-select/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Navigation Menu",
                                                 "id": "navigation-menu",
-                                                "href": "/docs/components/navigation-menu/index.html",
+                                                 "href": "docs/components/navigation-menu/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Pagination",
                                                 "id": "pagination",
-                                                "href": "/docs/components/pagination/index.html",
+                                                 "href": "docs/components/pagination/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Popover",
                                                 "id": "popover",
-                                                "href": "/docs/components/popover/index.html",
+                                                 "href": "docs/components/popover/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Progress",
                                                 "id": "progress",
-                                                "href": "/docs/components/progress/index.html",
+                                                 "href": "docs/components/progress/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Radio Group",
                                                 "id": "radio-group",
-                                                "href": "/docs/components/radio-group/index.html",
+                                                 "href": "docs/components/radio-group/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Resizable",
                                                 "id": "resizable",
-                                                "href": "/docs/components/resizable/index.html",
+                                                 "href": "docs/components/resizable/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Scroll Area",
                                                 "id": "scroll-area",
-                                                "href": "/docs/components/scroll-area/index.html",
+                                                 "href": "docs/components/scroll-area/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Select",
                                                 "id": "select",
-                                                "href": "/docs/components/select/index.html",
+                                                 "href": "docs/components/select/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Separator",
                                                 "id": "separator",
-                                                "href": "/docs/components/separator/index.html",
+                                                 "href": "docs/components/separator/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Sheet",
                                                 "id": "sheet",
-                                                "href": "/docs/components/sheet/index.html",
+                                                 "href": "docs/components/sheet/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Sidebar",
                                                 "id": "sidebar",
-                                                "href": "/docs/components/sidebar/index.html",
+                                                 "href": "docs/components/sidebar/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Skeleton",
                                                 "id": "skeleton",
-                                                "href": "/docs/components/skeleton/index.html",
+                                                 "href": "docs/components/skeleton/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Slider",
                                                 "id": "slider",
-                                                "href": "/docs/components/slider/index.html",
+                                                 "href": "docs/components/slider/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Sonner",
                                                 "id": "sonner",
-                                                "href": "/docs/components/sonner/index.html",
+                                                 "href": "docs/components/sonner/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Spinner",
                                                 "id": "spinner",
-                                                "href": "/docs/components/spinner/index.html",
+                                                 "href": "docs/components/spinner/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Switch",
                                                 "id": "switch",
-                                                "href": "/docs/components/switch/index.html",
+                                                 "href": "docs/components/switch/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Tabs",
                                                 "id": "tabs",
-                                                "href": "/docs/components/tabs/index.html",
+                                                 "href": "docs/components/tabs/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Textarea",
                                                 "id": "textarea",
-                                                "href": "/docs/components/textarea/index.html",
+                                                 "href": "docs/components/textarea/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Toast",
                                                 "id": "toast",
-                                                "href": "/docs/components/toast/index.html",
+                                                 "href": "docs/components/toast/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Toggle",
                                                 "id": "toggle",
-                                                "href": "/docs/components/toggle/index.html",
+                                                 "href": "docs/components/toggle/index.html",
                                                 "is_layout": false
                                     },
                                     {
                                                 "name": "Toggle Group",
                                                 "id": "toggle-group",
-                                                "href": "/docs/components/toggle-group/index.html",
+                                                 "href": "docs/components/toggle-group/index.html",
                                                 "is_layout": false
                                     },
                                      {
                                                  "name": "Theme Switcher",
                                                  "id": "theme-switcher",
-                                                 "href": "/docs/components/theme-switcher/index.html",
+                                                  "href": "docs/components/theme-switcher/index.html",
                                                  "is_layout": false
                                      },
                                      {
                                                  "name": "Tooltip",
                                                  "id": "tooltip",
-                                                 "href": "/docs/components/tooltip/index.html",
+                                                  "href": "docs/components/tooltip/index.html",
                                                  "is_layout": false
                                      },
                                     {
                                                 "name": "Typography",
                                                 "id": "typography",
-                                                "href": "/docs/components/typography/index.html",
+                                                 "href": "docs/components/typography/index.html",
                                                 "is_layout": false
                                     }
                         ]
@@ -422,31 +422,31 @@ class HtcPage extends HTMLElement {
                     {
                         "name": "Dashboard",
                         "id": "pattern-dashboard",
-                        "href": "/docs/patterns/dashboard/index.html",
+                         "href": "docs/patterns/dashboard/index.html",
                         "is_layout": false
                     },
                     {
                         "name": "Settings",
                         "id": "pattern-settings",
-                        "href": "/docs/patterns/settings/index.html",
+                         "href": "docs/patterns/settings/index.html",
                         "is_layout": false
                     },
                     {
                         "name": "Pricing",
                         "id": "pattern-pricing",
-                        "href": "/docs/patterns/pricing/index.html",
+                         "href": "docs/patterns/pricing/index.html",
                         "is_layout": false
                     },
                     {
                         "name": "User Management",
                         "id": "user-management-pattern",
-                        "href": "/docs/patterns/user-management/index.html",
+                         "href": "docs/patterns/user-management/index.html",
                         "is_layout": false
                     },
                     {
                         "name": "Authentication",
                         "id": "pattern-auth",
-                        "href": "/docs/patterns/auth/index.html",
+                        "href": "docs/patterns/auth/index.html",
                         "is_layout": false
                     }
                 ]
@@ -455,6 +455,23 @@ class HtcPage extends HTMLElement {
     }
 
     connectedCallback() {
+        // Calculate relative path to root (docs is usually 2 or 3 levels deep)
+        const depth = window.location.pathname.split('/').filter(p => p !== '').length;
+        // If on GitHub Pages subpath '/htcomp/', we need to be careful.
+        // Actually, just calculating the relative path from the current file to project root:
+        // We are in /docs/group/page/index.html (3 levels from root)
+        // OR /docs/group/index.html (2 levels from root)
+        
+        let relPath = '';
+        const path = window.location.pathname;
+        if (path.includes('/docs/')) {
+            const parts = path.substring(path.indexOf('/docs/')).split('/').filter(p => p !== '');
+            // components/button/index.html -> 3 parts -> ../../
+            // layouts/intro/index.html -> 3 parts -> ../../
+            relPath = '../'.repeat(parts.length - 1);
+        }
+        this.relRoot = relPath;
+
         // Use setTimeout to ensure child elements are parsed
         setTimeout(() => {
             if (this.dataset.rendered) return;
@@ -519,7 +536,7 @@ class HtcPage extends HTMLElement {
             <div class="sidebar-group">
                 <h4 class="sidebar-group-title">${group.group}</h4>
                 ${group.links.map(link => `
-                    <a href="${link.href}" data-sidebar-id="${link.id}" class="sidebar-link">${link.name}</a>
+                    <a href="${this.relRoot}${link.href}" data-sidebar-id="${link.id}" class="sidebar-link">${link.name}</a>
                 `).join('')}
             </div>
         `).join('');

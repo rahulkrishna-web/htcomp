@@ -29,9 +29,15 @@
             box-shadow: var(--shadow-glass);
         }
     </style>
+    <script>
+        // GitHub Pages Subpath Fix: Ensure trailing slash for correct relative linking
+        if (window.location.pathname.endsWith('/htcomp')) {
+            window.location.replace(window.location.pathname + '/' + window.location.search);
+        }
+    </script>
 </head>
 <body class="htc-bg-body hero-gradient">
-    <script src="dist/htcomp.js"></script>
+    <script src="./dist/htcomp.js"></script>
 
     <!-- Navigation -->
     <nav class="htc-p-6 htc-flex htc-items-center htc-justify-between htc-container">
@@ -40,8 +46,8 @@
             <span class="htc-text-xl htc-font-bold display-font">HTComp</span>
         </div>
         <div class="htc-flex htc-items-center htc-gap-6 htc-hide-mobile">
-            <a href="docs/layouts/intro/index.html" class="htc-text-sm htc-font-medium htc-text-muted hover:htc-text-base">Documentation</a>
-            <a href="docs/components/chart/index.html" class="htc-text-sm htc-font-medium htc-text-muted hover:htc-text-base">Components</a>
+            <a href="./docs/layouts/intro/index.html" class="htc-text-sm htc-font-medium htc-text-muted hover:htc-text-base">Documentation</a>
+            <a href="./docs/components/chart/index.html" class="htc-text-sm htc-font-medium htc-text-muted hover:htc-text-base">Components</a>
             <a href="https://github.com" class="htc-btn htc-btn-ghost htc-btn-sm">GitHub</a>
         </div>
     </nav>
@@ -58,7 +64,7 @@
             App-like design, zero dependencies, full accessibility.
         </p>
         <div class="htc-flex htc-items-center htc-justify-center htc-gap-4">
-            <a href="docs/layouts/intro/index.html" class="htc-btn htc-btn-primary htc-btn-lg">Get Started</a>
+            <a href="./docs/layouts/intro/index.html" class="htc-btn htc-btn-primary htc-btn-lg">Get Started</a>
             <button class="htc-btn htc-btn-outline htc-btn-lg" data-htc-toggle="true" data-htc-target="preview-modal">View Components</button>
         </div>
     </header>
@@ -108,10 +114,10 @@
             <h2 class="htc-h2 htc-mb-4">Component Library</h2>
             <p class="htc-mb-6">Explore over 70 premium components ready for your next project.</p>
             <div class="htc-grid htc-grid-cols-2 htc-gap-4 htc-mb-8">
-                <a href="docs/components/button/index.html" class="htc-btn htc-btn-outline">Buttons</a>
-                <a href="docs/components/carousel/index.html" class="htc-btn htc-btn-outline">Carousel</a>
-                <a href="docs/components/chart/index.html" class="htc-btn htc-btn-outline">Charts</a>
-                <a href="docs/components/data-table/index.html" class="htc-btn htc-btn-outline">Data Tables</a>
+                <a href="./docs/components/button/index.html" class="htc-btn htc-btn-outline">Buttons</a>
+                <a href="./docs/components/carousel/index.html" class="htc-btn htc-btn-outline">Carousel</a>
+                <a href="./docs/components/chart/index.html" class="htc-btn htc-btn-outline">Charts</a>
+                <a href="./docs/components/data-table/index.html" class="htc-btn htc-btn-outline">Data Tables</a>
             </div>
             <button class="htc-btn htc-btn-primary htc-w-full" data-htc-dismiss="true">Close Preview</button>
         </div>

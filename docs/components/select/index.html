@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Select" active="select">
+        <p class="htc-lead">Displays a list of options for the user to pick from—triggered by a button.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Standard Select" description="A custom styled select dropdown.">
+                <div class="htc-select-custom htc-max-w-[280px]">
+                    <button class="htc-select-trigger" onclick="this.parentElement.classList.toggle('is-open')">
+                        Select a theme
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="htc-select-content">
+                        <div class="htc-select-item" onclick="this.closest('.htc-select-custom').querySelector('.htc-select-trigger').textContent = this.textContent; this.closest('.htc-select-custom').classList.remove('is-open')">Light</div>
+                        <div class="htc-select-item" onclick="this.closest('.htc-select-custom').querySelector('.htc-select-trigger').textContent = this.textContent; this.closest('.htc-select-custom').classList.remove('is-open')">Dark</div>
+                        <div class="htc-select-item" onclick="this.closest('.htc-select-custom').querySelector('.htc-select-trigger').textContent = this.textContent; this.closest('.htc-select-custom').classList.remove('is-open')">System</div>
+                    </div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Native Select" description="The default browser select styled with HTComp.">
+                <div class="htc-field htc-max-w-sm">
+                    <label class="htc-label">Language</label>
+                    <select class="htc-select">
+                        <option>English</option>
+                        <option>French</option>
+                        <option>German</option>
+                    </select>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-select</code></td>
+                            <td>Styling for native <code>&lt;select&gt;</code> elements.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-select-custom</code></td>
+                            <td>Container for custom dropdowns. Add <code>.is-open</code> to show content.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-select-trigger</code></td>
+                            <td>The button that toggles the custom dropdown.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-select-content</code></td>
+                            <td>The absolute positioned container for custom items.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-select-item</code></td>
+                            <td>An individual option inside a custom content container.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

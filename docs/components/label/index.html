@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Label" active="label">
+        <p class="htc-lead">Renders an accessible label associated with a form control.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A simple form label.">
+                <label class="htc-label">Email Address</label>
+            </htc-demo>
+
+            <htc-demo title="With Input" description="A label linked to an input field for accessibility.">
+                <div class="htc-grid htc-w-full htc-max-w-sm htc-items-center htc-gap-1.5">
+                    <label for="email-label-demo" class="htc-label">Email</label>
+                    <input type="email" id="email-label-demo" class="htc-input" placeholder="Email">
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-label</code></td>
+                            <td>Base label styling. Sets font-size, weight, and color.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

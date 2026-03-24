@@ -1,0 +1,31 @@
+/* src/css/components/avatar.css */
+.htc-avatar {
+  position: relative;
+  display: flex;
+  height: 2.5rem; /* 40px */
+  width: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  background-color: var(--bg-muted);
+}
+
+.htc-avatar-image {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.htc-avatar-fallback {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-muted);
+  color: var(--text-muted);
+  font-weight: 500;
+  font-size: 0.875rem;
+}

@@ -1,0 +1,35 @@
+/* src/css/components/hover-card.css */
+.htc-hover-card {
+  position: relative;
+  display: inline-block;
+}
+
+.htc-hover-card-trigger {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.htc-hover-card-content {
+  position: absolute;
+  top: calc(100% + var(--space-2));
+  left: 50%;
+  transform: translateX(-50%) translateY(-4px);
+  z-index: 50;
+  width: 18rem; /* 288px */
+  padding: var(--space-4);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-base);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--transition-fast), transform var(--transition-fast), visibility var(--transition-fast);
+}
+
+.htc-hover-card:hover .htc-hover-card-content,
+.htc-hover-card:focus-within .htc-hover-card-content {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}

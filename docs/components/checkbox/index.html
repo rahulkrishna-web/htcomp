@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Checkbox" active="checkbox">
+        <p class="htc-lead">A control that allows the user to toggle between checked and unchecked states.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="With Label" description="A checkbox with an associated label.">
+                <div class="htc-flex htc-items-center htc-gap-2">
+                    <input type="checkbox" id="terms" class="htc-checkbox">
+                    <label for="terms" class="htc-label htc-mb-0 htc-cursor-pointer">Accept terms and conditions</label>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Disabled" description="A checkbox in a disabled state.">
+                <div class="htc-flex htc-items-center htc-gap-2">
+                    <input type="checkbox" id="terms-disabled" class="htc-checkbox" disabled>
+                    <label for="terms-disabled" class="htc-label htc-mb-0 htc-opacity-50 htc-cursor-not-allowed">Accept terms and conditions</label>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-checkbox</code></td>
+                            <td>Base checkbox class. Handles focus and accent colors.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-label</code></td>
+                            <td>Styling for the checkbox text label.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

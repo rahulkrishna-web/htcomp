@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Toast" active="toast">
+        <p class="htc-lead">A succinct message that is displayed temporarily.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="Trigger a standard toast notification.">
+                <button class="htc-btn htc-btn-outline" onclick="triggerToast()">Add to calendar</button>
+                
+                <div id="toast-demo-container" class="htc-toast-container">
+                    <!-- Toasts will be injected here -->
+                </div>
+
+                <script>
+                    function triggerToast() {
+                        const container = document.getElementById('toast-demo-container');
+                        const toast = document.createElement('div');
+                        toast.className = 'htc-toast';
+                        toast.innerHTML = `
+                            <div class="htc-toast-content">
+                                <div class="htc-toast-title">Scheduled: Catch up</div>
+                                <div class="htc-toast-description">Friday, February 10, 2026 at 5:57 PM</div>
+                            </div>
+                            <button class="htc-toast-close" onclick="this.parentElement.remove()">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+                            </button>
+                        `;
+                        container.appendChild(toast);
+                        
+                        // Auto remove after 5s
+                        setTimeout(() => {
+                            toast.classList.add('is-closing');
+                            setTimeout(() => toast.remove(), 400);
+                        }, 5000);
+                    }
+                </script>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-toast-container</code></td>
+                            <td>Fixed container for positioning toasts (usually bottom-right).</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-toast</code></td>
+                            <td>Main toast component with entrance animation.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-toast-title</code></td>
+                            <td>Bold title text for the notification.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-toast-description</code></td>
+                            <td>Secondary text with muted color.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.is-closing</code></td>
+                            <td>Modifier for the exit animation.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

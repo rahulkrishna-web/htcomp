@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Native Select" active="native-select">
+        <p class="htc-lead">Displays a list of options for the user to pick from—using the browser's native select element.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A standard styling for the native select element.">
+                <div class="htc-w-[200px]">
+                    <select class="htc-select">
+                        <option value="apple">Apple</option>
+                        <option value="banana">Banana</option>
+                        <option value="blueberry">Blueberry</option>
+                        <option value="grapes">Grapes</option>
+                        <option value="pineapple">Pineapple</option>
+                    </select>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Disabled" description="The select element in a disabled state.">
+                <div class="htc-w-[200px]">
+                    <select class="htc-select" disabled>
+                        <option>Select a fruit</option>
+                    </select>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-select</code></td>
+                            <td>Base styles for the select element, matching input and textarea.</td>
+                        </tr>
+                        <tr>
+                            <td><code>:focus</code></td>
+                            <td>Focus state with primary ring and focus border.</td>
+                        </tr>
+                        <tr>
+                            <td><code>:disabled</code></td>
+                            <td>Disabled state with reduced opacity and muted background.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

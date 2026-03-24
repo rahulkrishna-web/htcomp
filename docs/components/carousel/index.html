@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Carousel" active="carousel">
+        <p class="htc-lead">A slideshow component for cycling through elements—images or slides of text—like a carousel.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Multi-Card with Dots" description="Show multiple items with dots pagination.">
+                <div class="htc-carousel" data-items="3" data-dots="true" style="--carousel-items: 3;">
+                    <div class="htc-carousel-inner">
+                        <div class="htc-carousel-item is-active"><div class="htc-card htc-p-8 htc-text-center">Card 1</div></div>
+                        <div class="htc-carousel-item"><div class="htc-card htc-p-8 htc-text-center">Card 2</div></div>
+                        <div class="htc-carousel-item"><div class="htc-card htc-p-8 htc-text-center">Card 3</div></div>
+                        <div class="htc-carousel-item"><div class="htc-card htc-p-8 htc-text-center">Card 4</div></div>
+                        <div class="htc-carousel-item"><div class="htc-card htc-p-8 htc-text-center">Card 5</div></div>
+                    </div>
+                    
+                    <div class="htc-carousel-controls htc-justify-center">
+                        <button class="htc-carousel-prev">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+                        </button>
+                        <button class="htc-carousel-next">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <htc-demo title="Side Arrows Layout" description="Place arrows on the sides of the carousel.">
+                <div class="htc-carousel htc-carousel-side-arrows" data-dots="true">
+                    <div class="htc-carousel-inner">
+                        <div class="htc-carousel-item is-active">
+                            <div class="htc-aspect-video htc-bg-muted htc-rounded-lg htc-flex htc-items-center htc-justify-center htc-text-2xl htc-font-bold">Slide 1</div>
+                        </div>
+                        <div class="htc-carousel-item">
+                            <div class="htc-aspect-video htc-bg-primary htc-text-white htc-rounded-lg htc-flex htc-items-center htc-justify-center htc-text-2xl htc-font-bold">Slide 2</div>
+                        </div>
+                        <div class="htc-carousel-item">
+                            <div class="htc-aspect-video htc-bg-secondary htc-text-white htc-rounded-lg htc-flex htc-items-center htc-justify-center htc-text-2xl htc-font-bold">Slide 3</div>
+                        </div>
+                    </div>
+                    
+                    <div class="htc-carousel-controls">
+                        <button class="htc-carousel-prev">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+                        </button>
+                        <button class="htc-carousel-next">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <htc-demo title="Dots Only" description="Carousel with arrows disabled.">
+                <div class="htc-carousel" data-auto-play="true" data-dots="true" data-arrows="false">
+                    <div class="htc-carousel-inner">
+                        <div class="htc-carousel-item is-active"><div class="htc-p-12 htc-bg-muted htc-text-center">Step 1</div></div>
+                        <div class="htc-carousel-item"><div class="htc-p-12 htc-bg-muted htc-text-center">Step 2</div></div>
+                        <div class="htc-carousel-item"><div class="htc-p-12 htc-bg-muted htc-text-center">Step 3</div></div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-carousel</code></td>
+                            <td>Base carousel container.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-carousel-inner</code></td>
+                            <td>Wrapper for the carousel items.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-carousel-item</code></td>
+                            <td>Individual slide element.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-carousel-controls</code></td>
+                            <td>Wrapper for navigation buttons.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-carousel-side-arrows</code></td>
+                            <td>Variant class for absolute side positioning of arrows.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Data Attributes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Attribute</th>
+                            <th>Value</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>data-items</code></td>
+                            <td>number</td>
+                            <td>Number of items to show at once (default: 1).</td>
+                        </tr>
+                        <tr>
+                            <td><code>data-dots</code></td>
+                            <td>boolean</td>
+                            <td>Show/hide pagination dots.</td>
+                        </tr>
+                        <tr>
+                            <td><code>data-arrows</code></td>
+                            <td>boolean</td>
+                            <td>Show/hide navigation arrows (default: true).</td>
+                        </tr>
+                        <tr>
+                            <td><code>data-auto-play</code></td>
+                            <td>boolean</td>
+                            <td>Enables automatic slide rotation.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

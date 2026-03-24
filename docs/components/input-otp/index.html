@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Input OTP" active="input-otp">
+        <p class="htc-lead">Accessible one-time password component with copy-paste support.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A 6-digit OTP input group.">
+                <div class="htc-otp-group">
+                    <div class="htc-otp-slot is-active">0</div>
+                    <div class="htc-otp-slot"></div>
+                    <div class="htc-otp-slot"></div>
+                    <div class="htc-otp-separator">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"></circle></svg>
+                    </div>
+                    <div class="htc-otp-slot"></div>
+                    <div class="htc-otp-slot"></div>
+                    <div class="htc-otp-slot"></div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-otp-group</code></td>
+                            <td>Flex container for OTP slots and separators.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-otp-slot</code></td>
+                            <td>Individual square/box for a single digit.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.is-active</code></td>
+                            <td>Modifier for the currently focused slot.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-otp-separator</code></td>
+                            <td>Container for dots or dashes between slot groups.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

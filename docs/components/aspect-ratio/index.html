@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        .demo-box { 
+            width: 100%; 
+            height: 100%; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            background: var(--bg-muted); 
+            border: 1px dashed var(--border-base);
+            border-radius: var(--radius-md);
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Aspect Ratio" active="aspect-ratio">
+        <p class="htc-lead">Displays content within a desired ratio.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Video (16:9)" description="The most common aspect ratio for video.">
+                <div style="width: 450px; max-width: 100%;">
+                    <div class="htc-aspect-video">
+                        <div class="demo-box">16:9 Content</div>
+                    </div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Square (1:1)" description="Used for avatars or social media posts.">
+                <div style="width: 200px;">
+                    <div class="htc-aspect-square">
+                        <div class="demo-box">1:1 Content</div>
+                    </div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Portrait (3:4)" description="Common for mobile-oriented photos or cards.">
+                <div style="width: 200px;">
+                    <div class="htc-aspect-portrait">
+                        <div class="demo-box">3:4 Content</div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Ratio</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-aspect-video</code></td>
+                            <td>16 / 9</td>
+                            <td>Standard widescreen video ratio.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-aspect-square</code></td>
+                            <td>1 / 1</td>
+                            <td>Perfect square ratio.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-aspect-portrait</code></td>
+                            <td>3 / 4</td>
+                            <td>Portrait orientation ratio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Input Group" active="input-group">
+        <p class="htc-lead">Combine interactive form elements like buttons and inputs into a single row.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="With Text Addons" description="Add text labels before or after inputs.">
+                <div class="htc-space-y-4">
+                    <div class="htc-input-group">
+                        <span class="htc-input-group-text">@</span>
+                        <input class="htc-input" placeholder="Username">
+                    </div>
+                    <div class="htc-input-group">
+                        <input class="htc-input" placeholder="Recipient's username">
+                        <span class="htc-input-group-text">@example.com</span>
+                    </div>
+                    <div class="htc-input-group">
+                        <span class="htc-input-group-text">$</span>
+                        <input class="htc-input" placeholder="Amount">
+                        <span class="htc-input-group-text">.00</span>
+                    </div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="With Buttons" description="Add action buttons to inputs.">
+                <div class="htc-space-y-4">
+                    <div class="htc-input-group">
+                        <button class="htc-btn htc-btn-outline" style="border-radius: 0; border-top-left-radius: var(--radius-md); border-bottom-left-radius: var(--radius-md);">Search</button>
+                        <input class="htc-input" placeholder="Search...">
+                    </div>
+                    <div class="htc-input-group">
+                        <input class="htc-input" placeholder="Enter coupon code">
+                        <button class="htc-btn htc-btn-primary" style="border-radius: 0; border-top-right-radius: var(--radius-md); border-bottom-right-radius: var(--radius-md);">Apply</button>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-input-group</code></td>
+                            <td>Flex container for inputs, text, and buttons.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-input-group-text</code></td>
+                            <td>Styles for static text addons within the group.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-input</code></td>
+                            <td>Standard input component (radius is automatically managed by the group).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

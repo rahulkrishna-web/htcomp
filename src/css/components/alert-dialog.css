@@ -1,0 +1,22 @@
+/* src/css/components/alert-dialog.css */
+/* Extends htc-modal overlay logic but targets destructive semantics */
+
+.htc-alert-dialog-overlay {
+  backdrop-filter: blur(8px);
+}
+
+.htc-alert-dialog-content {
+  border-top: 4px solid var(--color-danger-500);
+}
+
+.htc-alert-dialog-title {
+  color: var(--color-danger-600);
+}
+
+.htc-alert-dialog-cancel {
+  background-color: transparent;
+}
+
+.htc-alert-dialog-action {
+  background-color: var(--color-danger-500);
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    <script src="../../../src/js/components/chart.js"></script>
+    <script src="../../../src/js/components/contribution-grid.js"></script>
+    
+    <htc-page title="Dashboard Pattern" active="dashboard-pattern">
+        <p class="htc-lead">A comprehensive analytics dashboard assembly demonstrating charts, grids, and metric components.</p>
+        
+        <!-- Metrics Row -->
+        <div class="htc-grid htc-grid-cols-4 htc-gap-6 htc-mt-8">
+            <div class="htc-card htc-p-6">
+                <div class="htc-text-muted htc-text-sm htc-font-medium htc-uppercase htc-tracking-wider">Total Revenue</div>
+                <div class="htc-text-3xl htc-font-bold htc-mt-1">$45,231.89</div>
+                <div class="htc-text-success-600 htc-text-xs htc-mt-1 htc-font-medium">↑ 12% from last month</div>
+            </div>
+            <div class="htc-card htc-p-6">
+                <div class="htc-text-muted htc-text-sm htc-font-medium htc-uppercase htc-tracking-wider">Active Subscriptions</div>
+                <div class="htc-text-3xl htc-font-bold htc-mt-1">+2,350</div>
+                <div class="htc-text-success-600 htc-text-xs htc-mt-1 htc-font-medium">↑ 180.1% from last month</div>
+            </div>
+            <div class="htc-card htc-p-6">
+                <div class="htc-text-muted htc-text-sm htc-font-medium htc-uppercase htc-tracking-wider">Sales</div>
+                <div class="htc-text-3xl htc-font-bold htc-mt-1">+12,234</div>
+                <div class="htc-text-success-600 htc-text-xs htc-mt-1 htc-font-medium">↑ 19% from last month</div>
+            </div>
+            <div class="htc-card htc-p-6">
+                <div class="htc-text-muted htc-text-sm htc-font-medium htc-uppercase htc-tracking-wider">Churn Rate</div>
+                <div class="htc-text-3xl htc-font-bold htc-mt-1">2.4%</div>
+                <div class="htc-text-danger-600 htc-text-xs htc-mt-1 htc-font-medium">↓ 4% from last month</div>
+            </div>
+        </div>
+
+        <!-- Main Charts Row -->
+        <div class="htc-grid htc-grid-cols-12 htc-gap-6 htc-mt-8">
+            <div class="htc-card htc-p-6 htc-col-span-8">
+                <div class="htc-flex htc-items-center htc-justify-between htc-mb-6">
+                    <h3 class="htc-h3">Revenue Overview</h3>
+                    <div class="htc-badge htc-bg-primary htc-text-white">Live Updates</div>
+                </div>
+                <div id="revenue-chart" class="htc-chart-wrapper" style="height: 350px;"></div>
+            </div>
+            <div class="htc-card htc-p-6 htc-col-span-4">
+                <h3 class="htc-h3 htc-mb-6">Sales by Channel</h3>
+                <div id="channel-chart" class="htc-chart-wrapper" style="height: 350px;"></div>
+            </div>
+        </div>
+
+        <!-- Activity Heatmap -->
+        <div class="htc-card htc-p-6 htc-mt-8">
+            <div class="htc-flex htc-items-center htc-justify-between htc-mb-6">
+                <div>
+                    <h3 class="htc-h3">Platform Activity</h3>
+                    <p class="htc-text-muted htc-text-sm">Usage intensity over the past 12 months.</p>
+                </div>
+                <div class="htc-text-xs htc-text-muted htc-flex htc-items-center htc-gap-2">
+                    <span>Less</span>
+                    <div class="htc-flex htc-gap-1">
+                        <div class="htc-contribution-box" data-level="0" style="width: 10px; height: 10px;"></div>
+                        <div class="htc-contribution-box" data-level="1" style="width: 10px; height: 10px;"></div>
+                        <div class="htc-contribution-box" data-level="2" style="width: 10px; height: 10px;"></div>
+                        <div class="htc-contribution-box" data-level="3" style="width: 10px; height: 10px;"></div>
+                        <div class="htc-contribution-box" data-level="4" style="width: 10px; height: 10px;"></div>
+                    </div>
+                    <span>More</span>
+                </div>
+            </div>
+            <div id="activity-heatmap" class="htc-mt-4"></div>
+        </div>
+
+        <script>
+            window.addEventListener('load', () => {
+                // Revenue Line Chart
+                const revenueData = [
+                    { label: "Jan", value: 3100 },
+                    { label: "Feb", value: 3800 },
+                    { label: "Mar", value: 4200 },
+                    { label: "Apr", value: 4100 },
+                    { label: "May", value: 5200 },
+                    { label: "Jun", value: 5800 },
+                    { label: "Jul", value: 6100 },
+                    { label: "Aug", value: 5900 },
+                    { label: "Sep", value: 6400 },
+                    { label: "Oct", value: 7200 },
+                    { label: "Nov", value: 7800 },
+                    { label: "Dec", value: 8500 }
+                ];
+                HTCChart.line("#revenue-chart", revenueData, { 
+                    width: document.getElementById('revenue-chart').offsetWidth,
+                    height: 350,
+                    color: "var(--color-primary-600)"
+                });
+
+                // Channel Donut Chart
+                const channelData = [
+                    { label: "Direct", value: 45 },
+                    { label: "Social", value: 25 },
+                    { label: "Organic", value: 20 },
+                    { label: "Referral", value: 10 }
+                ];
+                HTCChart.donut("#channel-chart", channelData, {
+                    width: document.getElementById('channel-chart').offsetWidth,
+                    height: 350
+                });
+
+                // Activity Heatmap
+                const heatmapData = Array.from({ length: 371 }, (_, i) => ({
+                    count: Math.floor(Math.random() * 12),
+                    date: new Date(2023, 0, i + 1).toLocaleDateString()
+                }));
+                HTCContributionGrid.render("#activity-heatmap", heatmapData);
+            });
+        </script>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

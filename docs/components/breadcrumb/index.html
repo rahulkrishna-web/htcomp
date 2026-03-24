@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Breadcrumb" active="breadcrumb">
+        <p class="htc-lead">Displays the path to the current resource using a hierarchy of links.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A standard breadcrumb with slash separators.">
+                <div class="htc-breadcrumb">
+                    <span class="htc-breadcrumb-item"><a href="#" class="htc-breadcrumb-link">Home</a></span>
+                    <span class="htc-breadcrumb-separator">/</span>
+                    <span class="htc-breadcrumb-item"><a href="#" class="htc-breadcrumb-link">Components</a></span>
+                    <span class="htc-breadcrumb-separator">/</span>
+                    <span class="htc-breadcrumb-item"><span class="htc-breadcrumb-page">Breadcrumb</span></span>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Custom Separator" description="Breadcrumb using a chevron icon as a separator.">
+                <div class="htc-breadcrumb">
+                    <span class="htc-breadcrumb-item"><a href="#" class="htc-breadcrumb-link">Docs</a></span>
+                    <span class="htc-breadcrumb-separator">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </span>
+                    <span class="htc-breadcrumb-item"><a href="#" class="htc-breadcrumb-link">Layout</a></span>
+                    <span class="htc-breadcrumb-separator">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </span>
+                    <span class="htc-breadcrumb-item"><span class="htc-breadcrumb-page">Grid</span></span>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-breadcrumb</code></td>
+                            <td>Base container for the breadcrumb list.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-breadcrumb-item</code></td>
+                            <td>Wrapper for an individual level in the hierarchy.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-breadcrumb-link</code></td>
+                            <td>Styles for breadcrumb navigation links.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-breadcrumb-separator</code></td>
+                            <td>Wrapper for the divider between items.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-breadcrumb-page</code></td>
+                            <td>Styles for the active (current) page indicator.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

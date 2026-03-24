@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTComp - Product Page Pattern</title>
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        .product-gallery { margin-bottom: 2rem; }
+        .product-thumb-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1rem; }
+        .product-thumb { border-radius: var(--radius-md); overflow: hidden; cursor: pointer; border: 2px solid transparent; transition: border-color var(--transition-fast); }
+        .product-thumb.is-active { border-color: var(--color-primary-500); }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+
+    <htc-page title="Product Page" active="pattern-product">
+        <div class="htc-container htc-py-12">
+            <!-- Breadcrumbs -->
+            <nav class="htc-breadcrumb htc-mb-8">
+                <ol>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Electronics</a></li>
+                    <li class="is-active">Premium Headphones</li>
+                </ol>
+            </nav>
+
+            <div class="htc-grid htc-gap-12">
+                <!-- Gallery Section -->
+                <div class="htc-col-span-12 lg:htc-col-span-7">
+                    <div class="product-gallery">
+                        <div class="htc-aspect-square" style="background: var(--bg-muted); border-radius: var(--radius-xl); display: flex; align-items: center; justify-content: center; overflow: hidden;">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=2070&auto=format&fit=crop" alt="Main Product" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="product-thumb-grid">
+                            <div class="product-thumb is-active">
+                                <div class="htc-aspect-ratio htc-aspect-square">
+                                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=2070&auto=format&fit=crop" alt="Thumb 1" style="width: 100%; height: 100%; object-fit: cover;">
+                                </div>
+                            </div>
+                            <div class="product-thumb">
+                                <div class="htc-aspect-ratio htc-aspect-square">
+                                    <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?q=80&w=2070&auto=format&fit=crop" alt="Thumb 2" style="width: 100%; height: 100%; object-fit: cover;">
+                                </div>
+                            </div>
+                            <div class="product-thumb">
+                                <div class="htc-aspect-ratio htc-aspect-square">
+                                    <img src="https://images.unsplash.com/photo-1491924473391-afcf4335a219?q=80&w=2070&auto=format&fit=crop" alt="Thumb 3" style="width: 100%; height: 100%; object-fit: cover;">
+                                </div>
+                            </div>
+                            <div class="product-thumb">
+                                <div class="htc-aspect-ratio htc-aspect-square">
+                                    <img src="https://images.unsplash.com/photo-1524678606370-a47ad25cb82a?q=80&w=2069&auto=format&fit=crop" alt="Thumb 4" style="width: 100%; height: 100%; object-fit: cover;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tabs/Description Section -->
+                    <div class="htc-tabs htc-mt-12" id="product-info-tabs">
+                        <div class="htc-tabs-list">
+                            <button class="htc-tabs-trigger is-active" data-target="desc">Description</button>
+                            <button class="htc-tabs-trigger" data-target="specs">Technical Specs</button>
+                            <button class="htc-tabs-trigger" data-target="reviews">Reviews (128)</button>
+                        </div>
+                        <div id="desc" class="htc-tabs-content is-active">
+                            <div class="htc-p-6">
+                                <h3 class="htc-h3 htc-mb-4">Pure Sound, Zero Noise</h3>
+                                <p class="htc-p htc-text-muted htc-leading-relaxed">Experience audio like never before with our flagship headphones. Featuring industry-leading noise cancellation, 40-hour battery life, and crystal-clear frequency response from 10Hz to 40kHz.</p>
+                                <ul class="htc-list htc-mt-6">
+                                    <li>Active Noise Cancellation (ANC) with 3 modes</li>
+                                    <li>High-fidelity 40mm titanium drivers</li>
+                                    <li>Ergonomic memory foam ear cushions</li>
+                                    <li>Bluetooth 5.2 with multi-point connection</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div id="specs" class="htc-tabs-content">
+                            <div class="htc-p-6">
+                                <div class="htc-table-container">
+                                    <table class="htc-table">
+                                        <tbody>
+                                            <tr><td class="htc-font-medium">Driver Type</td><td>40mm Dynamic</td></tr>
+                                            <tr><td class="htc-font-medium">Frequency Response</td><td>10Hz - 40,000Hz</td></tr>
+                                            <tr><td class="htc-font-medium">Sensitivity</td><td>105 dB/mW</td></tr>
+                                            <tr><td class="htc-font-medium">Battery Life</td><td>Up to 40 Hours</td></tr>
+                                            <tr><td class="htc-font-medium">Weight</td><td>285g</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="reviews" class="htc-tabs-content">
+                            <div class="htc-p-6">
+                                <div class="htc-flex htc-flex-col htc-gap-6">
+                                    <div class="htc-flex htc-gap-4">
+                                        <div class="htc-avatar">JD</div>
+                                        <div>
+                                            <div class="htc-font-semibold">John Doe</div>
+                                            <div class="htc-text-xs htc-text-muted htc-mb-2">Verified Purchase • 2 days ago</div>
+                                            <p class="htc-text-sm">Best headphones I've ever owned. The ANC is incredible for my daily commute.</p>
+                                        </div>
+                                    </div>
+                                    <div class="htc-flex htc-gap-4 htc-border-t htc-pt-6">
+                                        <div class="htc-avatar">JS</div>
+                                        <div>
+                                            <div class="htc-font-semibold">Jane Smith</div>
+                                            <div class="htc-text-xs htc-text-muted htc-mb-2">Verified Purchase • 1 week ago</div>
+                                            <p class="htc-text-sm">Sound quality is superb, but they feel a bit heavy after few hours of use.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Detail Section -->
+                <div class="htc-col-span-12 lg:htc-col-span-5">
+                    <div class="htc-flex htc-flex-col htc-gap-6">
+                        <div>
+                            <span class="htc-badge htc-badge-secondary htc-mb-2">New Arrival</span>
+                            <h1 class="htc-h1">SoundPro Wireless X12</h1>
+                            <div class="htc-flex htc-items-center htc-gap-2 htc-mt-2">
+                                <div class="htc-flex htc-text-yellow-500">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" style="opacity: 0.3;"/></svg>
+                                </div>
+                                <span class="htc-text-sm htc-text-muted">(128 reviews)</span>
+                            </div>
+                        </div>
+
+                        <div class="htc-flex htc-items-baseline htc-gap-3">
+                            <span class="htc-h2 htc-text-primary-600">$299.00</span>
+                            <span class="htc-text-lg htc-text-muted htc-line-through">$349.00</span>
+                        </div>
+
+                        <div class="htc-separator"></div>
+
+                        <!-- Color Variants -->
+                        <div>
+                            <span class="htc-text-sm htc-font-semibold htc-mb-3 htc-block">Color</span>
+                            <div class="htc-flex htc-gap-2">
+                                <button class="htc-btn htc-btn-outline htc-p-1 htc-w-10 htc-h-10 htc-border-2" style="border-radius: 50%;"><div style="background: #111; width: 100%; height: 100%; border-radius: 50%;"></div></button>
+                                <button class="htc-btn htc-btn-outline htc-p-1 htc-w-10 htc-h-10 htc-border-transparent" style="border-radius: 50%;"><div style="background: #ddd; width: 100%; height: 100%; border-radius: 50%;"></div></button>
+                                <button class="htc-btn htc-btn-outline htc-p-1 htc-w-10 htc-h-10 htc-border-transparent" style="border-radius: 50%;"><div style="background: #445566; width: 100%; height: 100%; border-radius: 50%;"></div></button>
+                            </div>
+                        </div>
+
+                        <!-- Size/Option -->
+                        <div>
+                            <span class="htc-text-sm htc-font-semibold htc-mb-3 htc-block">Option</span>
+                            <div class="htc-btn-group">
+                                <button class="htc-btn htc-btn-primary">Standard</button>
+                                <button class="htc-btn htc-btn-outline">Pro Case (+ $49)</button>
+                            </div>
+                        </div>
+
+                        <div class="htc-flex htc-gap-4">
+                            <div class="htc-btn-group" style="height: 3rem;">
+                                <button class="htc-btn htc-btn-outline htc-p-4">-</button>
+                                <div class="htc-flex htc-items-center htc-px-6 htc-border-t htc-border-b htc-border-base">1</div>
+                                <button class="htc-btn htc-btn-outline htc-p-4">+</button>
+                            </div>
+                            <button class="htc-btn htc-btn-primary htc-flex-1" style="height: 3rem;">Add to Cart</button>
+                        </div>
+
+                        <div class="htc-card htc-bg-muted htc-border-none">
+                            <div class="htc-card-content htc-p-4 htc-flex htc-flex-col htc-gap-3">
+                                <div class="htc-flex htc-items-center htc-gap-3 htc-text-sm">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                                    <span>Free shipping over $100</span>
+                                </div>
+                                <div class="htc-flex htc-items-center htc-gap-3 htc-text-sm">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17"></path><path d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.8-2.8L13 15"></path><path d="M14 11V9a2 2 0 1 0-4 0v2"></path><path d="M20 15v2a2 2 0 0 0 2 2"></path><path d="M12 15h3"></path><path d="M3 11v-1a4 4 0 0 1 4-4h14"></path></svg>
+                                    <span>30 days money-back guarantee</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ/Collapsible Section -->
+                        <div class="htc-accordion htc-mt-4" data-single="true">
+                            <div class="htc-accordion-item">
+                                <button class="htc-accordion-trigger">
+                                    <span>Delivery Information</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="chevron"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                </button>
+                                <div class="htc-accordion-content">
+                                    <p class="htc-p htc-p-4 htc-text-sm">Standard delivery takes 3-5 business days. Express delivery available at checkout.</p>
+                                </div>
+                            </div>
+                            <div class="htc-accordion-item">
+                                <button class="htc-accordion-trigger">
+                                    <span>Returns & Exchanges</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="chevron"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                </button>
+                                <div class="htc-accordion-content">
+                                    <p class="htc-p htc-p-4 htc-text-sm">Returns accepted within 30 days of purchase. Item must be in original condition.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

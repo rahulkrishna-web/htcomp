@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Tabs" active="tabs">
+        <p class="htc-lead">A set of layered sections of content—known as tab panels—that are displayed one at a time.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A simple tab switcher for account settings.">
+                <div class="htc-tabs" id="account-tabs">
+                    <div class="htc-tabs-list">
+                        <button class="htc-tabs-trigger is-active" data-tabs-target="account-tabs" data-tab="account">Account</button>
+                        <button class="htc-tabs-trigger" data-tabs-target="account-tabs" data-tab="password">Password</button>
+                    </div>
+                    <div class="htc-tabs-content is-active" id="account-tabs-account">
+                        <div class="htc-card">
+                            <div class="htc-card-header">
+                                <h3 class="htc-card-title">Account</h3>
+                                <p class="htc-card-description">Make changes to your account here. Click save when you're done.</p>
+                            </div>
+                            <div class="htc-card-content htc-space-y-2">
+                                <div class="htc-field">
+                                    <label class="htc-label">Name</label>
+                                    <input class="htc-input" value="Rahul Krishna">
+                                </div>
+                            </div>
+                            <div class="htc-card-footer">
+                                <button class="htc-btn htc-btn-primary">Save changes</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="htc-tabs-content" id="account-tabs-password">
+                        <div class="htc-card">
+                            <div class="htc-card-header">
+                                <h3 class="htc-card-title">Password</h3>
+                                <p class="htc-card-description">Change your password here. After saving, you'll be logged out.</p>
+                            </div>
+                            <div class="htc-card-content htc-space-y-2">
+                                <div class="htc-field">
+                                    <label class="htc-label">New Password</label>
+                                    <input type="password" class="htc-input">
+                                </div>
+                            </div>
+                            <div class="htc-card-footer">
+                                <button class="htc-btn htc-btn-primary">Save password</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-tabs</code></td>
+                            <td>Base tabs container. Requires an <code>id</code>.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-tabs-list</code></td>
+                            <td>Container for the tab triggers.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-tabs-trigger</code></td>
+                            <td>The button that activates a tab. Requires <code>data-tabs-target</code> and <code>data-tab</code>.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-tabs-content</code></td>
+                            <td>The container for tab panel content. Requires an <code>id</code> matching <code>tabs-container-id + "-" + data-tab</code>.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

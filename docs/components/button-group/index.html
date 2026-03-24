@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Button Group" active="button-group">
+        <p class="htc-lead">Groups a series of buttons together on a single line.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A standard group of outline buttons.">
+                <div class="htc-btn-group">
+                    <button class="htc-btn htc-btn-outline">Left</button>
+                    <button class="htc-btn htc-btn-outline">Middle</button>
+                    <button class="htc-btn htc-btn-outline">Right</button>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Primary" description="Button groups also work with primary variants.">
+                <div class="htc-btn-group">
+                    <button class="htc-btn htc-btn-primary">Primary</button>
+                    <button class="htc-btn htc-btn-outline">Secondary</button>
+                    <button class="htc-btn htc-btn-outline">Tertiary</button>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Icons" description="Groups are great for icon buttons.">
+                <div class="htc-btn-group">
+                    <button class="htc-btn htc-btn-outline htc-btn-icon" aria-label="Align Left">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="17" y1="10" x2="3" y2="10"></line><line x1="21" y1="6" x2="3" y2="6"></line><line x1="21" y1="14" x2="3" y2="14"></line><line x1="17" y1="18" x2="3" y2="18"></line></svg>
+                    </button>
+                    <button class="htc-btn htc-btn-outline htc-btn-icon" aria-label="Align Center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="10" x2="6" y2="10"></line><line x1="21" y1="6" x2="3" y2="6"></line><line x1="21" y1="14" x2="3" y2="14"></line><line x1="18" y1="18" x2="6" y2="18"></line></svg>
+                    </button>
+                    <button class="htc-btn htc-btn-outline htc-btn-icon" aria-label="Align Right">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="21" y1="10" x2="7" y2="10"></line><line x1="21" y1="6" x2="3" y2="6"></line><line x1="21" y1="14" x2="3" y2="14"></line><line x1="21" y1="18" x2="7" y2="18"></line></svg>
+                    </button>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-btn-group</code></td>
+                            <td>Wrapper class to group buttons horizontally.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

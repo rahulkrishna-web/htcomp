@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Toggle" active="toggle">
+        <p class="htc-lead">A two-state button that can be either on or off.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A simple text-based toggle.">
+                <button class="htc-toggle" onclick="this.classList.toggle('is-active')">Bold</button>
+            </htc-demo>
+
+            <htc-demo title="With Icon" description="A toggle button with an icon.">
+                <button class="htc-toggle htc-w-9 htc-h-9 htc-p-0" onclick="this.classList.toggle('is-active')" aria-label="Toggle italic">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="4" x2="10" y2="4"></line><line x1="14" y1="20" x2="5" y2="20"></line><line x1="15" y1="4" x2="9" y2="20"></line></svg>
+                </button>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-toggle</code></td>
+                            <td>Base toggle styling. Changes appearance when <code>.is-active</code> is present.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.is-active</code></td>
+                            <td>The state indicating the toggle is "on".</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

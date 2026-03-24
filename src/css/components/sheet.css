@@ -1,0 +1,80 @@
+/* src/css/components/sheet.css */
+/* Sheet is functionally identical to a Drawer in Shadcn context. 
+   We extend the drawer classes to provide true name parity. */
+
+.htc-sheet-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  opacity: 0;
+  visibility: hidden;
+  transition: all var(--transition-normal);
+}
+
+.htc-sheet-content {
+  position: fixed;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-surface);
+  box-shadow: var(--shadow-xl);
+  transition: transform var(--transition-normal) cubic-bezier(0.32, 0.72, 0, 1);
+  will-change: transform;
+}
+
+/* Base sheet directions using identical drawer mechanics */
+.htc-sheet-right {
+  top: 0; right: 0; bottom: 0;
+  width: 24rem; /* 384px */
+  border-left: 1px solid var(--border-base);
+  transform: translateX(100%);
+}
+
+.htc-sheet-left {
+  top: 0; left: 0; bottom: 0;
+  width: 24rem;
+  border-right: 1px solid var(--border-base);
+  transform: translateX(-100%);
+}
+
+.htc-sheet-top {
+  top: 0; left: 0; right: 0;
+  height: auto;
+  min-height: 30vh;
+  border-bottom: 1px solid var(--border-base);
+  transform: translateY(-100%);
+}
+
+.htc-sheet-bottom {
+  bottom: 0; left: 0; right: 0;
+  height: auto;
+  min-height: 30vh;
+  border-top: 1px solid var(--border-base);
+  transform: translateY(100%);
+}
+
+.htc-sheet-overlay.is-active {
+  opacity: 1; visibility: visible;
+}
+.htc-sheet-overlay.is-active .htc-sheet-content {
+  transform: translate(0, 0);
+}
+
+.htc-sheet-header {
+  padding: var(--space-4) var(--space-6);
+  border-bottom: 1px solid var(--border-base);
+}
+
+.htc-sheet-body {
+  padding: var(--space-6);
+  flex: 1;
+  overflow-y: auto;
+}
+
+.htc-sheet-footer {
+  padding: var(--space-4) var(--space-6);
+  border-top: 1px solid var(--border-base);
+}

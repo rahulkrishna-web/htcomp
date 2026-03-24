@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing | HTComp Patterns</title>
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 3rem; }
+        @media (max-width: 992px) { .pricing-grid { grid-template-columns: 1fr; max-width: 450px; margin-left: auto; margin-right: auto; } }
+        .feature-list { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.75rem; }
+        .feature-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; color: var(--text-muted); }
+        .feature-icon { color: var(--color-primary-500); }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <nav class="htc-navbar htc-border-b">
+        <div class="htc-container htc-flex htc-items-center htc-justify-between">
+            <span class="htc-brand">HTComp</span>
+            <div class="htc-flex htc-gap-6 htc-hide-mobile">
+                <a href="#" class="htc-text-sm htc-font-medium htc-text-muted hover:htc-text-base">Product</a>
+                <a href="#" class="htc-text-sm htc-font-medium htc-text-muted hover:htc-text-base">Solutions</a>
+                <a href="#" class="htc-text-sm htc-font-medium">Pricing</a>
+            </div>
+            <button class="htc-btn htc-btn-primary htc-btn-sm">Get Started</button>
+        </div>
+    </nav>
+
+    <main class="htc-container htc-py-16">
+        <div class="htc-text-center htc-max-w-2xl htc-mx-auto">
+            <h1 class="htc-h1 htc-mb-4">Simple, transparent pricing</h1>
+            <p class="htc-lead htc-text-muted">Choose the perfect plan for your business needs. No hidden fees, no surprises.</p>
+            
+            <div class="htc-mt-8 htc-flex htc-items-center htc-justify-center htc-gap-4">
+                <span class="htc-text-sm htc-font-medium">Monthly</span>
+                <input type="checkbox" class="htc-switch" id="billing-toggle">
+                <span class="htc-text-sm htc-font-medium">Yearly <span class="htc-text-success-600 htc-text-xs htc-ml-1">(-20%)</span></span>
+            </div>
+        </div>
+
+        <div class="pricing-grid">
+            <!-- Free Plan -->
+            <div class="htc-card">
+                <div class="htc-card-header">
+                    <h3 class="htc-h4">Free</h3>
+                    <p class="htc-text-sm htc-text-muted">For individuals and hobbyists.</p>
+                </div>
+                <div class="htc-card-content htc-py-2">
+                    <div class="htc-flex htc-items-baseline htc-gap-1">
+                        <span class="htc-h2 htc-font-bold">$0</span>
+                        <span class="htc-text-muted">/month</span>
+                    </div>
+                    <div class="feature-list">
+                        <div class="feature-item"><svg class="feature-icon" width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> 5 Projects</div>
+                        <div class="feature-item"><svg class="feature-icon" width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> Community Support</div>
+                        <div class="feature-item"><svg class="feature-icon" width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> Core Components</div>
+                    </div>
+                </div>
+                <div class="htc-card-footer">
+                    <button class="htc-btn htc-btn-outline htc-w-full">Get Started</button>
+                </div>
+            </div>
+
+            <!-- Pro Plan -->
+            <div class="htc-card htc-border-primary-500 htc-shadow-lg" style="position: relative;">
+                <div style="position: absolute; top: -12px; left: 50%; transform: translateX(-50%);" class="htc-bg-primary-500 htc-text-white htc-text-xs htc-font-bold htc-px-3 htc-py-1 htc-rounded-full">MOST POPULAR</div>
+                <div class="htc-card-header">
+                    <h3 class="htc-h4">Pro</h3>
+                    <p class="htc-text-sm htc-text-muted">For professional developers.</p>
+                </div>
+                <div class="htc-card-content htc-py-2">
+                    <div class="htc-flex htc-items-baseline htc-gap-1">
+                        <span class="htc-h2 htc-font-bold" id="pro-price">$19</span>
+                        <span class="htc-text-muted">/month</span>
+                    </div>
+                    <div class="feature-list">
+                        <div class="feature-item"><svg class="feature-icon" width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> Unlimited Projects</div>
+                        <div class="feature-item"><svg class="feature-icon" width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> Priority Email Support</div>
+                        <div class="feature-item"><svg class="feature-icon" width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> All Pro Components</div>
+                        <div class="feature-item"><svg class="feature-icon" width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> Custom Branding</div>
+                    </div>
+                </div>
+                <div class="htc-card-footer">
+                    <button class="htc-btn htc-btn-primary htc-w-full">Upgrade Now</button>
+                </div>
+            </div>
+
+            <!-- Enterprise Plan -->
+            <div class="htc-card">
+                <div class="htc-card-header">
+                    <h3 class="htc-h4">Enterprise</h3>
+                    <p class="htc-text-sm htc-text-muted">For large-scale applications.</p>
+                </div>
+                <div class="htc-card-content htc-py-2">
+                    <div class="htc-flex htc-items-baseline htc-gap-1">
+                        <span class="htc-h2 htc-font-bold">Custom</span>
+                    </div>
+                    <div class="feature-list">
+                        <div class="feature-item"><svg class="feature-icon" width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> Dedicated Support</div>
+                        <div class="feature-item"><svg class="feature-icon" width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> SSO & SAML Identity</div>
+                        <div class="feature-item"><svg class="feature-icon" width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> 99.9% Uptime SLA</div>
+                    </div>
+                </div>
+                <div class="htc-card-footer">
+                    <button class="htc-btn htc-btn-outline htc-w-full">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="htc-mt-24 htc-max-w-3xl htc-mx-auto">
+            <h2 class="htc-h2 htc-text-center htc-mb-12">Frequently Asked Questions</h2>
+            <div class="htc-accordion">
+                <div class="htc-accordion-item">
+                    <button class="htc-accordion-trigger" onclick="this.parentElement.classList.toggle('is-active')">
+                        Can I cancel my subscription?
+                    </button>
+                    <div class="htc-accordion-content">
+                        Yes, you can cancel your subscription at any time from your account settings. You will continue to have access to your plan until the end of your billing cycle.
+                    </div>
+                </div>
+                <div class="htc-accordion-item">
+                    <button class="htc-accordion-trigger" onclick="this.parentElement.classList.toggle('is-active')">
+                        Do you offer a free trial for the Pro plan?
+                    </button>
+                    <div class="htc-accordion-content">
+                        We offer a 14-day free trial for the Pro plan so you can explore all features before committing.
+                    </div>
+                </div>
+                <div class="htc-accordion-item">
+                    <button class="htc-accordion-trigger" onclick="this.parentElement.classList.toggle('is-active')">
+                        What forms of payment do you accept?
+                    </button>
+                    <div class="htc-accordion-content">
+                        We accept all major credit cards, PayPal, and Apple Pay. For Enterprise customers, we also support bank transfers.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="htc-footer htc-border-t htc-mt-16">
+        <div class="htc-container htc-py-12 htc-text-center htc-text-muted htc-text-sm">
+            &copy; 2026 HTComp. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="../../../src/js/core.js"></script>
+    <script>
+        const toggle = document.getElementById('billing-toggle');
+        const priceEl = document.getElementById('pro-price');
+        toggle.addEventListener('change', () => {
+            if (toggle.checked) {
+                priceEl.textContent = '$15'; // 19 - ~20%
+            } else {
+                priceEl.textContent = '$19';
+            }
+        });
+    </script>
+</body>
+</html>

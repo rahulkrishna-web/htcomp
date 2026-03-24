@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Field" active="field">
+        <p class="htc-lead">A utility component for wrapping labels, inputs, and feedback messages.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A standard form field with a label and input.">
+                <div class="htc-max-w-sm">
+                    <div class="htc-field">
+                        <label class="htc-label">Email</label>
+                        <input type="email" class="htc-input" placeholder="m@example.com">
+                        <p class="htc-field-description">We'll never share your email with anyone else.</p>
+                    </div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="With Error" description="A field in an error state.">
+                <div class="htc-max-w-sm">
+                    <div class="htc-field has-error">
+                        <label class="htc-label">Password</label>
+                        <input type="password" class="htc-input" value="12345">
+                        <p class="htc-field-message is-error">Password must be at least 8 characters.</p>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-field</code></td>
+                            <td>Flex container for form field elements (vertical stack).</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-label</code></td>
+                            <td>Base styling for form labels.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-field-description</code></td>
+                            <td>Styles for hint/description text.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-field-message</code></td>
+                            <td>Styles for validation messages.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.is-error</code></td>
+                            <td>Modifier for error messages (red color).</td>
+                        </tr>
+                        <tr>
+                            <td><code>.has-error</code></td>
+                            <td>Modifier for the .htc-field container to highlight the input.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

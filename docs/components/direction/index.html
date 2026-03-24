@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Direction" active="direction">
+        <p class="htc-lead">Utilities for handling Right-to-Left (RTL) layouts and text directions.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Ltr vs Rtl" description="Toggle direction for text and layout alignment.">
+                <div class="htc-grid htc-grid-cols-2 htc-gap-4">
+                    <div class="htc-dir-ltr htc-p-4 htc-border htc-rounded-md">
+                        <p class="htc-font-medium">Left-to-Right (Default)</p>
+                        <p class="htc-text-muted htc-mt-2">This text flows from left to right. Buttons and icons align normally.</p>
+                    </div>
+                    <div class="htc-dir-rtl htc-p-4 htc-border htc-rounded-md">
+                        <p class="htc-font-medium">Right-to-Left (Arabic/Hebrew)</p>
+                        <p class="htc-text-muted htc-mt-2">هذا النص يتدفق من اليمين إلى اليسار. يتم محاذاة الأزرار والأيقونات وفقًا لذلك.</p>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-dir-ltr</code></td>
+                            <td>Forces left-to-right direction.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-dir-rtl</code></td>
+                            <td>Forces right-to-left direction and right text alignment.</td>
+                        </tr>
+                        <tr>
+                            <td><code>[dir="rtl"]</code></td>
+                            <td>Attribute selector for global RTL overrides (used in components like Sheet/Sidebar).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

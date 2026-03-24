@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Item" active="item">
+        <p class="htc-lead">A generic list item utility for menus, dropdowns, and search results.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A simple interactive list item.">
+                <div class="htc-max-w-xs htc-border htc-rounded-md htc-p-1">
+                    <button class="htc-item">Profile</button>
+                    <button class="htc-item">Settings</button>
+                    <button class="htc-item htc-item-active" aria-selected="true">Billing</button>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="With Shortcut" description="Items featuring secondary text or keyboard shortcuts.">
+                <div class="htc-max-w-xs htc-border htc-rounded-md htc-p-1">
+                    <div class="htc-item">
+                        <span>New Tab</span>
+                        <span class="htc-item-shortcut">⌘T</span>
+                    </div>
+                    <div class="htc-item">
+                        <span>Save Page</span>
+                        <span class="htc-item-shortcut">⌘S</span>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-item</code></td>
+                            <td>Base interactive list item styling.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-item-shortcut</code></td>
+                            <td>Muted secondary text aligned to the right.</td>
+                        </tr>
+                        <tr>
+                            <td><code>[aria-selected="true"]</code></td>
+                            <td>Active/Selected state (uses <code>var(--bg-muted)</code>).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

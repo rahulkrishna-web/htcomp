@@ -1,0 +1,10 @@
+node_modules
+dist/*.map
+.DS_Store
+.env
+.gemini
+tmp
+memory.md
+implementation_plan.md
+brain
+*.log

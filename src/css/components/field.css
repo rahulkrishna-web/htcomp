@@ -1,0 +1,30 @@
+/* src/css/components/field.css */
+/* Utility wrappers for standard form fields (Label + Input + Description + Message) */
+.htc-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.htc-field-description {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-top: -0.25rem;
+}
+
+.htc-field-message {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.htc-field-message.is-error {
+  color: var(--color-danger-600);
+}
+
+.htc-field.has-error .htc-input {
+  border-color: var(--color-danger-500);
+}
+.htc-field.has-error .htc-input:focus {
+  box-shadow: 0 0 0 2px var(--bg-surface), 0 0 0 4px var(--color-danger-500);
+}

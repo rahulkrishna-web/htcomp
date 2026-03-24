@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        .vis-demo-item { padding: 1rem; border-radius: var(--radius-md); text-align: center; font-weight: 600; }
+        .vis-show { background: var(--color-success-50); border: 2px solid var(--color-success-200); color: var(--color-success-700); }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Responsive Visibility" active="layout-responsive-visiblity">
+        <p class="htc-lead">Utilities to show or hide elements selectively based on the screen size.</p>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Hide on Mobile</h2>
+            <p class="htc-text-muted htc-mb-6">Use <code>.htc-hide-mobile</code> to remove an element when the screen width is less than 768px.</p>
+            
+            <htc-demo title="Mobile Filtering" description="This box will disappear on mobile screens.">
+                <div class="vis-demo-item vis-show htc-hide-mobile">
+                    I am only visible on Tablet and Desktop
+                </div>
+                <p class="htc-text-xs htc-text-muted htc-mt-4 htc-block lg:htc-hidden">The box above is currently hidden.</p>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Show on Desktop Only</h2>
+            <p class="htc-text-muted htc-mb-6">Use <code>.htc-show-desktop</code> to keep an element hidden by default and only display it on screens ≥768px.</p>
+            
+            <htc-demo title="Desktop Exclusivity" description="A reversed visibility pattern.">
+                <div class="vis-demo-item vis-show htc-show-desktop">
+                    Desktop Only Special Offer
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Standard Display Utilities</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Property</th>
+                            <th>Behavior</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-hidden</code></td>
+                            <td><code>display: none</code></td>
+                            <td>Hidden everywhere</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-block</code></td>
+                            <td><code>display: block</code></td>
+                            <td>Standard block behavior</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-inline</code></td>
+                            <td><code>display: inline</code></td>
+                            <td>Inline flow behavior</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

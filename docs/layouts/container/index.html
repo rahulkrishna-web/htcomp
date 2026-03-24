@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        .container-demo { background: var(--color-primary-50); border: 2px solid var(--color-primary-200); padding: 1rem; border-radius: var(--radius-md); text-align: center; color: var(--color-primary-700); font-weight: 600; }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Container" active="layout-container">
+        <p class="htc-lead">Containers are the basic building blocks that center your content and provide responsive padding.</p>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Standard Container</h2>
+            <p class="htc-text-muted htc-mb-6">The <code>.htc-container</code> centers content and has a responsive <code>max-width</code> at different breakpoints.</p>
+            
+            <htc-demo title="Centered Container" description="Content is centered with a max-width limit.">
+                <div class="htc-container">
+                    <div class="container-demo">Standard Centered Container</div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Fluid Container</h2>
+            <p class="htc-text-muted htc-mb-6">The <code>.htc-container-fluid</code> stretches to fill 100% of the available width, regardless of the screen size.</p>
+            
+            <htc-demo title="Full Width" description="Ideal for dashboard main content areas.">
+                <div class="htc-container-fluid">
+                    <div class="container-demo">Fluid Container (100% Width)</div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Breakpoints</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Breakpoint</th>
+                            <th>Class</th>
+                            <th>Max Width</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mobile (<640px)</td>
+                            <td><code>.htc-container</code></td>
+                            <td>100%</td>
+                        </tr>
+                        <tr>
+                            <td>Small (≥640px)</td>
+                            <td><code>.htc-container</code></td>
+                            <td>640px</td>
+                        </tr>
+                        <tr>
+                            <td>Medium (≥768px)</td>
+                            <td><code>.htc-container</code></td>
+                            <td>768px</td>
+                        </tr>
+                        <tr>
+                            <td>Large (≥1024px)</td>
+                            <td><code>.htc-container</code></td>
+                            <td>1024px</td>
+                        </tr>
+                        <tr>
+                            <td>X-Large (≥1280px)</td>
+                            <td><code>.htc-container</code></td>
+                            <td>1280px</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

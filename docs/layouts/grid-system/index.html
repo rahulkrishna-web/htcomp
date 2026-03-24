@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        .grid-demo-col { background: var(--bg-surface); border: 1px solid var(--border-base); padding: 1rem; text-align: center; border-radius: var(--radius-sm); font-size: 0.875rem; color: var(--text-muted); }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Grid System" active="layout-grid-system">
+        <p class="htc-lead">A powerful 12-column responsive grid system for building complex layouts.</p>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Basic Grid</h2>
+            <p class="htc-text-muted htc-mb-6">Use <code>.htc-grid</code> to create a grid container. By default, it's a single column on mobile and 12 columns on desktop.</p>
+            
+            <htc-demo title="12-Column Grid" description="Each box spans 1 column by default on desktop.">
+                <div class="htc-grid htc-gap-4 htc-grid-cols-12">
+                    <div class="grid-demo-col">1</div>
+                    <div class="grid-demo-col">2</div>
+                    <div class="grid-demo-col">3</div>
+                    <div class="grid-demo-col">4</div>
+                    <div class="grid-demo-col">5</div>
+                    <div class="grid-demo-col">6</div>
+                    <div class="grid-demo-col">7</div>
+                    <div class="grid-demo-col">8</div>
+                    <div class="grid-demo-col">9</div>
+                    <div class="grid-demo-col">10</div>
+                    <div class="grid-demo-col">11</div>
+                    <div class="grid-demo-col">12</div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Column Spanning</h2>
+            <p class="htc-text-muted htc-mb-6">Combine <code>.htc-col-span-x</code> classes to control how many columns an element should bridge.</p>
+            
+            <htc-demo title="Varied Spans" description="Mixing different column widths.">
+                <div class="htc-grid htc-gap-4">
+                    <div class="md:htc-col-span-8 grid-demo-col">Span 8</div>
+                    <div class="md:htc-col-span-4 grid-demo-col">Span 4</div>
+                    <div class="md:htc-col-span-3 grid-demo-col">Span 3</div>
+                    <div class="md:htc-col-span-3 grid-demo-col">Span 3</div>
+                    <div class="md:htc-col-span-6 grid-demo-col">Span 6</div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Gap Utilities</h2>
+            <p class="htc-text-muted htc-mb-6">Control the spacing between grid items using <code>.htc-gap-x</code> classes.</p>
+            
+            <htc-demo title="Gap Scaling" description="A grid with a larger gap (gap-8).">
+                <div class="htc-grid htc-grid-cols-12 htc-gap-8">
+                    <div class="htc-col-span-3 grid-demo-col">Item 1</div>
+                    <div class="htc-col-span-3 grid-demo-col">Item 2</div>
+                    <div class="htc-col-span-3 grid-demo-col">Item 3</div>
+                    <div class="htc-col-span-3 grid-demo-col">Item 4</div>
+                </div>
+            </htc-demo>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

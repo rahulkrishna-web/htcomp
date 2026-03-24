@@ -1,0 +1,36 @@
+/* src/css/components/toggle.css */
+.htc-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  background-color: transparent;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.htc-toggle:hover {
+  background-color: var(--bg-muted);
+  color: var(--text-base);
+}
+
+.htc-toggle[aria-pressed="true"],
+.htc-toggle.is-active {
+  background-color: var(--bg-muted);
+  color: var(--text-base);
+}
+
+.htc-toggle:focus-visible {
+  box-shadow: 0 0 0 2px var(--bg-surface), 0 0 0 4px var(--color-primary-500);
+}
+
+.htc-toggle:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

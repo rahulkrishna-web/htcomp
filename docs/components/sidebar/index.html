@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        .demo-sidebar-wrapper { display: flex; height: 300px; border: 1px solid var(--border-base); border-radius: var(--radius-md); overflow: hidden; }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Sidebar" active="sidebar">
+        <p class="htc-lead">A vertical navigation component often used for application dashboards and documentation sites.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Application Sidebar" description="A standard sidebar with a header, scrollable content, and a footer.">
+                <div class="demo-sidebar-wrapper">
+                    <aside class="htc-sidebar" style="position: relative; height: 100%; width: 200px;">
+                        <div class="htc-sidebar-header">HTComp</div>
+                        <div class="htc-sidebar-content">
+                            <a href="#" class="htc-sidebar-nav-item is-active">Dashboard</a>
+                            <a href="#" class="htc-sidebar-nav-item">Projects</a>
+                            <a href="#" class="htc-sidebar-nav-item">Team</a>
+                            <div class="htc-sidebar-nav-nested">
+                                <a href="#" class="htc-sidebar-nav-item">Settings</a>
+                                <a href="#" class="htc-sidebar-nav-item">Billing</a>
+                            </div>
+                        </div>
+                        <div class="htc-sidebar-footer">
+                            <a href="#" class="htc-sidebar-nav-item">Sign Out</a>
+                        </div>
+                    </aside>
+                    <main style="flex: 1; padding: 1.5rem; background: var(--bg-surface);">
+                        <p class="htc-text-muted">Main content area example.</p>
+                    </main>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-sidebar</code></td>
+                            <td>Base sidebar container.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-sidebar-header</code></td>
+                            <td>Sticky header section.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-sidebar-content</code></td>
+                            <td>Scrollable main navigation area.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-sidebar-footer</code></td>
+                            <td>Sticky footer section.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-sidebar-nav-item</code></td>
+                            <td>A navigation link. Add <code>.is-active</code> for highlighted state.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-sidebar-nav-nested</code></td>
+                            <td>Inndented container for nested navigation items.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

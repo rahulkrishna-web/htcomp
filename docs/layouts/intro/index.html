@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        .layout-demo-box { 
+            padding: 1.5rem; 
+            border: 2px dashed #e2e2e2; 
+            border-radius: var(--radius-lg); 
+            background: #fdfdfd; 
+            color: #8c8872;
+            text-align: center;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Layout & Fluidity" active="layout-intro">
+        <p class="htc-lead">HTComp is built on a "fluid-first" philosophy, prioritizing app-like layouts that scale elegantly from mobile to ultra-wide displays.</p>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Design Principles</h2>
+            <div class="htc-grid htc-grid-cols-1 md:htc-grid-cols-3 htc-gap-6 htc-mt-6">
+                <div class="htc-card htc-p-6">
+                    <h4 class="htc-h4 htc-mb-2">🌊 Fluidity</h4>
+                    <p class="htc-text-sm htc-text-muted">No fixed screen bounds. HTComp layouts expand to fill the available space while maintaining readability through generous margins.</p>
+                </div>
+                <div class="htc-card htc-p-6">
+                    <h4 class="htc-h4 htc-mb-2">🧱 Primitives</h4>
+                    <p class="htc-text-sm htc-text-muted">Complex UIs are built from small, layout-agnostic primitives like Stacks, Grids, and Containers.</p>
+                </div>
+                <div class="htc-card htc-p-6">
+                    <h4 class="htc-h4 htc-mb-2">📱 App-Like</h4>
+                    <p class="htc-text-sm htc-text-muted">Optimized for dashboard-style interfaces with sticky sidebars, scrollable areas, and fixed headers.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Fluid Container Demo</h2>
+            <p class="htc-text-muted htc-mb-6">The <code>.htc-container-fluid</code> class allows your content to stretch to the edges of its parent, ideal for modern dashboards.</p>
+            
+            <htc-demo title="Fluid Spacing" description="Observe how the content fills the width while maintaining consistent padding.">
+                <div class="htc-container-fluid">
+                    <div class="layout-demo-box">
+                        Fluid Container (100% Width)
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Responsive Grid Preview</h2>
+            <p class="htc-text-muted htc-mb-6">Our 12-column grid system is the backbone of all HTComp page patterns.</p>
+            
+            <htc-demo title="Grid Layout" description="Columns stack on mobile and span evenly on desktop.">
+                <div class="htc-grid htc-grid-cols-1 md:htc-grid-cols-12 htc-gap-4">
+                    <div class="md:htc-col-span-4 layout-demo-box">Col 4</div>
+                    <div class="md:htc-col-span-8 layout-demo-box">Col 8</div>
+                    <div class="md:htc-col-span-6 layout-demo-box">Col 6</div>
+                    <div class="md:htc-col-span-6 layout-demo-box">Col 6</div>
+                </div>
+            </htc-demo>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

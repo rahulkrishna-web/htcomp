@@ -1,0 +1,47 @@
+/* src/css/components/input-otp.css */
+.htc-otp-group {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.htc-otp-slot {
+  position: relative;
+  display: flex;
+  height: 2.5rem; /* 40px */
+  width: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-base);
+  background-color: var(--bg-surface);
+  font-size: 0.875rem;
+  transition: all var(--transition-fast);
+}
+
+.htc-otp-slot.is-active {
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px var(--ring-primary);
+  z-index: 10;
+}
+
+.htc-otp-separator {
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.htc-otp-separator svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Hidden input that sits over slots */
+.htc-otp-input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: default;
+  font-family: monospace;
+  letter-spacing: 2em;
+}

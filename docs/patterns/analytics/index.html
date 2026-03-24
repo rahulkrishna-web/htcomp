@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics Dashboard - HTComp</title>
+    <link rel="stylesheet" href="../../src/css/htcomp.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <style>
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(1, minmax(0, 1fr));
+            gap: 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .dashboard-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (min-width: 1280px) {
+            .dashboard-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <script src="../../src/js/pubsub.js"></script>
+    <script src="../../src/js/components/chart.js"></script>
+    <script src="../../src/js/components/contribution-grid.js"></script>
+
+    <div class="htc-flex htc-h-screen htc-overflow-hidden">
+        <!-- Sidebar -->
+        <aside class="htc-w-64 htc-border-r htc-bg-surface htc-hidden lg:htc-flex htc-flex-col">
+            <div class="htc-p-6 htc-border-b htc-font-bold htc-text-xl htc-flex htc-items-center htc-gap-2">
+                <div class="htc-w-8 htc-h-8 htc-bg-primary htc-rounded-md htc-flex htc-items-center htc-justify-center htc-text-white">A</div>
+                Analytics
+            </div>
+            <nav class="htc-p-4 htc-flex-1 htc-space-y-1">
+                <a href="#" class="htc-item htc-bg-muted htc-font-medium">Overview</a>
+                <a href="#" class="htc-item">Customers</a>
+                <a href="#" class="htc-item">Products</a>
+                <a href="#" class="htc-item">Settings</a>
+            </nav>
+            <div class="htc-p-4 htc-border-t">
+                <div class="htc-item">
+                    <div class="htc-flex htc-items-center htc-gap-3">
+                        <div class="htc-w-8 htc-h-8 htc-bg-secondary htc-rounded-full"></div>
+                        <span>Acme Inc.</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="htc-flex-1 htc-overflow-y-auto htc-p-6 lg:htc-p-10 htc-space-y-8">
+            <header class="htc-flex htc-items-center htc-justify-between">
+                <div>
+                    <h1 class="htc-h1">Dashboard</h1>
+                    <p class="htc-text-muted">Welcome back, here's what's happening today.</p>
+                </div>
+                <div class="htc-flex htc-gap-3">
+                    <button class="htc-btn htc-btn-outline">Download Report</button>
+                    <button class="htc-btn htc-btn-primary">New Action</button>
+                </div>
+            </header>
+
+            <!-- Metric Cards -->
+            <div class="dashboard-grid htc-grid">
+                <div class="htc-card htc-p-6">
+                    <div class="htc-flex htc-items-center htc-justify-between htc-mb-2">
+                        <span class="htc-text-sm htc-font-medium htc-text-muted">Total Revenue</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="htc-text-muted"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <div class="htc-text-2xl htc-font-bold">$45,231.89</div>
+                    <div class="htc-text-xs htc-text-success htc-mt-1">+20.1% from last month</div>
+                </div>
+                <div class="htc-card htc-p-6">
+                    <div class="htc-flex htc-items-center htc-justify-between htc-mb-2">
+                        <span class="htc-text-sm htc-font-medium htc-text-muted">Subscriptions</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="htc-text-muted"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <div class="htc-text-2xl htc-font-bold">+2,350</div>
+                    <div class="htc-text-xs htc-text-success htc-mt-1">+180.1% from last month</div>
+                </div>
+                <div class="htc-card htc-p-6">
+                    <div class="htc-flex htc-items-center htc-justify-between htc-mb-2">
+                        <span class="htc-text-sm htc-font-medium htc-text-muted">Sales</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="htc-text-muted"><rect width="20" height="14" x="2" y="5" rx="2"></rect><path d="M2 10h20"></path></svg>
+                    </div>
+                    <div class="htc-text-2xl htc-font-bold">+12,234</div>
+                    <div class="htc-text-xs htc-text-success htc-mt-1">+19% from last month</div>
+                </div>
+                <div class="htc-card htc-p-6">
+                    <div class="htc-flex htc-items-center htc-justify-between htc-mb-2">
+                        <span class="htc-text-sm htc-font-medium htc-text-muted">Active Now</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="htc-text-muted"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                    </div>
+                    <div class="htc-text-2xl htc-font-bold">+573</div>
+                    <div class="htc-text-xs htc-text-success htc-mt-1">+201 since last hour</div>
+                </div>
+            </div>
+
+            <!-- Main Charts Section -->
+            <div class="htc-grid htc-grid-cols-1 lg:htc-grid-cols-7 htc-gap-6">
+                <!-- Overview Chart -->
+                <div class="htc-card htc-p-6 lg:htc-col-span-4">
+                    <div class="htc-flex htc-items-center htc-justify-between htc-mb-6">
+                        <h3 class="htc-h3">Overview</h3>
+                        <div class="htc-badge htc-badge-outline htc-bg-muted">Monthly Revenue</div>
+                    </div>
+                    <div id="overview-chart" class="htc-chart-wrapper" style="border:none; padding:0; height:350px;"></div>
+                </div>
+
+                <!-- Recent Sales -->
+                <div class="htc-card htc-p-6 lg:htc-col-span-3">
+                    <h3 class="htc-h3">Recent Sales</h3>
+                    <p class="htc-text-sm htc-text-muted htc-mb-6">You made 265 sales this month.</p>
+                    <div class="htc-space-y-6">
+                        <div class="htc-flex htc-items-center">
+                            <div class="htc-w-9 htc-h-9 htc-bg-muted htc-rounded-full htc-mr-4"></div>
+                            <div class="htc-flex-1">
+                                <p class="htc-text-sm htc-font-medium">Olivia Martin</p>
+                                <p class="htc-text-xs htc-text-muted">olivia.martin@email.com</p>
+                            </div>
+                            <div class="htc-font-medium">+$1,999.00</div>
+                        </div>
+                        <div class="htc-flex htc-items-center">
+                            <div class="htc-w-9 htc-h-9 htc-bg-muted htc-rounded-full htc-mr-4"></div>
+                            <div class="htc-flex-1">
+                                <p class="htc-text-sm htc-font-medium">Jackson Lee</p>
+                                <p class="htc-text-xs htc-text-muted">jackson.lee@email.com</p>
+                            </div>
+                            <div class="htc-font-medium">+$39.00</div>
+                        </div>
+                        <div class="htc-flex htc-items-center">
+                            <div class="htc-w-9 htc-h-9 htc-bg-muted htc-rounded-full htc-mr-4"></div>
+                            <div class="htc-flex-1">
+                                <p class="htc-text-sm htc-font-medium">Isabella Nguyen</p>
+                                <p class="htc-text-xs htc-text-muted">isabella.nguyen@email.com</p>
+                            </div>
+                            <div class="htc-font-medium">+$299.00</div>
+                        </div>
+                        <div class="htc-flex htc-items-center">
+                            <div class="htc-w-9 htc-h-9 htc-bg-muted htc-rounded-full htc-mr-4"></div>
+                            <div class="htc-flex-1">
+                                <p class="htc-text-sm htc-font-medium">William Kim</p>
+                                <p class="htc-text-xs htc-text-muted">will@email.com</p>
+                            </div>
+                            <div class="htc-font-medium">+$99.00</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contribution Grid (Lower Section) -->
+            <div class="htc-card htc-p-6">
+                <div class="htc-flex htc-items-center htc-justify-between htc-mb-6">
+                    <div>
+                        <h3 class="htc-h3">Activity Feed</h3>
+                        <p class="htc-text-sm htc-text-muted">Your contribution patterns over the last 12 months.</p>
+                    </div>
+                    <button class="htc-btn htc-btn-ghost htc-btn-sm htc-text-muted">View all activity</button>
+                </div>
+                <div id="activity-grid" class="htc-w-full htc-overflow-x-auto"></div>
+                <div class="htc-flex htc-items-center htc-justify-end htc-mt-4 htc-gap-2 htc-text-xs htc-text-muted">
+                    <span>Less</span>
+                    <div class="htc-contribution-box" data-level="0"></div>
+                    <div class="htc-contribution-box" data-level="1"></div>
+                    <div class="htc-contribution-box" data-level="2"></div>
+                    <div class="htc-contribution-box" data-level="3"></div>
+                    <div class="htc-contribution-box" data-level="4"></div>
+                    <span>More</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../../src/js/core.js"></script>
+    <script>
+        window.addEventListener('load', () => {
+            // Render Bar Chart
+            const barData = [
+                { label: "Jan", value: Math.floor(Math.random() * 5000) + 1000 },
+                { label: "Feb", value: Math.floor(Math.random() * 5000) + 1000 },
+                { label: "Mar", value: Math.floor(Math.random() * 5000) + 1000 },
+                { label: "Apr", value: Math.floor(Math.random() * 5000) + 1000 },
+                { label: "May", value: Math.floor(Math.random() * 5000) + 1000 },
+                { label: "Jun", value: Math.floor(Math.random() * 5000) + 1000 },
+                { label: "Jul", value: Math.floor(Math.random() * 5000) + 1000 },
+                { label: "Aug", value: Math.floor(Math.random() * 5000) + 1000 },
+                { label: "Sep", value: Math.floor(Math.random() * 5000) + 1000 },
+                { label: "Oct", value: Math.floor(Math.random() * 5000) + 1000 },
+                { label: "Nov", value: Math.floor(Math.random() * 5000) + 1000 },
+                { label: "Dec", value: Math.floor(Math.random() * 5000) + 1000 }
+            ];
+            HTCChart.bar("#overview-chart", barData, { color: "var(--color-primary-500)", height: 350 });
+
+            // Render Contribution Grid
+            const gridData = Array.from({ length: 53 * 7 }, () => ({
+                count: Math.floor(Math.random() * 12)
+            }));
+            HTCContributionGrid.render("#activity-grid", gridData);
+        });
+    </script>
+</body>
+</html>

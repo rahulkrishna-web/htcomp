@@ -1,0 +1,43 @@
+/* src/css/components/input-group.css */
+.htc-input-group {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+}
+
+.htc-input-group .htc-input {
+  border-radius: 0;
+  flex: 1 1 auto;
+  width: 1%;
+}
+
+.htc-input-group > *:first-child,
+.htc-input-group > *:first-child .htc-input {
+  border-top-left-radius: var(--radius-md);
+  border-bottom-left-radius: var(--radius-md);
+}
+
+.htc-input-group > *:last-child,
+.htc-input-group > *:last-child .htc-input {
+  border-top-right-radius: var(--radius-md);
+  border-bottom-right-radius: var(--radius-md);
+}
+
+.htc-input-group-text {
+  display: flex;
+  align-items: center;
+  padding: 0 var(--space-3);
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  text-align: center;
+  white-space: nowrap;
+  background-color: var(--bg-muted);
+  border: 1px solid var(--border-base);
+}
+
+/* Fix double borders between elements */
+.htc-input-group > .htc-input-group-text:not(:first-child),
+.htc-input-group > .htc-input:not(:first-child) {
+  margin-left: -1px;
+}

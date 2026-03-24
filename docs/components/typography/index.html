@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Typography" active="typography">
+        <p class="htc-lead">Styles for headings, paragraphs, lists...etc</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Headings" description="A set of standard heading styles.">
+                <div class="htc-space-y-4">
+                    <h1 class="htc-h1">H1: The Quick Brown Fox</h1>
+                    <h2 class="htc-h2">H2: The Quick Brown Fox</h2>
+                    <h3 class="htc-h3">H3: The Quick Brown Fox</h3>
+                    <h4 class="htc-h4">H4: The Quick Brown Fox</h4>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Body Text" description="Styles for paragraphs and descriptive text.">
+                <div class="htc-space-y-6">
+                    <div>
+                        <p class="htc-lead htc-mb-1">Lead: A larger font size for introductory paragraphs.</p>
+                        <p class="htc-p">Paragraph: Standard body text used for most content. This is the default paragraph style in HTComp.</p>
+                    </div>
+                    <div>
+                        <p class="htc-large htc-mb-1">Large: Slightly larger than normal body text.</p>
+                        <p class="htc-small htc-mb-1">Small: Used for subtext and captions.</p>
+                        <p class="htc-muted">Muted: Low-contrast text for less important information.</p>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><code>.htc-h1</code></td><td>3rem font-size, extra-bold.</td></tr>
+                        <tr><td><code>.htc-h2</code></td><td>2.25rem font-size, semi-bold.</td></tr>
+                        <tr><td><code>.htc-h3</code></td><td>1.875rem font-size, semi-bold.</td></tr>
+                        <tr><td><code>.htc-h4</code></td><td>1.5rem font-size, semi-bold.</td></tr>
+                        <tr><td><code>.htc-lead</code></td><td>1.25rem font-size, light text.</td></tr>
+                        <tr><td><code>.htc-p</code></td><td>Standard 1rem font-size with line-height.</td></tr>
+                        <tr><td><code>.htc-large</code></td><td>1.125rem semi-bold text.</td></tr>
+                        <tr><td><code>.htc-small</code></td><td>0.875rem font-size, medium weight.</td></tr>
+                        <tr><td><code>.htc-muted</code></td><td>Standard size with reduced opacity.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

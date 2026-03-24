@@ -1,0 +1,15 @@
+/* src/css/components/date-picker.css */
+.htc-date-picker-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--space-2);
+  width: 100%;
+  text-align: left;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.htc-date-picker-trigger.has-value {
+  color: var(--text-base);
+}

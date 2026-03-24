@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        .demo-flex { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Avatar" active="avatar">
+        <p class="htc-lead">An image element with a fallback for representing the user.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Image" description="An avatar with a remote image.">
+                <div class="htc-avatar">
+                    <img src="https://github.com/shadcn.png" alt="@shadcn">
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Fallback" description="An avatar with a text fallback when no image is provided.">
+                <div class="htc-avatar">
+                    <span class="htc-avatar-fallback">RK</span>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Sizes" description="Small, default, and large avatars.">
+                <div class="demo-flex">
+                    <div class="htc-avatar htc-avatar-sm">
+                        <img src="https://github.com/shadcn.png" alt="@shadcn">
+                    </div>
+                    <div class="htc-avatar">
+                        <img src="https://github.com/shadcn.png" alt="@shadcn">
+                    </div>
+                    <div class="htc-avatar htc-avatar-lg">
+                        <img src="https://github.com/shadcn.png" alt="@shadcn">
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-avatar</code></td>
+                            <td>Base avatar container (circular by default).</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-avatar-fallback</code></td>
+                            <td>Centering wrapper for text fallback.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-avatar-sm</code> / <code>.htc-avatar-lg</code></td>
+                            <td>Modifies the avatar size.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

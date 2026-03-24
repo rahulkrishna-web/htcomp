@@ -1,0 +1,125 @@
+/* src/css/components/footer.css */
+.htc-footer {
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-base);
+  padding: var(--space-12) 0 var(--space-6);
+  color: var(--text-muted);
+}
+
+.htc-footer-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: var(--space-8);
+}
+
+@media (min-width: 640px) {
+  .htc-footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .htc-footer-grid {
+    grid-template-columns: 2fr repeat(3, 1fr);
+  }
+}
+
+.htc-footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.htc-footer-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-base);
+  text-decoration: none;
+}
+
+.htc-footer-description {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  max-width: 300px;
+}
+
+.htc-footer-socials {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.htc-footer-social-link {
+  color: var(--text-muted);
+  transition: color var(--transition-fast);
+}
+
+.htc-footer-social-link:hover {
+  color: var(--text-base);
+}
+
+.htc-footer-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.htc-footer-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-base);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.htc-footer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.htc-footer-link {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.htc-footer-link:hover {
+  color: var(--text-base);
+}
+
+.htc-footer-bottom {
+  margin-top: var(--space-12);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--border-base);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (min-width: 768px) {
+  .htc-footer-bottom {
+    flex-direction: row;
+  }
+}
+
+.htc-footer-copyright {
+  font-size: 0.75rem;
+}
+
+.htc-footer-legal {
+  display: flex;
+  gap: var(--space-6);
+}
+
+.htc-footer-legal-link {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.htc-footer-legal-link:hover {
+  text-decoration: underline;
+}

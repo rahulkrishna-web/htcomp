@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Accordion" active="accordion">
+        <p class="htc-lead">A vertically stacked set of interactive headings that each reveal a section of content.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Single Item" description="A simple accordion with one item.">
+                <div class="htc-accordion">
+                    <div class="htc-accordion-item">
+                        <button class="htc-accordion-trigger">
+                            Is it accessible?
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="htc-accordion-content">
+                            <div class="htc-accordion-content-inner">Yes. It follows WAI-ARIA structural classes and supports keyboard navigation.</div>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Multiple Items" description="Accordion with multiple items. By default, opening one closes others.">
+                <div class="htc-accordion">
+                    <div class="htc-accordion-item is-active">
+                        <button class="htc-accordion-trigger">
+                            Is it styled?
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="htc-accordion-content">
+                            <div class="htc-accordion-content-inner">Yes. It comes with beautiful default styles that match the Shadcn aesthetic.</div>
+                        </div>
+                    </div>
+                    <div class="htc-accordion-item">
+                        <button class="htc-accordion-trigger">
+                            Is it animated?
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="htc-accordion-content">
+                            <div class="htc-accordion-content-inner">Yes. It uses CSS transitions for smooth opening and closing animations.</div>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-accordion</code></td>
+                            <td>Base container for accordion items.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-accordion-item</code></td>
+                            <td>Wrapper for a single heading/content pair. Add <code>.is-active</code> to open.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-accordion-trigger</code></td>
+                            <td>The button that toggles the content.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-accordion-content</code></td>
+                            <td>The container that slides open/closed.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

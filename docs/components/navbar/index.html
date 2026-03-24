@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Navbar" active="navbar">
+        <p class="htc-lead">A powerful, responsive navigation header that includes branding, navigation, and custom actions.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A simple navbar with branding and navigation links.">
+                <nav class="htc-navbar">
+                    <a href="#" class="htc-navbar-brand">HTComp</a>
+                    <div class="htc-navbar-nav">
+                        <a href="#" class="htc-navbar-link is-active">Home</a>
+                        <a href="#" class="htc-navbar-link">Features</a>
+                        <a href="#" class="htc-navbar-link">Pricing</a>
+                    </div>
+                </nav>
+            </htc-demo>
+
+            <htc-demo title="With Actions" description="Navbar with search input and CTA buttons.">
+                <nav class="htc-navbar">
+                    <div class="htc-navbar-container">
+                        <a href="#" class="htc-navbar-brand">HTComp</a>
+                        <div class="htc-navbar-nav">
+                            <a href="#" class="htc-navbar-link">Docs</a>
+                            <a href="#" class="htc-navbar-link">Themes</a>
+                        </div>
+                        <div class="htc-navbar-actions">
+                            <div class="htc-navbar-search">
+                                <input type="text" placeholder="Search...">
+                            </div>
+                            <button class="htc-btn htc-btn-primary htc-btn-sm">Sign Up</button>
+                        </div>
+                    </div>
+                </nav>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-navbar</code></td>
+                            <td>Base navbar container.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-navbar-container</code></td>
+                            <td>A wrapper for fixed-width or custom-aligned content inside the navbar.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-navbar-brand</code></td>
+                            <td>The logo/brand name element.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-navbar-nav</code></td>
+                            <td>Container for main navigation links.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-navbar-link</code></td>
+                            <td>Individual navigation links. Add <code>.is-active</code> for active state.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-navbar-actions</code></td>
+                            <td>Container for right-aligned items like search and buttons.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

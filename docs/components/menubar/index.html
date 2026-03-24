@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Menubar" active="menubar">
+        <p class="htc-lead">A horizontal menu bar that contains submenus, common in desktop applications.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A standard application menubar.">
+                <div class="htc-menubar">
+                    <div class="htc-menubar-menu">
+                        <button class="htc-menubar-trigger" data-htc-toggle="true" data-htc-target="file-menu">File</button>
+                        <div id="file-menu" class="htc-dropdown-content htc-w-48">
+                            <div class="htc-dropdown-item htc-justify-between">New Tab <span class="htc-text-xs htc-text-muted">⌘T</span></div>
+                            <div class="htc-dropdown-item htc-justify-between">New Window <span class="htc-text-xs htc-text-muted">⌘N</span></div>
+                            <div class="htc-separator"></div>
+                            <div class="htc-dropdown-item">Share</div>
+                            <div class="htc-dropdown-item">Print...</div>
+                        </div>
+                    </div>
+                    <div class="htc-menubar-menu">
+                        <button class="htc-menubar-trigger" data-htc-toggle="true" data-htc-target="edit-menu">Edit</button>
+                        <div id="edit-menu" class="htc-dropdown-content htc-w-48">
+                            <div class="htc-dropdown-item htc-justify-between">Undo <span class="htc-text-xs htc-text-muted">⌘Z</span></div>
+                            <div class="htc-dropdown-item htc-justify-between">Redo <span class="htc-text-xs htc-text-muted">⇧⌘Z</span></div>
+                            <div class="htc-separator"></div>
+                            <div class="htc-dropdown-item">Cut</div>
+                            <div class="htc-dropdown-item">Copy</div>
+                            <div class="htc-dropdown-item">Paste</div>
+                        </div>
+                    </div>
+                    <div class="htc-menubar-menu">
+                        <button class="htc-menubar-trigger" data-htc-toggle="true" data-htc-target="view-menu">View</button>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-menubar</code></td>
+                            <td>The main menubar container.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-menubar-menu</code></td>
+                            <td>Wrapper for an individual menu (trigger + content).</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-menubar-trigger</code></td>
+                            <td>The button that opens a menu.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

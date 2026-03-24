@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Navigation Menu" active="navigation-menu">
+        <p class="htc-lead">A collection of links for navigating the site, including support for dropdowns.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A simple navigation list with hover states.">
+                <nav class="htc-navigation-menu">
+                    <ul class="htc-navigation-list">
+                        <li class="htc-navigation-item"><button class="htc-navigation-trigger is-active">Home</button></li>
+                        <li class="htc-navigation-item"><button class="htc-navigation-trigger">Features</button></li>
+                        <li class="htc-navigation-item"><button class="htc-navigation-trigger">Pricing</button></li>
+                    </ul>
+                </nav>
+            </htc-demo>
+
+            <htc-demo title="With Dropdown" description="Navigation items can contain complex content dropdowns.">
+                <nav class="htc-navigation-menu">
+                    <ul class="htc-navigation-list">
+                        <li class="htc-navigation-item">
+                            <button class="htc-navigation-trigger" data-htc-toggle="true" data-htc-target="nav-content-1">
+                                Components
+                                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 4px;"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                            </button>
+                            <div id="nav-content-1" class="htc-navigation-content">
+                                <div class="htc-grid htc-grid-cols-2 htc-gap-4 htc-w-[400px]">
+                                    <div class="htc-p-2 htc-hover:bg-muted htc-rounded-md">
+                                        <div class="htc-font-semibold htc-text-sm">Alert Dialog</div>
+                                        <p class="htc-text-xs htc-text-muted">A modal dialog that interrupts the user.</p>
+                                    </div>
+                                    <div class="htc-p-2 htc-hover:bg-muted htc-rounded-md">
+                                        <div class="htc-font-semibold htc-text-sm">Hover Card</div>
+                                        <p class="htc-text-xs htc-text-muted">For sighted users to preview content.</p>
+                                    </div>
+                                    <div class="htc-p-2 htc-hover:bg-muted htc-rounded-md">
+                                        <div class="htc-font-semibold htc-text-sm">Navigation Menu</div>
+                                        <p class="htc-text-xs htc-text-muted">A collection of links for navigating.</p>
+                                    </div>
+                                    <div class="htc-p-2 htc-hover:bg-muted htc-rounded-md">
+                                        <div class="htc-font-semibold htc-text-sm">Progress</div>
+                                        <p class="htc-text-xs htc-text-muted">An indicator for task completion.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="htc-navigation-item"><button class="htc-navigation-trigger">Documentation</button></li>
+                    </ul>
+                </nav>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-navigation-menu</code></td>
+                            <td>The main navigation container.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-navigation-list</code></td>
+                            <td>Wrapper for the list of navigation items.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-navigation-item</code></td>
+                            <td>A single item in the navigation menu.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-navigation-trigger</code></td>
+                            <td>The button or link that triggers a dropdown.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-navigation-content</code></td>
+                            <td>The dropdown content container.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

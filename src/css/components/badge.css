@@ -1,0 +1,52 @@
+/* src/css/components/badge.css */
+.htc-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--radius-full);
+  border: 1px solid transparent;
+  padding: 0.25rem 0.75rem; /* 4px 12px */
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: normal;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+/* Primary */
+.htc-badge-primary {
+  background-color: var(--color-primary-600);
+  color: var(--text-on-primary);
+  border-color: var(--color-primary-600);
+}
+
+/* Secondary */
+.htc-badge-secondary {
+  background-color: var(--color-slate-100);
+  color: var(--color-slate-900);
+  border-color: var(--border-base);
+}
+.dark .htc-badge-secondary {
+  background-color: var(--color-slate-800);
+  color: var(--color-slate-100);
+}
+
+/* Outline */
+.htc-badge-outline {
+  background-color: transparent;
+  color: var(--text-base);
+  border-color: var(--border-base);
+}
+
+/* Destructive */
+.htc-badge-destructive {
+  background-color: var(--color-danger-500);
+  color: #ffffff;
+  border-color: var(--color-danger-500);
+}
+
+/* Success (Optional green) */
+.htc-badge-success {
+  background-color: #10b981;
+  color: #ffffff;
+  border-color: #10b981;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Switch" active="switch">
+        <p class="htc-lead">A control that allows the user to toggle between checked and unchecked states.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A basic switch toggle.">
+                <input type="checkbox" class="htc-switch">
+            </htc-demo>
+
+            <htc-demo title="With Label" description="A switch with a descriptive label.">
+                <div class="htc-flex htc-items-center htc-gap-3">
+                    <input type="checkbox" id="airplane-mode" class="htc-switch">
+                    <label for="airplane-mode" class="htc-label htc-mb-0 htc-cursor-pointer">Airplane Mode</label>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Disabled" description="A switch in a non-interactive state.">
+                <div class="htc-flex htc-items-center htc-gap-3">
+                    <input type="checkbox" id="airplane-mode-disabled" class="htc-switch" disabled>
+                    <label for="airplane-mode-disabled" class="htc-label htc-mb-0 htc-opacity-50 htc-cursor-not-allowed">Airplane Mode</label>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-switch</code></td>
+                            <td>The main switch styling applied to a checkbox input.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-label</code></td>
+                            <td>Styling for the switch text label.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

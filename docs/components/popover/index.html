@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Popover" active="popover">
+        <p class="htc-lead">Displays rich content in a portal, triggered by a button.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A simple popover with a form.">
+                <div class="htc-popover">
+                    <button class="htc-btn htc-btn-outline" data-htc-toggle="true" data-htc-target="popover-1">
+                        Open Popover
+                    </button>
+                    <div id="popover-1" class="htc-popover-content htc-w-72">
+                        <div class="htc-grid htc-gap-4">
+                            <div class="htc-space-y-2">
+                                <h4 class="htc-font-medium htc-leading-none">Dimensions</h4>
+                                <p class="htc-text-sm htc-text-muted">Set the dimensions for the layer.</p>
+                            </div>
+                            <div class="htc-grid htc-gap-2">
+                                <div class="htc-grid htc-grid-cols-3 htc-items-center htc-gap-4">
+                                    <label for="width" class="htc-text-sm htc-font-medium">Width</label>
+                                    <input id="width" value="100%" class="htc-input htc-col-span-2 htc-h-8">
+                                </div>
+                                <div class="htc-grid htc-grid-cols-3 htc-items-center htc-gap-4">
+                                    <label for="maxWidth" class="htc-text-sm htc-font-medium">Max. width</label>
+                                    <input id="maxWidth" value="300px" class="htc-input htc-col-span-2 htc-h-8">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-popover</code></td>
+                            <td>Wrapper for the popover trigger and content.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-popover-content</code></td>
+                            <td>The floating content container.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.is-active</code></td>
+                            <td>Modifier to show the popover (applied to .htc-popover).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

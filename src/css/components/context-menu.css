@@ -1,0 +1,43 @@
+/* src/css/components/context-menu.css */
+/* Similar pattern to dropdown but purely driven by absolute JS coordinates */
+.htc-context-menu {
+  position: absolute;
+  z-index: 50;
+  min-width: 12rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-base);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: var(--space-1) 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(0.95);
+  transform-origin: top left;
+  transition: opacity var(--transition-fast), transform var(--transition-fast), visibility var(--transition-fast);
+}
+
+.htc-context-menu.is-active {
+  opacity: 1;
+  visibility: visible;
+  transform: scale(1);
+}
+
+.htc-context-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: var(--space-2) var(--space-4);
+  font-size: 0.875rem;
+  color: var(--text-base);
+  background: transparent;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.htc-context-item:hover,
+.htc-context-item:focus {
+  background-color: var(--bg-muted);
+  outline: none;
+}

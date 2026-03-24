@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Textarea" active="textarea">
+        <p class="htc-lead">Displays a form textarea or a component that looks like a textarea.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A simple multi-line text input.">
+                <textarea class="htc-textarea htc-max-w-md" placeholder="Type your message here."></textarea>
+            </htc-demo>
+
+            <htc-demo title="With Label" description="A textarea with an associated label.">
+                <div class="htc-grid htc-w-full htc-max-w-md htc-gap-1.5">
+                    <label for="message-demo" class="htc-label">Your Message</label>
+                    <textarea id="message-demo" class="htc-textarea htc-w-full" placeholder="Type your message here."></textarea>
+                    <p class="htc-text-xs htc-text-muted">Your message will be sent to the support team.</p>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Disabled" description="A textarea in a non-interactive state.">
+                <textarea class="htc-textarea htc-max-w-md" placeholder="Type your message here." disabled></textarea>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-textarea</code></td>
+                            <td>Main textarea styling. Sets border, background, and focus states.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

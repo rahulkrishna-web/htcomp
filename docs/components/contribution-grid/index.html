@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    <script src="../../../src/js/components/contribution-grid.js"></script>
+    
+    <htc-page title="Contribution Grid" active="contribution-grid">
+        <p class="htc-lead">GitHub-style activity heat-map for visualizing periodic data.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A 53-week contribution grid.">
+                <div id="grid-demo" style="overflow-x: auto;"></div>
+                <script>
+                    window.addEventListener('load', () => {
+                        // Generate random data for demo
+                        const data = Array.from({ length: 53 * 7 }, () => ({
+                            count: Math.floor(Math.random() * 10)
+                        }));
+                        HTCContributionGrid.render("#grid-demo", data);
+                    });
+                </script>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">JavaScript API</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Method</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>HTCContributionGrid.render(selector, data, options)</code></td>
+                            <td>Renders a contribution grid with the provided data.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-contribution-grid</code></td>
+                            <td>Main flex container for the grid.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-contribution-col</code></td>
+                            <td>Column wrapper for daily boxes.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-contribution-box</code></td>
+                            <td>Individual intensity box.</td>
+                        </tr>
+                        <tr>
+                            <td><code>[data-level="0-4"]</code></td>
+                            <td>Intensity modifiers (GitHub style colors).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

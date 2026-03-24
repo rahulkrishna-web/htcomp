@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTComp | Premium Pure HTML/CSS/JS Component Library</title>
+    <link rel="stylesheet" href="dist/htcomp.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --font-sans: 'Inter', sans-serif;
+            --font-display: 'Outfit', sans-serif;
+        }
+        body {
+            font-family: var(--font-sans);
+            overflow-x: hidden;
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, var(--color-primary-50), transparent),
+                        radial-gradient(circle at bottom left, var(--color-slate-100), transparent);
+        }
+        .display-font { font-family: var(--font-display); }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: var(--shadow-glass);
+        }
+    </style>
+</head>
+<body class="htc-bg-body hero-gradient">
+    <script src="dist/htcomp.js"></script>
+
+    <!-- Navigation -->
+    <nav class="htc-p-6 htc-flex htc-items-center htc-justify-between htc-container">
+        <div class="htc-flex htc-items-center htc-gap-2">
+            <div class="htc-logo-box"></div>
+            <span class="htc-text-xl htc-font-bold display-font">HTComp</span>
+        </div>
+        <div class="htc-flex htc-items-center htc-gap-6 htc-hide-mobile">
+            <a href="docs/layouts/intro/index.html" class="htc-text-sm htc-font-medium htc-text-muted hover:htc-text-base">Documentation</a>
+            <a href="docs/components/chart/index.html" class="htc-text-sm htc-font-medium htc-text-muted hover:htc-text-base">Components</a>
+            <a href="https://github.com" class="htc-btn htc-btn-ghost htc-btn-sm">GitHub</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="htc-container htc-py-24 htc-text-center">
+        <div class="htc-badge htc-bg-primary htc-text-white htc-mb-6 htc-animate-bounce">v1.0 is now live!</div>
+        <h1 class="display-font htc-text-6xl htc-font-extrabold htc-tracking-tight htc-mb-6 htc-leading-tight">
+            Build premium apps with <br>
+            <span class="htc-text-primary-600">Pure HTML, CSS & JS.</span>
+        </h1>
+        <p class="htc-text-xl htc-text-muted htc-max-w-2xl htc-mx-auto htc-mb-10">
+            A copy-and-paste library for Shopify Liquid, PHP, and static sites. 
+            App-like design, zero dependencies, full accessibility.
+        </p>
+        <div class="htc-flex htc-items-center htc-justify-center htc-gap-4">
+            <a href="docs/layouts/intro/index.html" class="htc-btn htc-btn-primary htc-btn-lg">Get Started</a>
+            <button class="htc-btn htc-btn-outline htc-btn-lg" data-htc-toggle="true" data-htc-target="preview-modal">View Components</button>
+        </div>
+    </header>
+
+    <!-- Feature Preview -->
+    <section class="htc-container htc-mb-24">
+        <div class="htc-grid htc-grid-cols-3 htc-gap-8">
+            <div class="htc-card htc-p-8 glass-card">
+                <div class="htc-text-primary-500 htc-mb-4">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg>
+                </div>
+                <h3 class="htc-h3 htc-mb-2">D3.js Charts</h3>
+                <p class="htc-text-muted">Beautiful, interactive visualizations built into your data-driven applications.</p>
+            </div>
+            <div class="htc-card htc-p-8 glass-card">
+                <div class="htc-text-primary-500 htc-mb-4">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+                </div>
+                <h3 class="htc-h3 htc-mb-2">Layout Engine</h3>
+                <p class="htc-text-muted">Fluid, responsive grid and flexbox systems designed for modern browser standards.</p>
+            </div>
+            <div class="htc-card htc-p-8 glass-card">
+                <div class="htc-text-primary-500 htc-mb-4">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.71-2.13 0-2.97a2.1 2.1 0 0 0-2.97 0Z"/><path d="M12 5.25a2.25 2.25 0 1 0 0 4.5 2.25 2.25 0 0 0 0-4.5Z"/><path d="M12 3a9 9 0 0 0-9 9"/><path d="M12 21a9 9 0 0 0 9-9"/><path d="M12 12 4.5 4.5"/></svg>
+                </div>
+                <h3 class="htc-h3 htc-mb-2">Zero JS Bloat</h3>
+                <p class="htc-text-muted">No frameworks required. Use vanilla JS that works anywhere, instantly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="htc-border-t htc-py-12 htc-bg-white">
+        <div class="htc-container htc-flex htc-items-center htc-justify-between">
+            <div class="htc-text-sm htc-text-muted">&copy; 2026 HTComp. Built with ❤️ for the open web.</div>
+            <div class="htc-flex htc-gap-4">
+                <button class="htc-btn htc-btn-ghost htc-btn-sm" data-htc-theme-set="dark">Dark Mode</button>
+                <button class="htc-btn htc-btn-ghost htc-btn-sm" data-htc-theme-set="light">Light Mode</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Preview Modal (Simple implementation for demo) -->
+    <div id="preview-modal" class="htc-dialog htc-flex htc-items-center htc-justify-center">
+        <div class="htc-dialog-overlay" data-htc-dismiss="true"></div>
+        <div class="htc-dialog-content htc-w-full htc-max-w-lg htc-p-8 glass-card htc-animate-fade-in">
+            <h2 class="htc-h2 htc-mb-4">Component Library</h2>
+            <p class="htc-mb-6">Explore over 70 premium components ready for your next project.</p>
+            <div class="htc-grid htc-grid-cols-2 htc-gap-4 htc-mb-8">
+                <a href="docs/components/button/index.html" class="htc-btn htc-btn-outline">Buttons</a>
+                <a href="docs/components/carousel/index.html" class="htc-btn htc-btn-outline">Carousel</a>
+                <a href="docs/components/chart/index.html" class="htc-btn htc-btn-outline">Charts</a>
+                <a href="docs/components/data-table/index.html" class="htc-btn htc-btn-outline">Data Tables</a>
+            </div>
+            <button class="htc-btn htc-btn-primary htc-w-full" data-htc-dismiss="true">Close Preview</button>
+        </div>
+    </div>
+</body>
+</html>

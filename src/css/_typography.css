@@ -1,0 +1,54 @@
+/* _typography.css */
+h1, .htc-h1 {
+  font-size: clamp(2.25rem, 5vw, 3rem); /* 36px to 48px */
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin-bottom: var(--space-4);
+}
+
+h2, .htc-h2 {
+  font-size: clamp(1.875rem, 4vw, 2.25rem); /* 30px to 36px */
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  margin-bottom: var(--space-3);
+}
+
+h3, .htc-h3 {
+  font-size: clamp(1.5rem, 3vw, 1.875rem); /* 24px to 30px */
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  margin-bottom: var(--space-3);
+}
+
+h4, .htc-h4 {
+  font-size: 1.25rem; /* 20px */
+  line-height: 1.4;
+  font-weight: 600;
+  margin-bottom: var(--space-2);
+}
+
+p, .htc-p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: var(--space-4);
+  color: var(--text-muted);
+}
+
+.htc-lead {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.htc-small {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.htc-muted {
+  color: var(--text-muted);
+}

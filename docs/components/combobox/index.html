@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Combobox" active="combobox">
+        <p class="htc-lead">Autocomplete input and command palette with a list of suggestions.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A standard combobox for picking a single value.">
+                <div class="htc-combobox htc-max-w-[200px]">
+                    <button class="htc-combobox-trigger" data-htc-toggle="true" data-htc-target="combo-1">
+                        <span>Select framework...</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="htc-opacity-50"><path d="m7 15 5 5 5-5"></path><path d="m7 9 5-5 5 5"></path></svg>
+                    </button>
+                    <div id="combo-1" class="htc-combobox-content">
+                        <div class="htc-combobox-search">
+                            <input type="text" placeholder="Search framework...">
+                        </div>
+                        <div class="htc-combobox-list">
+                            <div class="htc-combobox-item">Next.js</div>
+                            <div class="htc-combobox-item">SvelteKit</div>
+                            <div class="htc-combobox-item">Nuxt.js</div>
+                            <div class="htc-combobox-item">Remix</div>
+                            <div class="htc-combobox-item">Astro</div>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-combobox</code></td>
+                            <td>Main container for the combobox.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-combobox-trigger</code></td>
+                            <td>The button that toggles the dropdown list.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-combobox-content</code></td>
+                            <td>The absolute-positioned dropdown container.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-combobox-search</code></td>
+                            <td>Wrapper for the search input field.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-combobox-list</code></td>
+                            <td>Scrollable container for the list items.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-combobox-item</code></td>
+                            <td>Individual selectable item in the list.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+/* src/css/components/table.css */
+.htc-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-base);
+  background: var(--bg-surface);
+}
+
+.htc-table {
+  width: 100%;
+  caption-side: bottom;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+}
+
+.htc-table th {
+  font-weight: 500;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-base);
+  padding: var(--space-3) var(--space-4);
+  white-space: nowrap;
+}
+
+.htc-table td {
+  padding: var(--space-3) var(--space-4);
+  color: var(--text-base);
+  border-bottom: 1px solid var(--border-base);
+  vertical-align: middle;
+}
+
+.htc-table tr:last-child td {
+  border-bottom: none;
+}
+
+.htc-table tbody tr {
+  transition: background-color var(--transition-fast);
+}
+
+.htc-table tbody tr:hover {
+  background-color: var(--bg-muted);
+}

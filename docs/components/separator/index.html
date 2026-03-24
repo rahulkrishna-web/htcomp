@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Separator" active="separator">
+        <p class="htc-lead">Visually or semantically separates content.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Horizontal" description="A simple horizontal line.">
+                <div>
+                    <div class="htc-space-y-1">
+                        <h4 class="htc-text-sm htc-font-medium htc-leading-none">HTComp Essentials</h4>
+                        <p class="htc-text-sm htc-text-muted">A collection of pure web components.</p>
+                    </div>
+                    <hr class="htc-separator htc-my-4">
+                    <div class="htc-flex htc-h-5 htc-items-center htc-space-x-4 htc-text-sm">
+                        <div>Blog</div>
+                        <div class="htc-separator htc-separator-vertical" style="height: 100%;"></div>
+                        <div>Docs</div>
+                        <div class="htc-separator htc-separator-vertical" style="height: 100%;"></div>
+                        <div>Source</div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-separator</code></td>
+                            <td>Base class for the divider. Horizontal by default.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-separator-vertical</code></td>
+                            <td>Changes the separator to vertical orientation. Requires a parent height.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

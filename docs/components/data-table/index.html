@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <script src="../../../src/js/components/data-table.js"></script>
+    
+    <htc-page title="Data Table" active="data-table">
+        <p class="htc-lead">Powerful, flexible tables for displaying and interacting with formatted data.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Searchable & Sortable Table" description="A complete data table with real-time filtering and column sorting using data-htc-sort and data-htc-search-target.">
+                <div class="htc-mb-4 htc-flex htc-items-center htc-gap-4">
+                    <input type="text" class="htc-input htc-w-64" placeholder="Search members..." data-htc-search-target="members-table">
+                    <div class="htc-text-xs htc-text-muted">Type to filter rows instantly</div>
+                </div>
+                <div class="htc-table-container">
+                    <table class="htc-table htc-w-full" id="members-table">
+                        <thead>
+                            <tr>
+                                <th data-htc-sort="string" class="htc-cursor-pointer">Name ↓↑</th>
+                                <th data-htc-sort="string" class="htc-cursor-pointer">Status ↓↑</th>
+                                <th data-htc-sort="string" class="htc-cursor-pointer">Role ↓↑</th>
+                                <th data-htc-sort="number" class="htc-cursor-pointer">Score ↓↑</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="htc-font-medium">John Doe</td>
+                                <td><span class="htc-badge htc-badge-outline htc-badge-success">Active</span></td>
+                                <td>Admin</td>
+                                <td>850</td>
+                            </tr>
+                            <tr>
+                                <td class="htc-font-medium">Jane Smith</td>
+                                <td><span class="htc-badge htc-badge-outline htc-badge-success">Active</span></td>
+                                <td>Editor</td>
+                                <td>920</td>
+                            </tr>
+                            <tr>
+                                <td class="htc-font-medium">Robert Brown</td>
+                                <td><span class="htc-badge htc-badge-outline htc-badge-secondary">Offline</span></td>
+                                <td>Viewer</td>
+                                <td>430</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </htc-demo>
+        </section>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-table-container</code></td>
+                            <td>Wrapper for responsive horizontal scrolling.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-table</code></td>
+                            <td>Main table styling with borders and alignment.</td>
+                        </tr>
+                        <tr>
+                            <td><code>thead th</code></td>
+                            <td>Styled headers with semantic background.</td>
+                        </tr>
+                        <tr>
+                            <td><code>tbody tr:hover</code></td>
+                            <td>Adds a subtle background change on row hover.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Kbd" active="kbd">
+        <p class="htc-lead">Displays button, input, or action keyboard shortcuts.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A simple keyboard key.">
+                <kbd class="htc-kbd">Ctrl</kbd>
+            </htc-demo>
+
+            <htc-demo title="Combination" description="Keyboard keys combined for a shortcut.">
+                <div class="htc-flex htc-items-center htc-gap-1">
+                    <kbd class="htc-kbd">⌘</kbd>
+                    <span>+</span>
+                    <kbd class="htc-kbd">K</kbd>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Inline" description="Keyboard keys inside a sentence.">
+                <p>Press <kbd class="htc-kbd">Esc</kbd> to close the dialog.</p>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-kbd</code></td>
+                            <td>Base keyboard key styling.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

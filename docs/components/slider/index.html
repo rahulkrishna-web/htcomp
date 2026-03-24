@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Slider" active="slider">
+        <p class="htc-lead">An input where the user selects a value from a given range.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A simple range slider.">
+                <div class="htc-w-full htc-max-w-md">
+                    <input type="range" class="htc-slider htc-w-full">
+                </div>
+            </htc-demo>
+
+            <htc-demo title="With Label" description="A slider with a descriptive label.">
+                <div class="htc-grid htc-w-full htc-max-w-md htc-gap-2">
+                    <label class="htc-label">Volume</label>
+                    <input type="range" class="htc-slider htc-w-full" min="0" max="100" value="50">
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-slider</code></td>
+                            <td>Main slider styling. Handles the track and thumb appearance.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

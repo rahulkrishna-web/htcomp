@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Context Menu" active="context-menu">
+        <p class="htc-lead">Displays a menu to users — such as a set of actions or functions — triggered by a right-click.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="Right-click the area below to open the context menu.">
+                <div class="htc-p-12 htc-border-2 htc-border-dashed htc-border-base htc-rounded-lg htc-flex htc-items-center htc-justify-center htc-bg-muted" 
+                     oncontextmenu="event.preventDefault(); document.getElementById('demo-context-menu').classList.add('is-active'); document.getElementById('demo-context-menu').style.top = event.pageY + 'px'; document.getElementById('demo-context-menu').style.left = event.pageX + 'px';">
+                    Right-click here
+                </div>
+
+                <div id="demo-context-menu" class="htc-context-menu">
+                    <button class="htc-context-item">
+                        <span>Back</span>
+                        <span class="htc-text-xs htc-text-muted">[</span>
+                    </button>
+                    <button class="htc-context-item" disabled>
+                        <span>Forward</span>
+                        <span class="htc-text-xs htc-text-muted">]</span>
+                    </button>
+                    <button class="htc-context-item">
+                        <span>Reload</span>
+                        <span class="htc-text-xs htc-text-muted">⌘R</span>
+                    </button>
+                    <div class="htc-separator htc-my-1"></div>
+                    <button class="htc-context-item">
+                        <span>Save As...</span>
+                        <span class="htc-text-xs htc-text-muted">⌘S</span>
+                    </button>
+                    <button class="htc-context-item">
+                        <span>Print...</span>
+                        <span class="htc-text-xs htc-text-muted">⌘P</span>
+                    </button>
+                </div>
+
+                <script>
+                    document.addEventListener('click', () => {
+                        document.getElementById('demo-context-menu').classList.remove('is-active');
+                    });
+                </script>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-context-menu</code></td>
+                            <td>Base container for the context menu (hidden by default).</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-context-item</code></td>
+                            <td>A clickable item within the context menu.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.is-active</code></td>
+                            <td>Modifier to show the context menu.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

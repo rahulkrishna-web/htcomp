@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Scroll Area" active="scroll-area">
+        <p class="htc-lead">Augments native scroll functionality with custom styling.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A simple scroll area with limited height.">
+                <div class="htc-scroll-area" style="height: 200px; max-width: 350px; border: 1px solid var(--border-base); border-radius: var(--radius-md);">
+                    <div class="htc-scroll-viewport">
+                        <div style="padding: 1rem;">
+                            <h4 class="htc-h4 htc-mb-4">Frameworks</h4>
+                            <div class="htc-flex htc-flex-col htc-gap-2">
+                                <p class="htc-p">Next.js</p>
+                                <p class="htc-p">SvelteKit</p>
+                                <p class="htc-p">Astro</p>
+                                <p class="htc-p">Vue.js</p>
+                                <p class="htc-p">Nuxt.js</p>
+                                <p class="htc-p">Gatsby</p>
+                                <p class="htc-p">RedwoodJS</p>
+                                <p class="htc-p">Remix</p>
+                                <p class="htc-p">Eleventy</p>
+                                <p class="htc-p">Preact</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-scroll-area</code></td>
+                            <td>The main container that clips the content.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-scroll-viewport</code></td>
+                            <td>The internal scrolling container with custom scrollbar CSS.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

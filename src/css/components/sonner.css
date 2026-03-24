@@ -1,0 +1,53 @@
+/* src/css/components/sonner.css */
+/* A specific stacked toast variant matching shadcn's 'sonner' */
+.htc-sonner-wrapper {
+  position: fixed;
+  bottom: var(--space-4);
+  right: var(--space-4);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  pointer-events: none;
+}
+
+.htc-sonner-toast {
+  pointer-events: auto;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-base);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-4);
+  min-width: 300px;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  transform: translateY(100%) scale(0.9);
+  opacity: 0;
+  transition: all var(--transition-normal) cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.htc-sonner-toast.is-active {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+.htc-sonner-title {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-base);
+  margin-bottom: var(--space-1);
+}
+
+.htc-sonner-description {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+/* Color variations */
+.htc-sonner-toast.is-success {
+  border-color: #10b981;
+}
+.htc-sonner-toast.is-error {
+  border-color: var(--color-danger-500);
+}

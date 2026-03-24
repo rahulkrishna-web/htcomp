@@ -1,0 +1,30 @@
+/* src/css/components/toggle-group.css */
+.htc-toggle-group {
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-muted);
+  padding: var(--space-1);
+}
+
+.htc-toggle-group .htc-toggle {
+  background-color: transparent;
+  width: auto;
+  padding: 0 var(--space-3);
+  height: 2rem;
+  border-radius: var(--radius-sm);
+}
+
+.htc-toggle-group .htc-toggle:hover {
+  background-color: rgba(0,0,0,0.05);
+}
+.dark .htc-toggle-group .htc-toggle:hover {
+  background-color: rgba(255,255,255,0.1);
+}
+
+.htc-toggle-group .htc-toggle.is-active,
+.htc-toggle-group .htc-toggle[aria-pressed="true"] {
+  background-color: var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+  color: var(--text-base);
+}

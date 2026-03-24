@@ -1,0 +1,42 @@
+/* src/css/components/breadcrumb.css */
+.htc-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  word-break: break-word;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.htc-breadcrumb-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.htc-breadcrumb-link {
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.htc-breadcrumb-link:hover {
+  color: var(--text-base);
+}
+
+.htc-breadcrumb-page {
+  font-weight: 500;
+  color: var(--text-base);
+}
+
+.htc-breadcrumb-separator {
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.htc-breadcrumb-separator svg {
+  width: 1rem;
+  height: 1rem;
+}

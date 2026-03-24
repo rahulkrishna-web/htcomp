@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Radio Group" active="radio-group">
+        <p class="htc-lead">A set of checkable buttons—known as radio buttons—where no more than one button can be checked at a time.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A basic group of radio buttons.">
+                <div class="htc-grid htc-gap-2">
+                    <div class="htc-flex htc-items-center htc-gap-2">
+                        <input type="radio" value="default" id="r1" name="rd-demo" class="htc-radio" checked>
+                        <label for="r1" class="htc-label htc-mb-0 htc-cursor-pointer">Default</label>
+                    </div>
+                    <div class="htc-flex htc-items-center htc-gap-2">
+                        <input type="radio" value="comfortable" id="r2" name="rd-demo" class="htc-radio">
+                        <label for="r2" class="htc-label htc-mb-0 htc-cursor-pointer">Comfortable</label>
+                    </div>
+                    <div class="htc-flex htc-items-center htc-gap-2">
+                        <input type="radio" value="compact" id="r3" name="rd-demo" class="htc-radio">
+                        <label for="r3" class="htc-label htc-mb-0 htc-cursor-pointer">Compact</label>
+                    </div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Disabled" description="Radio buttons in a disabled state.">
+                <div class="htc-grid htc-gap-2">
+                    <div class="htc-flex htc-items-center htc-gap-2">
+                        <input type="radio" value="option-1" id="rd-d1" name="rd-disabled" class="htc-radio" disabled>
+                        <label for="rd-d1" class="htc-label htc-mb-0 htc-opacity-50 htc-cursor-not-allowed">Option 1</label>
+                    </div>
+                    <div class="htc-flex htc-items-center htc-gap-2">
+                        <input type="radio" value="option-2" id="rd-d2" name="rd-disabled" class="htc-radio" disabled checked>
+                        <label for="rd-d2" class="htc-label htc-mb-0 htc-opacity-50 htc-cursor-not-allowed">Option 2 (Selected)</label>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-radio</code></td>
+                            <td>Main radio button styling. Handles accent color and focus states.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-label</code></td>
+                            <td>Styling for the radio button text label.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

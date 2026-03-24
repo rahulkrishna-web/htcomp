@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Skeleton" active="skeleton">
+        <p class="htc-lead">Used to show a placeholder while content is loading.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A simple rectangular skeleton.">
+                <div class="htc-skeleton htc-h-4 htc-w-[250px] htc-rounded-md"></div>
+            </htc-demo>
+
+            <htc-demo title="Card Example" description="A complex group of skeletons representing a loading card.">
+                <div class="htc-flex htc-items-center htc-gap-4">
+                    <div class="htc-skeleton htc-h-12 htc-w-12 htc-rounded-full"></div>
+                    <div class="htc-space-y-2">
+                        <div class="htc-skeleton htc-h-4 htc-w-[200px]"></div>
+                        <div class="htc-skeleton htc-h-4 htc-w-[150px]"></div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-skeleton</code></td>
+                            <td>Base skeleton class. Applies the pulse animation and light grey background.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

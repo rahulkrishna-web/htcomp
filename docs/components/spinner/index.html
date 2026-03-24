@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Spinner" active="spinner">
+        <p class="htc-lead">A visual indicator for loading states and async operations.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Sizes" description="Spinners in various sizes.">
+                <div class="htc-flex htc-items-center htc-gap-4">
+                    <div class="htc-spinner htc-spinner-sm"></div>
+                    <div class="htc-spinner"></div>
+                    <div class="htc-spinner htc-spinner-lg"></div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Colors" description="Spinners inherit text color.">
+                <div class="htc-flex htc-items-center htc-gap-4">
+                    <div class="htc-spinner htc-text-primary"></div>
+                    <div class="htc-spinner htc-text-success"></div>
+                    <div class="htc-spinner htc-text-danger"></div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-spinner</code></td>
+                            <td>Base spinner styling (default medium size).</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-spinner-sm</code></td>
+                            <td>Small variant for buttons and inline text.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-spinner-lg</code></td>
+                            <td>Large variant for full-page or section loading.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        .flex-demo-item { background: var(--bg-surface); border: 1px solid var(--border-base); padding: 0.75rem 1.5rem; border-radius: var(--radius-sm); font-size: 0.875rem; color: var(--text-base); font-weight: 500; }
+        .flex-demo-container { background: var(--bg-muted); border: 1px dashed var(--border-base); padding: 1.5rem; border-radius: var(--radius-md); margin-bottom: 2rem; }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Flexbox" active="layout-flexbox">
+        <p class="htc-lead">Utility classes for controlling flexbox properties like direction, alignment, and wrapping.</p>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Flex Basics</h2>
+            <p class="htc-text-muted htc-mb-6">Use <code>.htc-flex</code> to create a flex container. Use direction utilities to control the axis.</p>
+            
+            <htc-demo title="Flex Direction" description="Switching between row and column.">
+                <div class="htc-flex htc-flex-row htc-gap-4 htc-mb-8">
+                    <div class="flex-demo-item">Row Item 1</div>
+                    <div class="flex-demo-item">Row Item 2</div>
+                </div>
+                <div class="htc-flex htc-flex-col htc-gap-4">
+                    <div class="flex-demo-item">Column Item 1</div>
+                    <div class="flex-demo-item">Column Item 2</div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Alignment & Justification</h2>
+            <p class="htc-text-muted htc-mb-6">Control how items are positioned along the main and cross axes.</p>
+            
+            <htc-demo title="Centering & Spacing" description="Using justify-center and justify-between.">
+                <div class="htc-flex htc-justify-center htc-gap-4 htc-mb-8 htc-p-4 htc-bg-muted">
+                    <div class="flex-demo-item">Centered 1</div>
+                    <div class="flex-demo-item">Centered 2</div>
+                </div>
+                <div class="htc-flex htc-justify-between htc-p-4 htc-bg-muted">
+                    <div class="flex-demo-item">Start</div>
+                    <div class="flex-demo-item">End</div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Flex Utilities</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Property</th>
+                            <th>Value</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-flex-1</code></td>
+                            <td><code>flex</code></td>
+                            <td>1 1 0%</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-flex-none</code></td>
+                            <td><code>flex</code></td>
+                            <td>none</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-items-center</code></td>
+                            <td><code>align-items</code></td>
+                            <td>center</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-items-start</code></td>
+                            <td><code>align-items</code></td>
+                            <td>flex-start</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Badge" active="badge">
+        <p class="htc-lead">Documentation and examples for badges, our small count and labeling component.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="The default badge style.">
+                <span class="htc-badge">Badge</span>
+            </htc-demo>
+
+            <htc-demo title="Secondary" description="Use the secondary badge for less prominent information.">
+                <span class="htc-badge htc-badge-secondary">Secondary</span>
+            </htc-demo>
+
+            <htc-demo title="Outline" description="An outline badge for a more subtle look.">
+                <span class="htc-badge htc-badge-outline">Outline</span>
+            </htc-demo>
+
+            <htc-demo title="Destructive" description="Use the destructive badge for critical alerts or errors.">
+                <span class="htc-badge htc-badge-destructive">Destructive</span>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Real World Usage</h2>
+            <p class="htc-mb-4">Badges can be used as part of links or buttons to provide a counter.</p>
+            
+            <htc-demo title="Notifications" description="A badge inside a secondary button.">
+                <button class="htc-btn htc-btn-outline">
+                    Inbox
+                    <span class="htc-badge htc-badge-primary" style="margin-left: 8px;">99+</span>
+                </button>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-badge</code></td>
+                            <td>Base badge class.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-badge-secondary</code></td>
+                            <td>Applies the secondary theme color.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-badge-outline</code></td>
+                            <td>Applies a transparent background with a border.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-badge-destructive</code></td>
+                            <td>Applies the destructive/danger theme color.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

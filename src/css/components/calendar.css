@@ -1,0 +1,63 @@
+/* src/css/components/calendar.css */
+.htc-calendar {
+  padding: var(--space-4);
+}
+
+.htc-calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+
+.htc-calendar-title {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.htc-calendar-nav {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.htc-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--space-1);
+  text-align: center;
+}
+
+.htc-calendar-weekday {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: var(--space-2);
+}
+
+.htc-calendar-day {
+  width: 2rem; /* 32px */
+  height: 2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  transition: all var(--transition-fast);
+}
+
+.htc-calendar-day:hover {
+  background-color: var(--bg-muted);
+}
+
+.htc-calendar-day.is-selected {
+  background-color: var(--color-primary-600);
+  color: var(--text-on-primary);
+}
+
+.htc-calendar-day.is-outside {
+  color: var(--text-muted);
+  opacity: 0.5;
+}

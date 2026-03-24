@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Toggle Group" active="toggle-group">
+        <p class="htc-lead">A set of two-state buttons that can be toggled on or off.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A basic group of toggle buttons (single choice).">
+                <div class="htc-toggle-group">
+                    <button class="htc-toggle is-active" aria-label="Toggle Bold" onclick="this.parentElement.querySelectorAll('.htc-toggle').forEach(el => el.classList.remove('is-active')); this.classList.add('is-active')">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h8a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6z"></path><path d="M6 12h9a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6z"></path></svg>
+                    </button>
+                    <button class="htc-toggle" aria-label="Toggle Italic" onclick="this.parentElement.querySelectorAll('.htc-toggle').forEach(el => el.classList.remove('is-active')); this.classList.add('is-active')">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="4" x2="10" y2="4"></line><line x1="14" y1="20" x2="5" y2="20"></line><line x1="15" y1="4" x2="9" y2="20"></line></svg>
+                    </button>
+                    <button class="htc-toggle" aria-label="Toggle Strikethrough" onclick="this.parentElement.querySelectorAll('.htc-toggle').forEach(el => el.classList.remove('is-active')); this.classList.add('is-active')">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4H9a3 3 0 0 0-2.83 4"></path><path d="M14 12a4 4 0 0 1 0 8H6"></path><line x1="4" y1="12" x2="20" y2="12"></line></svg>
+                    </button>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Outline" description="Toggle group with outline items.">
+                <div class="htc-toggle-group htc-bg-transparent htc-border htc-border-base htc-p-1">
+                    <button class="htc-toggle htc-btn-outline htc-h-8 htc-px-3" onclick="this.classList.toggle('is-active')">Left</button>
+                    <button class="htc-toggle htc-btn-outline htc-h-8 htc-px-3 htc-mx-1" onclick="this.classList.toggle('is-active')">Center</button>
+                    <button class="htc-toggle htc-btn-outline htc-h-8 htc-px-3" onclick="this.classList.toggle('is-active')">Right</button>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-toggle-group</code></td>
+                            <td>Main container for the toggle group.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-toggle</code></td>
+                            <td>Base styles for an individual toggle button.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.is-active</code></td>
+                            <td>Modifier for the selected toggle item.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

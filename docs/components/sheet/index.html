@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Sheet" active="sheet">
+        <p class="htc-lead">Extends the Dialog component to display content that complements the main screen content.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Side Directions" description="Sheets can appear from any side of the screen.">
+                <div class="htc-flex htc-flex-wrap htc-gap-2">
+                    <button class="htc-btn htc-btn-outline" data-htc-toggle="true" data-htc-target="sheet-top">Top</button>
+                    <button class="htc-btn htc-btn-outline" data-htc-toggle="true" data-htc-target="sheet-bottom">Bottom</button>
+                    <button class="htc-btn htc-btn-outline" data-htc-toggle="true" data-htc-target="sheet-left">Left</button>
+                    <button class="htc-btn htc-btn-outline" data-htc-toggle="true" data-htc-target="sheet-right">Right</button>
+                </div>
+
+                <!-- Right Sheet (Standard) -->
+                <div id="sheet-right" class="htc-sheet-overlay">
+                    <div class="htc-sheet-content htc-sheet-right">
+                        <div class="htc-sheet-header htc-flex htc-items-center htc-justify-between">
+                            <h3 class="htc-h3">Edit Profile</h3>
+                            <button class="htc-btn htc-btn-ghost htc-btn-icon" data-htc-dismiss="true">✕</button>
+                        </div>
+                        <div class="htc-sheet-body">
+                            <p class="htc-text-sm htc-text-muted htc-mb-6">Make changes to your profile here. Click save when you're done.</p>
+                            <div class="htc-grid htc-gap-4">
+                                <div class="htc-grid htc-grid-cols-4 htc-items-center htc-gap-4">
+                                    <label class="htc-text-right htc-text-sm">Name</label>
+                                    <input value="Pedro Duarte" class="htc-input htc-col-span-3">
+                                </div>
+                                <div class="htc-grid htc-grid-cols-4 htc-items-center htc-gap-4">
+                                    <label class="htc-text-right htc-text-sm">Username</label>
+                                    <input value="@peduarte" class="htc-input htc-col-span-3">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="htc-sheet-footer htc-flex htc-justify-end">
+                            <button class="htc-btn htc-btn-primary" data-htc-dismiss="true">Save changes</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Left Sheet -->
+                <div id="sheet-left" class="htc-sheet-overlay">
+                    <div class="htc-sheet-content htc-sheet-left">
+                        <div class="htc-sheet-header htc-flex htc-items-center htc-justify-between">
+                            <h3 class="htc-h3">Main Menu</h3>
+                            <button class="htc-btn htc-btn-ghost htc-btn-icon" data-htc-dismiss="true">✕</button>
+                        </div>
+                        <div class="htc-sheet-body">
+                            <nav class="htc-flex htc-flex-col htc-gap-2">
+                                <a href="#" class="htc-p-2 htc-hover:bg-muted htc-rounded-md">Dashboard</a>
+                                <a href="#" class="htc-p-2 htc-hover:bg-muted htc-rounded-md">Project Settings</a>
+                                <a href="#" class="htc-p-2 htc-hover:bg-muted htc-rounded-md">Team Members</a>
+                                <a href="#" class="htc-p-2 htc-hover:bg-muted htc-rounded-md">Billing</a>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Top Sheet -->
+                <div id="sheet-top" class="htc-sheet-overlay">
+                    <div class="htc-sheet-content htc-sheet-top">
+                        <div class="htc-p-6 htc-text-center">
+                            <h3 class="htc-h3 htc-mb-2">Notification</h3>
+                            <p class="htc-text-sm">Your subscription has been successfully updated.</p>
+                            <button class="htc-btn htc-btn-outline htc-mt-4" data-htc-dismiss="true">Dismiss</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Sheet -->
+                <div id="sheet-bottom" class="htc-sheet-overlay">
+                    <div class="htc-sheet-content htc-sheet-bottom">
+                        <div class="htc-p-6">
+                            <h3 class="htc-h3 htc-mb-4">Quick Share</h3>
+                            <div class="htc-grid htc-grid-cols-4 htc-gap-4">
+                                <div class="htc-text-center"><div class="htc-avatar htc-bg-muted htc-mx-auto">TW</div><span class="htc-text-xs">Twitter</span></div>
+                                <div class="htc-text-center"><div class="htc-avatar htc-bg-muted htc-mx-auto">FB</div><span class="htc-text-xs">Facebook</span></div>
+                                <div class="htc-text-center"><div class="htc-avatar htc-bg-muted htc-mx-auto">LI</div><span class="htc-text-xs">LinkedIn</span></div>
+                                <div class="htc-text-center"><div class="htc-avatar htc-bg-muted htc-mx-auto">CP</div><span class="htc-text-xs">Copy Link</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-sheet-overlay</code></td>
+                            <td>Fullscreen background overlay (manages backdrop and z-index).</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-sheet-content</code></td>
+                            <td>The base container for the sheet panel.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-sheet-right</code></td>
+                            <td>Position the sheet on the right edge.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-sheet-left</code></td>
+                            <td>Position the sheet on the left edge.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-sheet-top</code></td>
+                            <td>Position the sheet on the top edge.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-sheet-bottom</code></td>
+                            <td>Position the sheet on the bottom edge.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-sheet-header</code></td>
+                            <td>Header section with title and close button.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-sheet-body</code></td>
+                            <td>Main scrollable content area.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-sheet-footer</code></td>
+                            <td>Footer section for actions.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+/* src/css/components/item.css */
+/* Generic list item utility often used within dropdowns/commands/menus */
+.htc-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  font-size: 0.875rem;
+  color: var(--text-base);
+  background-color: transparent;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  border: none;
+  text-align: left;
+  transition: background-color var(--transition-fast);
+}
+
+.htc-item:hover,
+.htc-item[aria-selected="true"] {
+  background-color: var(--bg-muted);
+}
+
+.htc-item-shortcut {
+  margin-left: auto;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+}

@@ -1,0 +1,58 @@
+/* src/css/components/chart.css */
+.htc-chart-wrapper {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+  border: 1px solid var(--border-base);
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  overflow: hidden;
+}
+
+.htc-chart-bar-d3 {
+  transition: opacity var(--transition-fast);
+}
+
+.htc-chart-bar-d3:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+/* D3 Axis and Grid styles */
+.tick text {
+  font-size: 10px;
+  font-family: inherit;
+}
+
+.domain {
+  stroke: var(--border-base);
+}
+
+/* Tooltip Styles */
+.htc-chart-tooltip {
+  position: absolute;
+  padding: var(--space-2) var(--space-4);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-base);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  pointer-events: none;
+  font-size: 0.75rem;
+  z-index: 1000;
+  color: var(--text-base);
+  backdrop-filter: blur(4px);
+}
+
+.htc-chart-arc {
+  transition: opacity var(--transition-fast), transform var(--transition-fast);
+  cursor: pointer;
+}
+
+.htc-chart-arc:hover {
+  opacity: 0.8;
+  transform: scale(1.02);
+}

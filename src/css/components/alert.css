@@ -1,0 +1,60 @@
+/* src/css/components/alert.css */
+.htc-alert {
+  position: relative;
+  width: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-base);
+  padding: var(--space-4);
+  background-color: var(--bg-surface);
+  color: var(--text-base);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.htc-alert-icon {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--text-base);
+}
+
+.htc-alert-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.htc-alert-title {
+  font-weight: 500;
+  font-size: 0.875rem;
+  line-height: none;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+
+.htc-alert-description {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* Variants */
+.htc-alert-destructive {
+  border-color: var(--color-danger-500);
+  color: var(--color-danger-600);
+}
+.htc-alert-destructive .htc-alert-icon,
+.htc-alert-destructive .htc-alert-title {
+  color: var(--color-danger-600);
+}
+.htc-alert-destructive .htc-alert-description {
+  color: var(--color-danger-600);
+}
+
+/* Optional default variant styling if needed */
+.htc-alert-default {
+  background-color: var(--bg-surface);
+  color: var(--text-base);
+}

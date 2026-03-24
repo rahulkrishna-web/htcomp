@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Tooltip" active="tooltip">
+        <p class="htc-lead">A small popover containing information about an element, which is displayed when the element is focused or hovered.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A simple tooltip that appears on hover.">
+                <div class="htc-tooltip-wrapper" tabindex="0">
+                    <button class="htc-btn htc-btn-outline">Hover for Hint</button>
+                    <div class="htc-tooltip">Add to library</div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-tooltip-wrapper</code></td>
+                            <td>Relative container for the trigger and the tooltip.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-tooltip</code></td>
+                            <td>The tooltip box. Shown on <code>:hover</code> or <code>:focus-within</code> of the wrapper.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Sonner" active="sonner">
+        <p class="htc-lead">An opinionated toast component for alerts and notifications.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="Trigger a stacked notification.">
+                <button class="htc-btn htc-btn-outline" onclick="triggerSonner()">Show Toast</button>
+                
+                <div id="sonner-demo-container" class="htc-sonner-wrapper" style="position: absolute; bottom: 20px; right: 20px; z-index: 10;">
+                    <!-- Toasts will be injected here -->
+                </div>
+
+                <script>
+                    function triggerSonner() {
+                        const container = document.getElementById('sonner-demo-container');
+                        const toast = document.createElement('div');
+                        toast.className = 'htc-sonner-toast';
+                        toast.innerHTML = `
+                            <div class="htc-flex htc-flex-col">
+                                <div class="htc-sonner-title">Event has been created</div>
+                                <div class="htc-sonner-description">Monday, October 12, 2026 at 10:00 AM</div>
+                            </div>
+                        `;
+                        container.appendChild(toast);
+                        
+                        // Force reflow for animation
+                        setTimeout(() => toast.classList.add('is-active'), 10);
+                        
+                        // Auto remove
+                        setTimeout(() => {
+                            toast.classList.remove('is-active');
+                            setTimeout(() => toast.remove(), 600);
+                        }, 4000);
+                    }
+                </script>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-sonner-wrapper</code></td>
+                            <td>Fixed container for stacking toasts.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-sonner-toast</code></td>
+                            <td>The individual toast notification.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.is-active</code></td>
+                            <td>Modifier to trigger the enter animation.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-sonner-title</code></td>
+                            <td>Main bold text for the notification.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

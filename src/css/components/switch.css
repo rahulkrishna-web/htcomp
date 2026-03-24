@@ -1,0 +1,46 @@
+/* src/css/components/switch.css */
+.htc-switch {
+  appearance: none;
+  -webkit-appearance: none;
+  position: relative;
+  display: inline-block;
+  width: 2.75rem; /* 44px */
+  height: 1.5rem; /* 24px */
+  background-color: var(--bg-muted);
+  border-radius: var(--radius-full);
+  border: 2px solid transparent;
+  outline: none;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.htc-switch::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 2px;
+  transform: translateY(-50%);
+  width: 1.125rem; /* 18px */
+  height: 1.125rem;
+  background-color: #ffffff;
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast);
+}
+
+.htc-switch:checked {
+  background-color: var(--color-primary-600);
+}
+
+.htc-switch:checked::after {
+  transform: translate(calc(1.25rem - 2px), -50%); /* 44 - 18 - 4 = 22 */
+}
+
+.htc-switch:focus-visible {
+  box-shadow: 0 0 0 2px var(--bg-surface), 0 0 0 4px var(--color-primary-500);
+}
+
+.htc-switch:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

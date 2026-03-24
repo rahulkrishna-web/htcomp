@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking App Pattern - HTComp</title>
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        .booking-sidebar { width: 300px; border-right: 1px solid var(--border-base); padding: 1.5rem; background: var(--bg-surface); }
+        .booking-main { flex: 1; padding: 1.5rem; background: var(--bg-body); overflow-y: auto; }
+        .calendar-grid-full { display: grid; grid-template-columns: repeat(7, 1fr); gap: 1px; background: var(--border-base); border: 1px solid var(--border-base); }
+        .calendar-cell { background: var(--bg-surface); min-height: 120px; padding: 0.5rem; }
+        .calendar-header-cell { background: var(--bg-muted); padding: 0.75rem; text-align: center; font-weight: 600; font-size: 0.875rem; color: var(--text-muted); }
+        .booking-event { background: var(--color-primary-100); border-left: 3px solid var(--color-primary-600); padding: 0.25rem 0.5rem; border-radius: var(--radius-sm); font-size: 0.75rem; margin-top: 0.25rem; color: var(--color-primary-900); cursor: pointer; transition: background 0.2s; }
+        .booking-event:hover { background: var(--color-primary-200); }
+        .dark .booking-event { background: var(--color-primary-900); color: var(--color-primary-100); border-left-color: var(--color-primary-400); }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <div class="htc-flex htc-h-screen">
+        <!-- Sidebar -->
+        <aside class="booking-sidebar htc-flex htc-flex-col htc-gap-6">
+            <div class="htc-flex htc-items-center htc-gap-2">
+                <div class="htc-h-8 htc-w-8 htc-bg-primary htc-rounded-md htc-flex htc-items-center htc-justify-center htc-text-on-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                </div>
+                <h1 class="htc-h4">BookIt</h1>
+            </div>
+
+            <div>
+                <button class="htc-btn htc-btn-primary htc-w-full htc-justify-start">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="htc-mr-2"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>
+                    New Booking
+                </button>
+            </div>
+
+            <div class="htc-calendar htc-p-0 htc-border htc-border-base htc-rounded-lg htc-bg-surface">
+                <div class="htc-calendar-header htc-mb-2 htc-p-3">
+                    <span class="htc-calendar-title">October 2026</span>
+                    <div class="htc-calendar-nav">
+                        <button class="htc-btn htc-btn-ghost htc-h-6 htc-w-6 htc-p-0">&lt;</button>
+                        <button class="htc-btn htc-btn-ghost htc-h-6 htc-w-6 htc-p-0">&gt;</button>
+                    </div>
+                </div>
+                <!-- Mini calendar grid -->
+                <div class="htc-calendar-grid htc-p-3 htc-pt-0" style="font-size: 0.7rem; gap: 2px;">
+                    <!-- Weekdays -->
+                    <div class="htc-calendar-weekday">S</div><div class="htc-calendar-weekday">M</div><div class="htc-calendar-weekday">T</div><div class="htc-calendar-weekday">W</div><div class="htc-calendar-weekday">T</div><div class="htc-calendar-weekday">F</div><div class="htc-calendar-weekday">S</div>
+                    <!-- Days -->
+                    <div class="htc-calendar-day is-outside">28</div><div class="htc-calendar-day is-outside">29</div><div class="htc-calendar-day is-outside">30</div>
+                    <div class="htc-calendar-day">1</div><div class="htc-calendar-day">2</div><div class="htc-calendar-day">3</div><div class="htc-calendar-day">4</div>
+                    <div class="htc-calendar-day">5</div><div class="htc-calendar-day">6</div><div class="htc-calendar-day">7</div><div class="htc-calendar-day">8</div><div class="htc-calendar-day is-selected">9</div><div class="htc-calendar-day">10</div><div class="htc-calendar-day">11</div>
+                    <div class="htc-calendar-day">12</div><div class="htc-calendar-day">13</div><div class="htc-calendar-day">14</div><div class="htc-calendar-day">15</div><div class="htc-calendar-day">16</div><div class="htc-calendar-day">17</div><div class="htc-calendar-day">18</div>
+                </div>
+            </div>
+
+            <div class="htc-space-y-4">
+                <h3 class="htc-h6 htc-text-muted htc-text-xs htc-uppercase htc-tracking-wider">Locations</h3>
+                <div class="htc-space-y-1">
+                    <label class="htc-checkbox-wrapper">
+                        <input type="checkbox" class="htc-checkbox" checked>
+                        <span class="htc-label">Main Hall</span>
+                    </label>
+                    <label class="htc-checkbox-wrapper">
+                        <input type="checkbox" class="htc-checkbox" checked>
+                        <span class="htc-label">Conference Room A</span>
+                    </label>
+                    <label class="htc-checkbox-wrapper">
+                        <input type="checkbox" class="htc-checkbox">
+                        <span class="htc-label">Studio 1</span>
+                    </label>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="booking-main htc-flex htc-flex-col">
+            <header class="htc-flex htc-items-center htc-justify-between htc-mb-6">
+                <div class="htc-flex htc-items-center htc-gap-4">
+                    <h2 class="htc-h3">October 2026</h2>
+                    <div class="htc-btn-group">
+                        <button class="htc-btn htc-btn-outline htc-h-8">Today</button>
+                        <button class="htc-btn htc-btn-outline htc-h-8 htc-px-2">&lt;</button>
+                        <button class="htc-btn htc-btn-outline htc-h-8 htc-px-2">&gt;</button>
+                    </div>
+                </div>
+                <div class="htc-flex htc-items-center htc-gap-2">
+                    <div class="htc-toggle-group">
+                        <button class="htc-toggle is-active htc-h-8 htc-px-3">Month</button>
+                        <button class="htc-toggle htc-h-8 htc-px-3">Week</button>
+                        <button class="htc-toggle htc-h-8 htc-px-3">Day</button>
+                    </div>
+                </div>
+            </header>
+
+            <div class="calendar-grid-full htc-rounded-lg htc-overflow-hidden">
+                <!-- Headers -->
+                <div class="calendar-header-cell">Sun</div>
+                <div class="calendar-header-cell">Mon</div>
+                <div class="calendar-header-cell">Tue</div>
+                <div class="calendar-header-cell">Wed</div>
+                <div class="calendar-header-cell">Thu</div>
+                <div class="calendar-header-cell">Fri</div>
+                <div class="calendar-header-cell">Sat</div>
+
+                <!-- Row 1 -->
+                <div class="calendar-cell htc-opacity-40">27</div>
+                <div class="calendar-cell htc-opacity-40">28</div>
+                <div class="calendar-cell htc-opacity-40">29</div>
+                <div class="calendar-cell htc-opacity-40">30</div>
+                <div class="calendar-cell">1</div>
+                <div class="calendar-cell">2</div>
+                <div class="calendar-cell">3</div>
+
+                <!-- Row 2 -->
+                <div class="calendar-cell">4</div>
+                <div class="calendar-cell">5</div>
+                <div class="calendar-cell">
+                    6
+                    <div class="booking-event" data-htc-toggle="true" data-htc-target="evt-1">
+                        10:00 - Design Sync
+                    </div>
+                    <div id="evt-1" class="htc-popover-content htc-p-4 htc-w-64">
+                        <h4 class="htc-h6 htc-mb-1">Design Sync</h4>
+                        <p class="htc-text-xs htc-text-muted htc-mb-2">10:00 AM - 11:30 AM</p>
+                        <p class="htc-text-sm htc-mb-4">Reviewing final documentation migration progress.</p>
+                        <div class="htc-flex htc-items-center htc-gap-2">
+                            <div class="htc-avatar htc-avatar-xs">
+                                <div class="htc-avatar-initials">RK</div>
+                            </div>
+                            <span class="htc-text-xs">Rahul Krishna</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="calendar-cell">7</div>
+                <div class="calendar-cell">8</div>
+                <div class="calendar-cell htc-bg-muted htc-bg-opacity-20">9</div>
+                <div class="calendar-cell">10</div>
+
+                <!-- Row 3 -->
+                <div class="calendar-cell">11</div>
+                <div class="calendar-cell">12</div>
+                <div class="calendar-cell">
+                    13
+                    <div class="booking-event" style="background: var(--color-success-100); border-left-color: var(--color-success-600); color: var(--color-success-900);">
+                        14:00 - Client Meeting
+                    </div>
+                </div>
+                <div class="calendar-cell">14</div>
+                <div class="calendar-cell">15</div>
+                <div class="calendar-cell">16</div>
+                <div class="calendar-cell">17</div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+/* src/css/components/collapsible.css */
+.htc-collapsible {
+  width: 100%;
+}
+
+.htc-collapsible-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  cursor: pointer;
+}
+
+.htc-collapsible-content {
+  overflow: hidden;
+  transition: all var(--transition-normal);
+}
+
+.htc-collapsible:not(.is-open) .htc-collapsible-content {
+  display: none;
+}

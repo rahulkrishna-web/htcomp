@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Alert" active="alert">
+        <p class="htc-lead">Displays a callout for user attention.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A standard alert for general information.">
+                <div class="htc-alert htc-alert-default">
+                    <svg class="htc-alert-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                    <div class="htc-alert-content">
+                        <h4 class="htc-alert-title">Heads up!</h4>
+                        <p class="htc-alert-description">You can add components to your app using the cli.</p>
+                    </div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Destructive" description="Used for errors or critical warnings.">
+                <div class="htc-alert htc-alert-destructive">
+                    <svg class="htc-alert-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                    <div class="htc-alert-content">
+                        <h4 class="htc-alert-title">Error</h4>
+                        <p class="htc-alert-description">Your session has expired. Please log in again.</p>
+                    </div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Success" description="Used for successful actions.">
+                <div class="htc-alert htc-alert-success">
+                    <svg class="htc-alert-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    <div class="htc-alert-content">
+                        <h4 class="htc-alert-title">Success</h4>
+                        <p class="htc-alert-description">Your changes have been saved successfully.</p>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-alert</code></td>
+                            <td>Base alert container.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-alert-default</code></td>
+                            <td>Default variant (neutral).</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-alert-destructive</code></td>
+                            <td>Destructive variant (red/danger).</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-alert-success</code></td>
+                            <td>Success variant (green/positive).</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-alert-title</code></td>
+                            <td>Optional bold heading for the alert.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-alert-description</code></td>
+                            <td>Main text content of the alert.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Dialog" active="dialog">
+        <p class="htc-lead">A window overlaid on either the primary window or another dialog window, rendering the content underneath inert.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Standard Dialog" description="A basic modal dialog triggered by a button.">
+                <button class="htc-btn htc-btn-outline" onclick="document.getElementById('dialog-standard').classList.add('is-active')">Edit Profile</button>
+                
+                <div id="dialog-standard" class="htc-modal-overlay">
+                    <div class="htc-modal-content">
+                        <div class="htc-modal-header">
+                            <h3 class="htc-modal-title">Edit Profile</h3>
+                            <p class="htc-text-sm htc-text-muted">Make changes to your profile here. Click save when you're done.</p>
+                        </div>
+                        <div class="htc-modal-body htc-py-4">
+                            <div class="htc-field htc-mb-4">
+                                <label class="htc-label">Name</label>
+                                <input class="htc-input" value="Rahul Krishna">
+                            </div>
+                            <div class="htc-field">
+                                <label class="htc-label">Username</label>
+                                <input class="htc-input" value="@rahul">
+                            </div>
+                        </div>
+                        <div class="htc-modal-footer">
+                            <button class="htc-btn htc-btn-primary" onclick="this.closest('.htc-modal-overlay').classList.remove('is-active')">Save changes</button>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-modal-overlay</code></td>
+                            <td>The full-screen backdrop. Add <code>.is-active</code> to show.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-modal-content</code></td>
+                            <td>The centered modal box.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-modal-header</code></td>
+                            <td>Top section for title and primary description.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-modal-body</code></td>
+                            <td>The main content area of the modal.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-modal-footer</code></td>
+                            <td>The action area at the bottom.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

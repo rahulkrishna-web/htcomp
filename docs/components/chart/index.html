@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    <script src="../../../src/js/components/chart.js"></script>
+    
+    <htc-page title="Chart" active="chart">
+        <p class="htc-lead">Beautiful, interactive charts and graphs powered by D3.js.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Bar Chart" description="A simple bar chart for comparing categories.">
+                <div id="bar-chart-demo" class="htc-chart-wrapper"></div>
+                <script>
+                    window.addEventListener('load', () => {
+                        const data = [
+                            { label: "Jan", value: 45 },
+                            { label: "Feb", value: 52 },
+                            { label: "Mar", value: 38 },
+                            { label: "Apr", value: 65 },
+                            { label: "May", value: 48 },
+                            { label: "Jun", value: 59 }
+                        ];
+                        HTCChart.bar("#bar-chart-demo", data);
+                    });
+                </script>
+            </htc-demo>
+
+            <htc-demo title="Line Chart" description="A line chart with area fill for showing trends.">
+                <div id="line-chart-demo" class="htc-chart-wrapper"></div>
+                <script>
+                    window.addEventListener('load', () => {
+                        const data = [
+                            { label: "Mon", value: 120 },
+                            { label: "Tue", value: 150 },
+                            { label: "Wed", value: 110 },
+                            { label: "Thu", value: 180 },
+                            { label: "Fri", value: 140 },
+                            { label: "Sat", value: 210 },
+                            { label: "Sun", value: 190 }
+                        ];
+                        HTCChart.line("#line-chart-demo", data);
+                    });
+                </script>
+            </htc-demo>
+
+            <htc-demo title="Pie Chart" description="A simple pie chart for showing proportions.">
+                <div id="pie-chart-demo" class="htc-chart-wrapper"></div>
+                <script>
+                    window.addEventListener('load', () => {
+                        const data = [
+                            { label: "Search", value: 45 },
+                            { label: "Direct", value: 25 },
+                            { label: "Referral", value: 20 },
+                            { label: "Social", value: 10 }
+                        ];
+                        HTCChart.pie("#pie-chart-demo", data);
+                    });
+                </script>
+            </htc-demo>
+
+            <htc-demo title="Donut Chart" description="A donut chart with a hollow center.">
+                <div id="donut-chart-demo" class="htc-chart-wrapper"></div>
+                <script>
+                    window.addEventListener('load', () => {
+                        const data = [
+                            { label: "Chrome", value: 65 },
+                            { label: "Safari", value: 20 },
+                            { label: "Edge", value: 10 },
+                            { label: "Firefox", value: 5 }
+                        ];
+                        HTCChart.donut("#donut-chart-demo", data);
+                    });
+                </script>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">JavaScript API</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Method</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>HTCChart.bar(selector, data, options)</code></td>
+                            <td>Initializes a bar chart on the target element.</td>
+                        </tr>
+                        <tr>
+                            <td><code>HTCChart.line(selector, data, options)</code></td>
+                            <td>Initializes a line chart on the target element.</td>
+                        </tr>
+                        <tr>
+                            <td><code>HTCChart.pie(selector, data, options)</code></td>
+                            <td>Initializes a pie chart on the target element.</td>
+                        </tr>
+                        <tr>
+                            <td><code>HTCChart.donut(selector, data, options)</code></td>
+                            <td>Initializes a donut chart on the target element.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-chart-wrapper</code></td>
+                            <td>The main container for the chart (defines height/padding).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

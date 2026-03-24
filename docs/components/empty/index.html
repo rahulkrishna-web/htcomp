@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Empty" active="empty">
+        <p class="htc-lead">A placeholder for when there is no data to display.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A simple empty state with a title.">
+                <div class="htc-empty">
+                    <h3 class="htc-empty-title">No items found</h3>
+                    <p class="htc-empty-description">Try adjusting your search or filters to find what you're looking for.</p>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="With Icon & Action" description="An empty state with an icon and a call to action.">
+                <div class="htc-empty">
+                    <div class="htc-empty-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                    </div>
+                    <h3 class="htc-empty-title">No projects created</h3>
+                    <p class="htc-empty-description">You haven't created any projects yet. Get started by creating your first project.</p>
+                    <button class="htc-btn htc-btn-primary htc-mt-4">Create Project</button>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-empty</code></td>
+                            <td>Base container for the empty state.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-empty-icon</code></td>
+                            <td>Styles for an optional icon.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-empty-title</code></td>
+                            <td>The main heading for the empty state.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-empty-description</code></td>
+                            <td>Supporting text providing context or instructions.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

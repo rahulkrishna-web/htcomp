@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Command" active="command">
+        <p class="htc-lead">Fast, composable, unstyled command menu for HTComp.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Inline" description="A command menu rendered directly in the page.">
+                <div class="htc-command" style="max-width: 450px; border: 1px solid var(--border-base); border-radius: var(--radius-lg); overflow: hidden; background: var(--bg-surface); box-shadow: var(--shadow-md);">
+                    <div class="htc-command-input-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        <input type="text" class="htc-command-input" placeholder="Type a command or search...">
+                    </div>
+                    <div class="htc-command-list">
+                        <div class="htc-command-group">
+                            <div class="htc-command-group-heading">Suggestions</div>
+                            <div class="htc-command-item">
+                                <span>Calendar</span>
+                                <kbd class="htc-kbd">⌘C</kbd>
+                            </div>
+                            <div class="htc-command-item">
+                                <span>Search Emoji</span>
+                                <kbd class="htc-kbd">⌘E</kbd>
+                            </div>
+                            <div class="htc-command-item">
+                                <span>Calculator</span>
+                                <kbd class="htc-kbd">⌘P</kbd>
+                            </div>
+                        </div>
+                        <div class="htc-command-separator htc-my-2" style="height:1px; background:var(--border-base);"></div>
+                        <div class="htc-command-group">
+                            <div class="htc-command-group-heading">Settings</div>
+                            <div class="htc-command-item">
+                                <span>Profile</span>
+                                <kbd class="htc-kbd">⌘S</kbd>
+                            </div>
+                            <div class="htc-command-item">
+                                <span>Billing</span>
+                                <kbd class="htc-kbd">⌘B</kbd>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Dialog" description="Use the Command Palette as a global shortcut.">
+                <button class="htc-btn htc-btn-outline" data-htc-toggle="true" data-htc-target="command-palette">
+                    Open Command Palette (⌘K)
+                </button>
+
+                <div id="command-palette" class="htc-command-overlay">
+                    <div class="htc-command-dialog">
+                        <div class="htc-command-input-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                            <input type="text" class="htc-command-input" placeholder="Type a command or search...">
+                        </div>
+                        <div class="htc-command-list">
+                            <div class="htc-command-item">No results found.</div>
+                        </div>
+                        <div class="htc-p-4 htc-border-t htc-flex htc-justify-end">
+                            <button class="htc-btn htc-btn-ghost htc-btn-sm" data-htc-dismiss="true">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-command</code></td>
+                            <td>Base container for the command menu.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-command-overlay</code></td>
+                            <td>Fullscreen overlay for the command dialog.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-command-dialog</code></td>
+                            <td>The floating dialog container.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-command-input-wrapper</code></td>
+                            <td>Wrapper for the search input and icon.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-command-input</code></td>
+                            <td>The actual search input field.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-command-list</code></td>
+                            <td>Scrollable container for command items.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-command-group-heading</code></td>
+                            <td>Heading title for a group of commands.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-command-item</code></td>
+                            <td>Individual command result item.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

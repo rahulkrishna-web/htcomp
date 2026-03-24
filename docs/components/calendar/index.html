@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Calendar" active="calendar">
+        <p class="htc-lead">A date field component that allows users to enter or select a date.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A standalone calendar component.">
+                <div class="htc-border htc-border-base htc-rounded-md htc-w-fit htc-bg-surface">
+                    <div class="htc-calendar">
+                        <div class="htc-calendar-header">
+                            <div class="htc-calendar-nav">
+                                <button class="htc-btn htc-btn-outline htc-p-0 htc-h-7 htc-w-7">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                                </button>
+                            </div>
+                            <span class="htc-calendar-title">October 2026</span>
+                            <div class="htc-calendar-nav">
+                                <button class="htc-btn htc-btn-outline htc-p-0 htc-h-7 htc-w-7">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="htc-calendar-grid">
+                            <div class="htc-calendar-weekday">Su</div><div class="htc-calendar-weekday">Mo</div><div class="htc-calendar-weekday">Tu</div><div class="htc-calendar-weekday">We</div><div class="htc-calendar-weekday">Th</div><div class="htc-calendar-weekday">Fr</div><div class="htc-calendar-weekday">Sa</div>
+                            <div class="htc-calendar-day is-outside">28</div><div class="htc-calendar-day is-outside">29</div><div class="htc-calendar-day is-outside">30</div>
+                            <div class="htc-calendar-day">1</div><div class="htc-calendar-day">2</div><div class="htc-calendar-day">3</div><div class="htc-calendar-day">4</div>
+                            <div class="htc-calendar-day">5</div><div class="htc-calendar-day">6</div><div class="htc-calendar-day">7</div><div class="htc-calendar-day">8</div><div class="htc-calendar-day is-selected">9</div><div class="htc-calendar-day">10</div><div class="htc-calendar-day">11</div>
+                            <div class="htc-calendar-day">12</div><div class="htc-calendar-day">13</div><div class="htc-calendar-day">14</div><div class="htc-calendar-day">15</div><div class="htc-calendar-day">16</div><div class="htc-calendar-day">17</div><div class="htc-calendar-day">18</div>
+                            <div class="htc-calendar-day">19</div><div class="htc-calendar-day">20</div><div class="htc-calendar-day">21</div><div class="htc-calendar-day">22</div><div class="htc-calendar-day">23</div><div class="htc-calendar-day">24</div><div class="htc-calendar-day">25</div>
+                            <div class="htc-calendar-day">26</div><div class="htc-calendar-day">27</div><div class="htc-calendar-day">28</div><div class="htc-calendar-day">29</div><div class="htc-calendar-day">30</div><div class="htc-calendar-day">31</div><div class="htc-calendar-day is-outside">1</div>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-calendar</code></td>
+                            <td>Main container for the calendar.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-calendar-header</code></td>
+                            <td>Header section with month title and navigation.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-calendar-title</code></td>
+                            <td>Label for the current month and year.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-calendar-grid</code></td>
+                            <td>7-column grid for weekdays and days.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-calendar-weekday</code></td>
+                            <td>Labels for days of the week.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-calendar-day</code></td>
+                            <td>Standard day button in the grid.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.is-selected</code></td>
+                            <td>Modifier for the currently selected day.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.is-outside</code></td>
+                            <td>Modifier for days belonging to the previous or next month.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    <script src="../../../src/js/components/data-table.js"></script>
+    
+    <htc-page title="User Management" active="user-management-pattern">
+        <p class="htc-lead">A comprehensive interface for managing platform users, featuring search, sorting, and pagination.</p>
+        
+        <div class="htc-card htc-mt-8">
+            <!-- Table Toolbar -->
+            <div class="htc-p-6 htc-border-b htc-flex htc-items-center htc-justify-between">
+                <div class="htc-flex htc-items-center htc-gap-4">
+                    <div class="htc-relative">
+                        <input type="text" class="htc-input htc-w-80 htc-pl-10" placeholder="Filter users by name or email..." data-htc-search-target="user-table">
+                        <svg class="htc-absolute htc-left-3 htc-top-1/2 htc--translate-y-1/2 htc-text-muted" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                    </div>
+                </div>
+                <button class="htc-btn htc-btn-primary">
+                    <svg class="htc-mr-2" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7v14"/></svg>
+                    Add User
+                </button>
+            </div>
+
+            <!-- Table -->
+            <div class="htc-table-container">
+                <table class="htc-table htc-w-full" id="user-table">
+                    <thead>
+                        <tr>
+                            <th data-htc-sort="string" class="htc-cursor-pointer">User ↓↑</th>
+                            <th data-htc-sort="string" class="htc-cursor-pointer">Status ↓↑</th>
+                            <th data-htc-sort="string" class="htc-cursor-pointer">Role ↓↑</th>
+                            <th data-htc-sort="string" class="htc-cursor-pointer">Last Login ↓↑</th>
+                            <th class="htc-text-right">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="htc-flex htc-items-center htc-gap-3">
+                                    <div class="htc-avatar htc-avatar-sm">JD</div>
+                                    <div>
+                                        <div class="htc-font-medium">John Doe</div>
+                                        <div class="htc-text-xs htc-text-muted">john@example.com</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="htc-badge htc-badge-success">Active</span></td>
+                            <td>Administrator</td>
+                            <td class="htc-text-muted">Jan 12, 2024</td>
+                            <td class="htc-text-right">
+                                <button class="htc-btn htc-btn-ghost htc-btn-sm">Edit</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="htc-flex htc-items-center htc-gap-3">
+                                    <div class="htc-avatar htc-avatar-sm">JS</div>
+                                    <div>
+                                        <div class="htc-font-medium">Jane Smith</div>
+                                        <div class="htc-text-xs htc-text-muted">jane@docs.org</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="htc-badge htc-badge-success">Active</span></td>
+                            <td>Editor</td>
+                            <td class="htc-text-muted">Feb 05, 2024</td>
+                            <td class="htc-text-right">
+                                <button class="htc-btn htc-btn-ghost htc-btn-sm">Edit</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="htc-flex htc-items-center htc-gap-3">
+                                    <div class="htc-avatar htc-avatar-sm">RB</div>
+                                    <div>
+                                        <div class="htc-font-medium">Robert Brown</div>
+                                        <div class="htc-text-xs htc-text-muted">rob@studio.com</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="htc-badge htc-badge-secondary">Draft</span></td>
+                            <td>Viewer</td>
+                            <td class="htc-text-muted">Never</td>
+                            <td class="htc-text-right">
+                                <button class="htc-btn htc-btn-ghost htc-btn-sm">Edit</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="htc-flex htc-items-center htc-gap-3">
+                                    <div class="htc-avatar htc-avatar-sm">EM</div>
+                                    <div>
+                                        <div class="htc-font-medium">Emily Moore</div>
+                                        <div class="htc-text-xs htc-text-muted">emily@test.com</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="htc-badge htc-badge-danger">Suspended</span></td>
+                            <td>Editor</td>
+                            <td class="htc-text-muted">Mar 10, 2024</td>
+                            <td class="htc-text-right">
+                                <button class="htc-btn htc-btn-ghost htc-btn-sm">Edit</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Table Footer / Pagination -->
+            <div class="htc-p-4 htc-border-t htc-flex htc-items-center htc-justify-between">
+                <div class="htc-text-sm htc-text-muted">
+                    Showing 1 to 4 of 24 users
+                </div>
+                <nav class="htc-pagination htc-mt-0">
+                    <button class="htc-pagination-item is-disabled">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+                    </button>
+                    <button class="htc-pagination-item is-active">1</button>
+                    <button class="htc-pagination-item">2</button>
+                    <button class="htc-pagination-item">3</button>
+                    <span class="htc-pagination-ellipsis">...</span>
+                    <button class="htc-pagination-item">6</button>
+                    <button class="htc-pagination-item">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

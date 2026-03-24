@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Pagination" active="pagination">
+        <p class="htc-lead">A navigation component for cycling through multiple pages of content.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Standard Pagination" description="Typical page navigation with numbers and arrows.">
+                <nav class="htc-pagination">
+                    <button class="htc-pagination-item is-disabled">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+                    </button>
+                    <button class="htc-pagination-item is-active">1</button>
+                    <button class="htc-pagination-item">2</button>
+                    <button class="htc-pagination-item">3</button>
+                    <span class="htc-pagination-ellipsis">...</span>
+                    <button class="htc-pagination-item">12</button>
+                    <button class="htc-pagination-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+                    </button>
+                </nav>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-pagination</code></td>
+                            <td>Wrapper for pagination items.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-pagination-item</code></td>
+                            <td>Individual page button or arrow.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-pagination-item.is-active</code></td>
+                            <td>Styles the current page button.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-pagination-item.is-disabled</code></td>
+                            <td>Greys out and disables interaction for inactive arrows.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-pagination-ellipsis</code></td>
+                            <td>Styling for the "..." separator.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

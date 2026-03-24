@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docs/Wiki Pattern - HTComp</title>
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        :root {
+            --docs-sidebar-width: 280px;
+            --docs-toc-width: 240px;
+        }
+
+        .docs-layout {
+            display: grid;
+            grid-template-columns: var(--docs-sidebar-width) 1fr var(--docs-toc-width);
+            min-height: calc(100vh - 64px);
+        }
+
+        .docs-sidebar {
+            position: sticky;
+            top: 64px;
+            height: calc(100vh - 64px);
+            overflow-y: auto;
+            border-right: 1px solid var(--border-base);
+            padding: var(--space-6) var(--space-4);
+        }
+
+        .docs-content {
+            padding: var(--space-8) var(--space-12);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .docs-toc {
+            position: sticky;
+            top: 64px;
+            height: calc(100vh - 64px);
+            overflow-y: auto;
+            padding: var(--space-8) var(--space-4);
+        }
+
+        @media (max-width: 1200px) {
+            .docs-layout {
+                grid-template-columns: var(--docs-sidebar-width) 1fr;
+            }
+            .docs-toc { display: none; }
+        }
+
+        @media (max-width: 768px) {
+            .docs-layout {
+                grid-template-columns: 1fr;
+            }
+            .docs-sidebar { display: none; }
+        }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <!-- Top Nav -->
+    <header class="htc-border-b htc-border-base htc-bg-surface htc-sticky htc-top-0 htc-z-50">
+        <div class="htc-container htc-flex htc-h-16 htc-items-center htc-justify-between">
+            <div class="htc-flex htc-items-center htc-gap-8">
+                <a href="#" class="htc-font-bold htc-text-xl htc-flex htc-items-center htc-gap-2">
+                    <div class="htc-w-8 htc-h-8 htc-bg-primary-600 htc-rounded-lg htc-flex htc-items-center htc-justify-center htc-text-white">H</div>
+                    HTComp Docs
+                </a>
+                <nav class="htc-hidden md:htc-flex htc-items-center htc-gap-6 htc-text-sm htc-font-medium htc-text-muted">
+                    <a href="#" class="htc-text-base htc-hover:text-base">Documentation</a>
+                    <a href="#" class="htc-hover:text-base">Components</a>
+                    <a href="#" class="htc-hover:text-base">Themes</a>
+                    <a href="#" class="htc-hover:text-base">GitHub</a>
+                </nav>
+            </div>
+            <div class="htc-flex htc-items-center htc-gap-4">
+                <div class="htc-relative">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="htc-absolute htc-left-3 htc-top-1/2 htc--translate-y-1/2 htc-text-muted"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+                    <input type="text" placeholder="Search documentation..." class="htc-input htc-pl-9 htc-w-[200px] lg:htc-w-[300px] htc-h-9 htc-text-xs">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="docs-layout htc-container">
+        <!-- Sidebar -->
+        <aside class="docs-sidebar">
+            <div class="htc-space-y-6">
+                <div>
+                    <h4 class="htc-font-semibold htc-text-sm htc-mb-3">Getting Started</h4>
+                    <nav class="htc-flex htc-flex-col htc-gap-1">
+                        <a href="#" class="htc-text-sm htc-p-2 htc-rounded-md htc-bg-muted htc-font-medium">Introduction</a>
+                        <a href="#" class="htc-text-sm htc-p-2 htc-rounded-md htc-text-muted htc-hover:text-base htc-hover:bg-muted">Installation</a>
+                        <a href="#" class="htc-text-sm htc-p-2 htc-rounded-md htc-text-muted htc-hover:text-base htc-hover:bg-muted">Architecture</a>
+                        <a href="#" class="htc-text-sm htc-p-2 htc-rounded-md htc-text-muted htc-hover:text-base htc-hover:bg-muted">Theming</a>
+                    </nav>
+                </div>
+                <div>
+                    <h4 class="htc-font-semibold htc-text-sm htc-mb-3">Layout</h4>
+                    <nav class="htc-flex htc-flex-col htc-gap-1">
+                        <a href="#" class="htc-text-sm htc-p-2 htc-rounded-md htc-text-muted htc-hover:text-base htc-hover:bg-muted">Aspect Ratio</a>
+                        <a href="#" class="htc-text-sm htc-p-2 htc-rounded-md htc-text-muted htc-hover:text-base htc-hover:bg-muted">Container</a>
+                        <a href="#" class="htc-text-sm htc-p-2 htc-rounded-md htc-text-muted htc-hover:text-base htc-hover:bg-muted">Grid</a>
+                        <a href="#" class="htc-text-sm htc-p-2 htc-rounded-md htc-text-muted htc-hover:text-base htc-hover:bg-muted">Resizable</a>
+                    </nav>
+                </div>
+                <div>
+                    <h4 class="htc-font-semibold htc-text-sm htc-mb-3">Components</h4>
+                    <nav class="htc-flex htc-flex-col htc-gap-1">
+                        <a href="#" class="htc-text-sm htc-p-2 htc-rounded-md htc-text-muted htc-hover:text-base htc-hover:bg-muted">Accordion</a>
+                        <a href="#" class="htc-text-sm htc-p-2 htc-rounded-md htc-text-muted htc-hover:text-base htc-hover:bg-muted">Alert</a>
+                        <a href="#" class="htc-text-sm htc-p-2 htc-rounded-md htc-text-muted htc-hover:text-base htc-hover:bg-muted">Badge</a>
+                        <a href="#" class="htc-text-sm htc-p-2 htc-rounded-md htc-text-muted htc-hover:text-base htc-hover:bg-muted">Button</a>
+                    </nav>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="docs-content htc-typography">
+            <nav class="htc-flex htc-items-center htc-gap-1 htc-text-sm htc-text-muted htc-mb-4" aria-label="Breadcrumb">
+                <a href="#" class="htc-hover:text-base">Docs</a>
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                <span class="htc-text-base htc-font-medium">Introduction</span>
+            </nav>
+
+            <h1 class="htc-h1">Introduction</h1>
+            <p class="htc-lead">Beautifully designed components built with pure HTML and CSS. Accessible. Customizable. Open Source.</p>
+
+            <div class="htc-alert htc-alert-info htc-my-8">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="htc-mt-1"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                <div class="htc-alert-content">
+                    <h5 class="htc-alert-title">Note</h5>
+                    <p class="htc-alert-description">This library is still in beta. API changes might occur before v1.0.</p>
+                </div>
+            </div>
+
+            <h2 id="philosophy" class="htc-h2">Philosophy</h2>
+            <p>HTComp is not a component library in the traditional sense. It's a collection of reusable components that you can copy and paste into your apps.</p>
+            <p>What do we mean by that? It means you don't install it as a dependency. It's not available via npm. You pick the components you need, copy the HTML/CSS, and own the code.</p>
+
+            <h2 id="key-features" class="htc-h2 htc-mt-12">Key Features</h2>
+            <ul>
+                <li><strong>No Dependencies</strong>: Works with any framework or just plain HTML.</li>
+                <li><strong>Themable</strong>: Built on top of CSS variables for easy styling.</li>
+                <li><strong>Responsive</strong>: Mobile-first design principles.</li>
+                <li><strong>Lightweight</strong>: Only include the CSS for the components you use.</li>
+            </ul>
+
+            <div class="htc-grid md:htc-grid-cols-2 htc-gap-6 htc-mt-12">
+                <div class="htc-card">
+                    <div class="htc-card-header">
+                        <h3 class="htc-card-title htc-text-base">Core Concepts</h3>
+                    </div>
+                    <div class="htc-card-body htc-text-sm htc-text-muted">
+                        Learn about the internal architecture and event delegation system.
+                    </div>
+                    <div class="htc-card-footer">
+                        <button class="htc-btn htc-btn-ghost htc-btn-sm htc-w-full">View Guide</button>
+                    </div>
+                </div>
+                <div class="htc-card">
+                    <div class="htc-card-header">
+                        <h3 class="htc-card-title htc-text-base">Component Parity</h3>
+                    </div>
+                    <div class="htc-card-body htc-text-sm htc-text-muted">
+                        See how HTComp aligns with popular libraries like Shadcn/UI.
+                    </div>
+                    <div class="htc-card-footer">
+                        <button class="htc-btn htc-btn-ghost htc-btn-sm htc-w-full">Compare Features</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="htc-flex htc-justify-between htc-pt-12 htc-mt-12 htc-border-t htc-border-base">
+                <a href="#" class="htc-flex htc-items-center htc-gap-2 htc-text-sm htc-font-medium htc-hover:text-primary-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    Installation
+                </a>
+                <a href="#" class="htc-flex htc-items-center htc-gap-2 htc-text-sm htc-font-medium htc-hover:text-primary-600">
+                    Architecture
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+            </div>
+        </main>
+
+        <!-- TOC -->
+        <aside class="docs-toc">
+            <h5 class="htc-text-sm htc-font-semibold htc-mb-4">On This Page</h5>
+            <nav class="htc-flex htc-flex-col htc-gap-3 htc-text-sm htc-text-muted">
+                <a href="#philosophy" class="htc-hover:text-base">Philosophy</a>
+                <a href="#key-features" class="htc-hover:text-base">Key Features</a>
+                <a href="#getting-started" class="htc-hover:text-base">Getting Started</a>
+                <a href="#next-steps" class="htc-hover:text-base">Next Steps</a>
+            </nav>
+        </aside>
+    </div>
+
+    <!-- Scripts -->
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

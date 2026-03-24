@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        .demo-panel {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            background: var(--bg-muted);
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Resizable" active="resizable">
+        <p class="htc-lead">Accessible resizable panel groups and layouts with keyboard support.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Horizontal" description="A horizontal resizable layout with two panels.">
+                <div class="htc-resizable-panel-group" style="height: 200px; border: 1px solid var(--border-base); border-radius: var(--radius-md); overflow: hidden;">
+                    <div class="htc-resizable-panel demo-panel" style="flex: 30%;">Sidebar</div>
+                    <div class="htc-resizable-handle">
+                        <div class="htc-resizable-handle-icon"></div>
+                    </div>
+                    <div class="htc-resizable-panel demo-panel">Main Content</div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Vertical" description="A vertical resizable layout with three panels.">
+                <div class="htc-resizable-panel-group is-vertical" style="height: 300px; border: 1px solid var(--border-base); border-radius: var(--radius-md); overflow: hidden;">
+                    <div class="htc-resizable-panel demo-panel">Header</div>
+                    <div class="htc-resizable-handle">
+                        <div class="htc-resizable-handle-icon"></div>
+                    </div>
+                    <div class="htc-resizable-panel demo-panel" style="flex: 2;">Content</div>
+                    <div class="htc-resizable-handle">
+                        <div class="htc-resizable-handle-icon"></div>
+                    </div>
+                    <div class="htc-resizable-panel demo-panel">Footer</div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-resizable-panel-group</code></td>
+                            <td>Main container for a set of panels. Defaults to horizontal.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.is-vertical</code></td>
+                            <td>Modifier for vertical stacking on the panel group.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-resizable-panel</code></td>
+                            <td>An individual resizable panel.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-resizable-handle</code></td>
+                            <td>The draggable surface between panels.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-resizable-handle-icon</code></td>
+                            <td>Visual indicator for the handle (two-line pattern).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

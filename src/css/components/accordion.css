@@ -1,0 +1,62 @@
+/* src/css/components/accordion.css */
+.htc-accordion {
+  border-bottom: 1px solid var(--border-base);
+}
+
+.htc-accordion-item {
+  border-top: 1px solid var(--border-base);
+}
+
+.htc-accordion-trigger {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: var(--space-4) 0;
+  font-weight: 500;
+  transition: all var(--transition-fast);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--text-base);
+}
+
+.htc-accordion-trigger:hover {
+  text-decoration: underline;
+}
+
+/* Arrow Icon Transition */
+.htc-accordion-trigger svg {
+  height: 1rem;
+  width: 1rem;
+  transition: transform var(--transition-normal);
+}
+
+.htc-accordion-item.is-active .htc-accordion-trigger svg,
+[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
+.htc-accordion-content {
+  overflow: hidden;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  visibility: hidden;
+  height: 0;
+  /* CSS Grid technique for smooth height transition */
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--transition-normal), visibility var(--transition-normal), height var(--transition-normal);
+}
+
+.htc-accordion-item.is-active .htc-accordion-content {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  height: auto;
+}
+
+.htc-accordion-content-inner {
+  min-height: 0;
+  padding-bottom: var(--space-4);
+}

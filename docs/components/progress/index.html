@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Progress" active="progress">
+        <p class="htc-lead">Displays an indicator showing the completion progress of a task, typically displayed as a progress bar.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A progress bar at 60% completion.">
+                <div class="htc-progress htc-w-full">
+                    <div class="htc-progress-bar" style="width: 60%;"></div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Different Levels" description="Progress bars showing various completion stages.">
+                <div class="htc-space-y-6">
+                    <div class="htc-progress htc-w-full">
+                        <div class="htc-progress-bar" style="width: 15%;"></div>
+                    </div>
+                    <div class="htc-progress htc-w-full">
+                        <div class="htc-progress-bar" style="width: 45%;"></div>
+                    </div>
+                    <div class="htc-progress htc-w-full">
+                        <div class="htc-progress-bar htc-bg-success-600" style="width: 100%;"></div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-progress</code></td>
+                            <td>Base container for the progress bar (grey background).</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-progress-bar</code></td>
+                            <td>The fill indicator. Adjust <code>width</code> to change progress.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

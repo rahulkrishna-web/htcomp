@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Dropdown Menu" active="dropdown-menu">
+        <p class="htc-lead">Displays a menu to the user—such as a set of actions or functions—triggered by a button.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A basic dropdown menu with three items.">
+                <div class="htc-dropdown">
+                    <button class="htc-btn htc-btn-outline" onclick="this.nextElementSibling.classList.toggle('is-active')">
+                        Open Menu
+                        <svg style="margin-left: 8px;" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="htc-dropdown-menu">
+                        <div class="htc-dropdown-item">Profile</div>
+                        <div class="htc-dropdown-item">Billing</div>
+                        <div class="htc-dropdown-item">Settings</div>
+                    </div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="With Labels & Separators" description="A structured menu with headings and dividers.">
+                <div class="htc-dropdown">
+                    <button class="htc-btn htc-btn-outline" onclick="this.nextElementSibling.classList.toggle('is-active')">
+                        Options
+                        <svg style="margin-left: 8px;" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="htc-dropdown-menu" style="min-width: 200px;">
+                        <div class="htc-dropdown-label">My Account</div>
+                        <hr class="htc-dropdown-separator">
+                        <div class="htc-dropdown-item">Profile</div>
+                        <div class="htc-dropdown-item">Billing</div>
+                        <div class="htc-dropdown-item">Team</div>
+                        <hr class="htc-dropdown-separator">
+                        <div class="htc-dropdown-item htc-text-destructive">Logout</div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-dropdown</code></td>
+                            <td>Wrapper for the trigger and the menu content.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-dropdown-menu</code></td>
+                            <td>The absolute positioned menu box. Add <code>.is-active</code> to show.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-dropdown-label</code></td>
+                            <td>A non-interactive header for menu sections.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-dropdown-item</code></td>
+                            <td>A clickable item within the menu.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-dropdown-separator</code></td>
+                            <td>A subtle horizontal divider between items.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

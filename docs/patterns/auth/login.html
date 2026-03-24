@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <title>Login | HTComp Patterns</title>
+</head>
+<body class="htc-bg-muted htc-flex htc-items-center htc-justify-center htc-h-screen">
+    <script src="../../../src/js/pubsub.js"></script>
+    
+    <div class="htc-card htc-w-full htc-max-w-md htc-shadow-lg">
+        <div class="htc-card-header htc-text-center">
+            <div class="htc-mb-4 htc-mx-auto" style="width: 48px; height: 48px; background: var(--color-primary-600); border-radius: 12px;"></div>
+            <h1 class="htc-card-title htc-text-xl">Welcome Back</h1>
+            <p class="htc-card-description">Enter your credentials to access your account</p>
+        </div>
+        <div class="htc-card-content">
+            <form class="htc-vstack htc-gap-4">
+                <div class="htc-field">
+                    <label class="htc-label">Email Address</label>
+                    <input type="email" class="htc-input" placeholder="name@example.com" required>
+                </div>
+                <div class="htc-field">
+                    <div class="htc-flex htc-justify-between htc-items-center htc-mb-1">
+                        <label class="htc-label htc-mb-0">Password</label>
+                        <a href="#" class="htc-text-xs htc-text-primary">Forgot password?</a>
+                    </div>
+                    <input type="password" class="htc-input" placeholder="••••••••" required>
+                </div>
+                <div class="htc-flex htc-items-center htc-gap-2">
+                    <input type="checkbox" id="remember" class="htc-checkbox">
+                    <label for="remember" class="htc-text-sm htc-font-medium">Remember me for 30 days</label>
+                </div>
+                <button type="submit" class="htc-btn htc-btn-primary htc-w-full htc-mt-2">Sign In</button>
+            </form>
+            
+            <div class="htc-relative htc-my-6">
+                <div class="htc-absolute htc-inset-0 htc-flex htc-items-center">
+                    <span class="htc-w-full htc-border-t"></span>
+                </div>
+                <div class="htc-relative htc-flex htc-justify-center htc-text-xs htc-text-uppercase">
+                    <span class="htc-bg-surface htc-px-2 htc-text-muted">Or continue with</span>
+                </div>
+            </div>
+            
+            <button class="htc-btn htc-btn-outline htc-w-full">
+                <svg style="margin-right: 8px; width: 16px; height: 16px;" viewBox="0 0 24 24"><path fill="currentColor" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="currentColor" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="currentColor" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"/><path fill="currentColor" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+                Google
+            </button>
+        </div>
+        <div class="htc-card-footer htc-text-center htc-text-sm">
+            Don't have an account? <a href="#" class="htc-text-primary htc-font-semibold">Sign up</a>
+        </div>
+    </div>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

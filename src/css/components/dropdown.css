@@ -1,0 +1,63 @@
+/* src/css/components/dropdown.css */
+.htc-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.htc-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 30;
+  margin-top: var(--space-2);
+  min-width: 12rem; /* 192px */
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-base);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-1) 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px);
+  transition: opacity var(--transition-fast), transform var(--transition-fast), visibility var(--transition-fast);
+}
+
+.htc-dropdown-menu.is-right {
+  left: auto;
+  right: 0;
+}
+
+/* Active State */
+.htc-dropdown.is-active .htc-dropdown-menu,
+.htc-dropdown-menu.is-active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Dropdown Items */
+.htc-dropdown-item {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: var(--space-2) var(--space-4);
+  font-size: 0.875rem;
+  color: var(--text-base);
+  background: transparent;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.htc-dropdown-item:hover,
+.htc-dropdown-item:focus {
+  background-color: var(--bg-muted);
+  outline: none;
+}
+
+.htc-dropdown-divider {
+  height: 1px;
+  background-color: var(--border-base);
+  margin: var(--space-1) 0;
+}

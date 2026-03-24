@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        .alert-demo-overlay {
+            display: none; position: fixed; inset: 0; 
+            background: rgba(0,0,0,0.5); z-index: 1000; 
+            align-items: center; justify-content: center;
+            backdrop-filter: blur(4px);
+        }
+        .alert-demo-overlay.is-active { display: flex; }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Alert Dialog" active="alert-dialog">
+        <p class="htc-lead">A modal dialog that interrupts the user with important content and expects a response.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A standard confirmation dialog for destructive actions.">
+                <button class="htc-btn htc-btn-outline" onclick="document.getElementById('alert-dialog-demo').classList.add('is-active')">
+                    Delete Account
+                </button>
+
+                <div id="alert-dialog-demo" class="alert-demo-overlay">
+                    <div class="htc-card htc-max-w-md htc-shadow-2xl">
+                        <div class="htc-card-header">
+                            <h3 class="htc-h4">Are you absolutely sure?</h3>
+                        </div>
+                        <div class="htc-card-content">
+                            <p class="htc-p htc-text-muted">This action cannot be undone. This will permanently delete your account and remove your data from our servers.</p>
+                        </div>
+                        <div class="htc-card-footer htc-flex htc-justify-end htc-gap-3">
+                            <button class="htc-btn htc-btn-ghost" onclick="this.closest('.alert-demo-overlay').classList.remove('is-active')">Cancel</button>
+                            <button class="htc-btn htc-btn-destructive" onclick="this.closest('.alert-demo-overlay').classList.remove('is-active')">Continue</button>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><code>.htc-alert-dialog-overlay</code></td><td>(Reference) Optional overlay style.</td></tr>
+                        <tr><td><code>.htc-alert-dialog-content</code></td><td>(Reference) Container for the dialog box.</td></tr>
+                        <tr><td><code>.htc-alert-dialog-title</code></td><td>(Reference) Styles for the dialog heading.</td></tr>
+                        <tr><td><code>.htc-card</code></td><td>Commonly used as the dialog container for structured layout.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+/* src/css/components/modal.css */
+.htc-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background-color: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--transition-normal), visibility var(--transition-normal);
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+}
+
+.htc-modal-content {
+  position: relative;
+  z-index: 51;
+  width: 100%;
+  max-width: 32rem; /* 512px */
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-base);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  padding: var(--space-6);
+  transform: scale(0.95);
+  opacity: 0;
+  transition: transform var(--transition-normal), opacity var(--transition-normal);
+}
+
+/* Active State */
+.htc-modal-overlay.is-active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.htc-modal-overlay.is-active .htc-modal-content {
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* Modal specific parts */
+.htc-modal-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.htc-modal-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.htc-modal-description {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.htc-modal-close {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-4);
+  opacity: 0.7;
+  transition: opacity var(--transition-fast);
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  color: var(--text-base);
+}
+
+.htc-modal-close:hover {
+  opacity: 1;
+}
+
+/* body.htc-modal-open to prevent background scroll */
+body.htc-modal-open {
+  overflow: hidden;
+}

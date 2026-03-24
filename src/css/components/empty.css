@@ -1,0 +1,33 @@
+/* src/css/components/empty.css */
+.htc-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--space-12) var(--space-6);
+  border: 2px dashed var(--border-base);
+  border-radius: var(--radius-xl);
+  background-color: var(--bg-surface);
+}
+
+.htc-empty-icon {
+  width: 3rem;
+  height: 3rem;
+  color: var(--text-muted);
+  margin-bottom: var(--space-4);
+}
+
+.htc-empty-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-base);
+  margin-bottom: var(--space-2);
+}
+
+.htc-empty-description {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  max-width: 24rem;
+  margin-bottom: var(--space-6);
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        .demo-flex { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Button" active="button">
+        <p class="htc-lead">Displays a button or a component that looks like a button.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Variants" description="Primary, secondary, outline, ghost, and link styles.">
+                <div class="demo-flex">
+                    <button class="htc-btn htc-btn-primary">Primary</button>
+                    <button class="htc-btn htc-btn-secondary">Secondary</button>
+                    <button class="htc-btn htc-btn-outline">Outline</button>
+                    <button class="htc-btn htc-btn-ghost">Ghost</button>
+                    <button class="htc-btn htc-btn-link">Link</button>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Sizes" description="Small, default, and large sizes.">
+                <div class="demo-flex">
+                    <button class="htc-btn htc-btn-primary htc-btn-sm">Small</button>
+                    <button class="htc-btn htc-btn-primary">Default</button>
+                    <button class="htc-btn htc-btn-primary htc-btn-lg">Large</button>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Icon" description="Button with an icon prefix.">
+                <button class="htc-btn htc-btn-outline">
+                    <svg style="margin-right: 8px;" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+                    Top
+                </button>
+            </htc-demo>
+
+            <htc-demo title="Destructive" description="Button designed for dangerous actions.">
+                <button class="htc-btn htc-btn-destructive">Delete Account</button>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-btn</code></td>
+                            <td>Base button class. Ensures consistent padding and typography.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-btn-primary</code></td>
+                            <td>The main action button color.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-btn-secondary</code></td>
+                            <td>A subtle secondary button color.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-btn-outline</code></td>
+                            <td>A transparent button with a subtle border.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-btn-destructive</code></td>
+                            <td>The destructive action color (red).</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-btn-sm</code> / <code>.htc-btn-lg</code></td>
+                            <td>Modifies the button size.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

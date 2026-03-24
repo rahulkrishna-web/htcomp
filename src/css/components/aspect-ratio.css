@@ -1,0 +1,27 @@
+/* src/css/components/aspect-ratio.css */
+/* Uses generic utility approach */
+.htc-aspect-video {
+  aspect-ratio: 16 / 9;
+}
+
+.htc-aspect-square {
+  aspect-ratio: 1 / 1;
+}
+
+.htc-aspect-portrait {
+  aspect-ratio: 3 / 4;
+}
+
+/* Base class if one needs an explicit wrapper */
+.htc-aspect-ratio-wrapper {
+  position: relative;
+  width: 100%;
+}
+.htc-aspect-ratio-wrapper > * {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

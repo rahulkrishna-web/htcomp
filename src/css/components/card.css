@@ -1,0 +1,65 @@
+/* src/css/components/card.css */
+.htc-card {
+  background-color: var(--bg-surface);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-base);
+  box-shadow: var(--shadow-sm);
+  color: var(--text-base);
+  overflow: hidden;
+  transition: box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.htc-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-slate-300);
+}
+.dark .htc-card:hover {
+  border-color: var(--color-slate-700);
+}
+
+.htc-card-header {
+  padding: var(--space-6) var(--space-6) var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.htc-card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: none;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+
+.htc-card-description {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.htc-card-content {
+  padding: 0 var(--space-6) var(--space-6);
+}
+
+.htc-card-footer {
+  padding: var(--space-4) var(--space-6);
+  display: flex;
+  align-items: center;
+  background-color: var(--bg-muted);
+  border-top: 1px solid var(--border-base);
+  gap: var(--space-3);
+}
+
+/* Glassmorphism Card Variant */
+.htc-card-glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: var(--shadow-glass);
+}
+.dark .htc-card-glass {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}

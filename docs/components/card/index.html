@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Card" active="card">
+        <p class="htc-lead">Displays a card with header, content, and footer.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default Card" description="A standard card with all constituent parts.">
+                <div class="htc-card" style="max-width: 380px;">
+                    <div class="htc-card-header">
+                        <h3 class="htc-card-title">Notifications</h3>
+                        <p class="htc-card-description">Choose what you want to be notified about.</p>
+                    </div>
+                    <div class="htc-card-content">
+                        <div class="htc-mb-4 last:htc-mb-0 htc-flex htc-items-start htc-gap-4">
+                            <div class="htc-p-2 htc-bg-primary-50 htc-rounded-full">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+                            </div>
+                            <div class="htc-flex-1">
+                                <p class="htc-text-sm htc-font-medium">Everything</p>
+                                <p class="htc-text-sm htc-text-muted">Email, push and SMS.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="htc-card-footer">
+                        <button class="htc-btn htc-btn-primary htc-w-full">Save Preferences</button>
+                    </div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Compact Card" description="A card with only content.">
+                <div class="htc-card" style="max-width: 350px;">
+                    <div class="htc-card-content htc-p-6">
+                        <h3 class="htc-h3 htc-mb-1">Project Delta</h3>
+                        <p class="htc-text-muted htc-text-sm">Last active 2 hours ago.</p>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-card</code></td>
+                            <td>Base card container.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-card-header</code></td>
+                            <td>Container for title and description.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-card-title</code></td>
+                            <td>The main heading of the card.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-card-description</code></td>
+                            <td>A subtle subtitle for the card.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-card-content</code></td>
+                            <td>The main body of the card.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-card-footer</code></td>
+                            <td>The action area at the bottom of the card.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

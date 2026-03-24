@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Drawer" active="drawer">
+        <p class="htc-lead">A drawer component that slides in from the edge of the screen.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A standard right-side drawer.">
+                <button class="htc-btn htc-btn-outline" data-htc-toggle="true" data-htc-target="drawer-demo">
+                    Open Drawer
+                </button>
+
+                <div id="drawer-demo" class="htc-drawer-overlay">
+                    <div class="htc-drawer-content htc-drawer-right">
+                        <div class="htc-drawer-header">
+                            <h3 class="htc-h3">Drawer Title</h3>
+                        </div>
+                        <div class="htc-drawer-body">
+                            <p class="htc-p">This is the drawer content area. You can put any HTML here.</p>
+                        </div>
+                        <div class="htc-drawer-footer htc-flex htc-gap-2 htc-justify-end">
+                            <button class="htc-btn htc-btn-ghost" data-htc-dismiss="true">Cancel</button>
+                            <button class="htc-btn htc-btn-primary" data-htc-dismiss="true">Submit</button>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Left Side" description="Drawers can also appear from the left.">
+                <button class="htc-btn htc-btn-outline" data-htc-toggle="true" data-htc-target="drawer-left">
+                    Open Left Drawer
+                </button>
+
+                <div id="drawer-left" class="htc-drawer-overlay">
+                    <div class="htc-drawer-content htc-drawer-left">
+                        <div class="htc-drawer-header">
+                            <h3 class="htc-h3">Mobile Menu</h3>
+                        </div>
+                        <div class="htc-drawer-body">
+                            <nav class="htc-flex htc-flex-col htc-gap-2">
+                                <a href="#" class="htc-p-2 htc-hover:bg-muted htc-rounded-md">Home</a>
+                                <a href="#" class="htc-p-2 htc-hover:bg-muted htc-rounded-md">Features</a>
+                                <a href="#" class="htc-p-2 htc-hover:bg-muted htc-rounded-md">Pricing</a>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-drawer-overlay</code></td>
+                            <td>Fullscreen background overlay.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-drawer-content</code></td>
+                            <td>The drawer panel container.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-drawer-right</code></td>
+                            <td>Positions drawer on the right side.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-drawer-left</code></td>
+                            <td>Positions drawer on the left side.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-drawer-header</code></td>
+                            <td>Header section with padding and bottom border.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-drawer-body</code></td>
+                            <td>Main content area section.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-drawer-footer</code></td>
+                            <td>Footer section with padding and top border.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

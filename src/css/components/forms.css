@@ -1,0 +1,97 @@
+/* src/css/components/forms.css */
+
+/* Labels */
+.htc-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: var(--space-2);
+  color: var(--text-base);
+}
+
+/* Common form control styles */
+.htc-input,
+.htc-select,
+.htc-textarea {
+  display: flex;
+  width: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-base);
+  background-color: var(--bg-surface);
+  color: var(--text-base);
+  font-size: 0.875rem;
+  padding: 0.5rem 0.75rem;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  outline: none;
+}
+
+/* Focus state */
+.htc-input:focus,
+.htc-select:focus,
+.htc-textarea:focus {
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px var(--ring-primary);
+}
+
+/* Disabled state */
+.htc-input:disabled,
+.htc-select:disabled,
+.htc-textarea:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background-color: var(--bg-muted);
+}
+
+/* Error state modifier */
+.htc-input.is-invalid,
+.htc-select.is-invalid,
+.htc-textarea.is-invalid {
+  border-color: var(--color-danger-500);
+}
+.htc-input.is-invalid:focus,
+.htc-select.is-invalid:focus,
+.htc-textarea.is-invalid:focus {
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2);
+}
+
+/* Textarea specific */
+.htc-textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Help text / Error messages */
+.htc-feedback {
+  display: block;
+  font-size: 0.8rem;
+  margin-top: var(--space-1);
+  color: var(--text-muted);
+}
+.htc-feedback.is-invalid {
+  color: var(--color-danger-500);
+}
+
+/* Checkboxes and Radios */
+.htc-checkbox-wrapper,
+.htc-radio-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.htc-checkbox,
+.htc-radio {
+  margin-top: 0.125rem;
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--color-primary-600);
+  cursor: pointer;
+}
+
+.htc-checkbox-wrapper .htc-label,
+.htc-radio-wrapper .htc-label {
+  margin-bottom: 0;
+  font-weight: 400;
+  cursor: pointer;
+}

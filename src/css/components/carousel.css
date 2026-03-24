@@ -1,0 +1,109 @@
+/* src/css/components/carousel.css */
+.htc-carousel {
+  position: relative;
+  width: 100%;
+}
+
+.htc-carousel-inner {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.htc-carousel-inner::-webkit-scrollbar {
+  display: none;
+}
+
+.htc-carousel-item {
+  min-width: 0;
+  flex: 0 0 calc(100% / var(--carousel-items, 1));
+  scroll-snap-align: start;
+  transition: transform var(--transition-normal);
+  padding: 0 var(--space-2);
+}
+
+.htc-carousel-prev,
+.htc-carousel-next {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: white;
+  border: 1px solid var(--border-base);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  color: var(--text-base);
+}
+
+.htc-carousel-prev:hover,
+.htc-carousel-next:hover {
+  background: var(--bg-muted);
+}
+
+.htc-carousel-controls {
+  display: flex;
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+/* Visibility Toggles */
+.htc-carousel[data-arrows="false"] .htc-carousel-controls {
+  display: none;
+}
+
+.htc-carousel[data-dots="false"] .htc-carousel-dots {
+  display: none;
+}
+
+/* Side Arrows Variant */
+.htc-carousel-side-arrows .htc-carousel-controls {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  padding: 0 var(--space-4);
+  pointer-events: none;
+  margin-top: 0;
+  z-index: 10;
+}
+
+.htc-carousel-side-arrows .htc-carousel-prev,
+.htc-carousel-side-arrows .htc-carousel-next {
+  pointer-events: auto;
+}
+
+/* Offset outside by default in side-arrows */
+.htc-carousel-side-arrows .htc-carousel-prev { transform: translateX(-50%); }
+.htc-carousel-side-arrows .htc-carousel-next { transform: translateX(50%); }
+
+/* Dots Styling */
+.htc-carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-top: var(--space-6);
+}
+
+.htc-carousel-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background: var(--border-base);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: all var(--transition-fast);
+}
+
+.htc-carousel-dot.is-active {
+  background: var(--color-primary-600);
+  transform: scale(1.2);
+}

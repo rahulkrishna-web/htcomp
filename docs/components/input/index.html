@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Input" active="input">
+        <p class="htc-lead">A standard form input field.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="A basic text input.">
+                <input type="email" class="htc-input" placeholder="Email">
+            </htc-demo>
+
+            <htc-demo title="With Label" description="Input with an associated label.">
+                <div class="htc-field htc-max-w-sm">
+                    <label class="htc-label">Email</label>
+                    <input type="email" class="htc-input" placeholder="Email">
+                </div>
+            </htc-demo>
+
+            <htc-demo title="Disabled" description="A disabled input state.">
+                <input disabled type="email" class="htc-input" placeholder="Email">
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-input</code></td>
+                            <td>Base input class. Handles focus states and sizing.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-field</code></td>
+                            <td>Container for labels and inputs to provide spacing.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-label</code></td>
+                            <td>Standard label styling.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

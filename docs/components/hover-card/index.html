@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Hover Card" active="hover-card">
+        <p class="htc-lead">For sighted users to preview content available behind a link.</p>
+        
+        <section class="htc-section-sm">
+            <htc-demo title="Default" description="Hover over the link to see more information.">
+                <div class="htc-hover-card" tabindex="0">
+                    <span class="htc-hover-card-trigger htc-font-semibold htc-text-primary-600">@nextjs</span>
+                    <div class="htc-hover-card-content htc-w-80">
+                        <div class="htc-flex htc-justify-between htc-space-x-4">
+                            <div class="htc-avatar htc-h-12 htc-w-12">NJ</div>
+                            <div class="htc-space-y-1">
+                                <h4 class="htc-text-sm htc-font-semibold">@nextjs</h4>
+                                <p class="htc-text-sm">The React Framework for the Web.</p>
+                                <div class="htc-flex htc-items-center htc-pt-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="htc-mr-2 htc-h-4 htc-w-4 htc-opacity-70"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                                    <span class="htc-text-xs htc-text-muted">Joined December 2021</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">CSS Classes</h2>
+            <div class="htc-table-container htc-mt-4">
+                <table class="htc-table">
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>.htc-hover-card</code></td>
+                            <td>Wrapper for the hover card trigger and content.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-hover-card-trigger</code></td>
+                            <td>The link or element that triggers the hover card.</td>
+                        </tr>
+                        <tr>
+                            <td><code>.htc-hover-card-content</code></td>
+                            <td>The floating content container.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

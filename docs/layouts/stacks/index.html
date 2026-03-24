@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../src/css/htcomp.css">
+    <style>
+        .stack-demo-item { background: var(--bg-surface); border: 1px solid var(--border-base); padding: 1rem; border-radius: var(--radius-md); text-align: center; color: var(--text-base); }
+    </style>
+</head>
+<body class="htc-bg-body">
+    <script src="../../../src/js/pubsub.js"></script>
+    <script src="../../../docs/js/docs-shell.js"></script>
+    
+    <htc-page title="Stacks" active="layout-stacks">
+        <p class="htc-lead">Stacks are semantic flexbox wrappers used to create vertical or horizontal rhythm between elements.</p>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Vertical Stack (VStack)</h2>
+            <p class="htc-text-muted htc-mb-6">The <code>.htc-vstack</code> component aligns children vertically with consistent spacing.</p>
+            
+            <htc-demo title="VStack with Spacing" description="Using htc-gap-4 for vertical rhythm.">
+                <div class="htc-vstack htc-gap-4">
+                    <div class="stack-demo-item">Element 1</div>
+                    <div class="stack-demo-item">Element 2</div>
+                    <div class="stack-demo-item">Element 3</div>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Horizontal Stack (HStack)</h2>
+            <p class="htc-text-muted htc-mb-6">The <code>.htc-hstack</code> component aligns children horizontally and centers them vertically by default.</p>
+            
+            <htc-demo title="HStack Alignment" description="Ideal for toolbars or button rows.">
+                <div class="htc-hstack htc-gap-6">
+                    <div class="htc-logo-box"></div>
+                    <div class="htc-flex-1">
+                        <p class="htc-font-bold">HTComp Title</p>
+                        <p class="htc-text-xs htc-text-muted">Subtext example</p>
+                    </div>
+                    <button class="htc-btn htc-btn-sm htc-btn-outline">Action</button>
+                </div>
+            </htc-demo>
+        </section>
+
+        <section class="htc-section-sm">
+            <h2 class="htc-h2">Nesting Stacks</h2>
+            <p class="htc-text-muted htc-mb-6">Combine HStack and VStack to build complex component layouts efficiently.</p>
+            
+            <htc-demo title="Dashboard Card Pattern" description="HStack for header, VStack for content.">
+                <div class="htc-card htc-p-6">
+                    <div class="htc-vstack htc-gap-6">
+                        <div class="htc-hstack htc-justify-between">
+                            <h4 class="htc-h4">Market Overview</h4>
+                            <span class="htc-badge htc-badge-outline htc-badge-success">Live</span>
+                        </div>
+                        <div class="htc-grid htc-grid-cols-2 htc-gap-4">
+                            <div class="stack-demo-item">Chart Preview</div>
+                            <div class="stack-demo-item">Legend</div>
+                        </div>
+                        <div class="htc-hstack htc-justify-end htc-gap-2">
+                            <button class="htc-btn htc-btn-ghost htc-btn-sm">Cancel</button>
+                            <button class="htc-btn htc-btn-primary htc-btn-sm">Update</button>
+                        </div>
+                    </div>
+                </div>
+            </htc-demo>
+        </section>
+    </htc-page>
+
+    <script src="../../../src/js/core.js"></script>
+</body>
+</html>

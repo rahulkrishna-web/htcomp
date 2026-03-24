@@ -1,0 +1,68 @@
+/* src/css/components/resizable.css */
+.htc-resizable-panel-group {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.htc-resizable-panel-group.is-vertical {
+  flex-direction: column;
+}
+
+.htc-resizable-panel {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.htc-resizable-handle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--border-base);
+  flex-shrink: 0;
+  z-index: 10;
+  transition: background-color var(--transition-fast);
+}
+
+.htc-resizable-panel-group:not(.is-vertical) > .htc-resizable-handle {
+  width: 0.5rem; /* 8px */
+  cursor: col-resize;
+}
+
+.htc-resizable-panel-group.is-vertical > .htc-resizable-handle {
+  height: 0.5rem;
+  cursor: row-resize;
+}
+
+.htc-resizable-handle:hover,
+.htc-resizable-handle:active {
+  background-color: var(--color-primary-500);
+}
+
+.htc-resizable-handle-icon {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: center;
+  justify-content: center;
+}
+
+.htc-resizable-handle-icon::before,
+.htc-resizable-handle-icon::after {
+  content: '';
+  display: block;
+  background-color: var(--text-muted);
+}
+.htc-resizable-panel-group:not(.is-vertical) > .htc-resizable-handle > .htc-resizable-handle-icon::before,
+.htc-resizable-panel-group:not(.is-vertical) > .htc-resizable-handle > .htc-resizable-handle-icon::after {
+  width: 2px;
+  height: 12px;
+}
+.htc-resizable-panel-group.is-vertical > .htc-resizable-handle > .htc-resizable-handle-icon::before,
+.htc-resizable-panel-group.is-vertical > .htc-resizable-handle > .htc-resizable-handle-icon::after {
+  height: 2px;
+  width: 12px;
+}

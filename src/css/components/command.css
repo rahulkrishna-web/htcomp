@@ -1,0 +1,91 @@
+/* src/css/components/command.css */
+.htc-command-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background-color: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  opacity: 0;
+  visibility: hidden;
+  transition: all var(--transition-fast);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 10vh;
+}
+
+.htc-command-dialog {
+  width: 100%;
+  max-width: 40rem; /* 640px */
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-base);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  transform: scale(0.95);
+  opacity: 0;
+  transition: all var(--transition-fast);
+}
+
+.htc-command-overlay.is-active {
+  opacity: 1;
+  visibility: visible;
+}
+.htc-command-overlay.is-active .htc-command-dialog {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.htc-command-input-wrapper {
+  display: flex;
+  align-items: center;
+  padding: 0 var(--space-4);
+  border-bottom: 1px solid var(--border-base);
+}
+
+.htc-command-input-wrapper svg {
+  color: var(--text-muted);
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-right: var(--space-2);
+}
+
+.htc-command-input {
+  flex: 1;
+  height: 3.5rem;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  color: var(--text-base);
+}
+
+.htc-command-list {
+  max-height: 300px;
+  overflow-y: auto;
+  padding: var(--space-2);
+}
+
+.htc-command-group-heading {
+  padding: var(--space-2) var(--space-4);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.htc-command-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-2) var(--space-4);
+  font-size: 0.875rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  color: var(--text-base);
+}
+
+.htc-command-item:hover,
+.htc-command-item[aria-selected="true"] {
+  background-color: var(--bg-muted);
+}
